@@ -1,38 +1,43 @@
 {
-  "updated": "2026-11-28T17:30:00+01:00",
-  "edition": "Sábado 28 de noviembre de 2026",
-  "headline": "Jornada de reflexión antes del 29-N: el Ibex llega a las urnas tras subir un 2,7 % en la semana, Wall Street firma su mejor semana desde 2025 y bitcoin vuelve a perder los 60.000 dólares.",
+  "updated": "2026-11-29T17:30:00+01:00",
+  "edition": "Domingo 29 de noviembre de 2026",
+  "headline": "España vota en unas generales con participación récord a las 14:00 (45,6 %), la OPEP+ mantiene su producción y bitcoin cae por debajo de los 59.000 dólares.",
   "brief_60s": [
-    "Hoy es jornada de reflexión: mañana votan 38,6 millones de personas; los colegios cierran a las 20:00 y entonces empieza el escrutinio.",
-    "El Ibex cerró el viernes en 19.386,6 puntos (+1,72 %) y sube un 2,7 % en la semana; Wall Street firma su mejor semana desde abril de 2025 (S&P +5,6 %).",
-    "El Brent cierra en 95,4 $ y logra su primera subida semanal de noviembre; el domingo se reúne la OPEP+.",
-    "Bitcoin vuelve a perder los 60.000 $: cae un 26 % en un mes con salidas récord de los ETF.",
-    "El carguero hundido cerca de Ibiza será remolcado a Cartagena, y en El Hierro las víctimas del último cayuco podrían ser 30."
+    "Elecciones generales: la participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023 y récord a esa hora; los colegios cierran a las 20:00.",
+    "Los resultados provisionales se esperan hacia las 22:30; la jornada transcurre con normalidad, con incidencias puntuales y una denuncia del PP en Toledo.",
+    "La OPEP+ mantiene su producción en el primer trimestre de 2027 y pide proteger las rutas marítimas; el Brent cerró el viernes en 95,4 $.",
+    "Bitcoin cae por debajo de los 59.000 $ con ocho sesiones seguidas de salidas de los ETF; el oro cerró la semana en 3.640 $.",
+    "El Hierro recupera 14 cadáveres de un cayuco y Murcia recurre para impedir la llegada a Cartagena del carguero hundido en Ibiza."
   ],
   "ukio_takeaways": [
-    "Compradores: el resultado de mañana decidirá si se mantienen la Ley de Vivienda y el RDL 29/2026 o se aplican rebajas fiscales a la compra; conviene esperar al nuevo Gobierno antes de cerrar operaciones sensibles a los impuestos.",
-    "Vendedores: el mercado llega a las urnas con precios en máximos y menos compraventas; la volatilidad postelectoral puede alargar los plazos de venta en Barcelona.",
-    "Inversores y fondos: la renta variable recupera terreno y el Brent repunta; las operaciones institucionales en cartera (hoteles, oficinas, alquiler) se reactivarán cuando se conozca la mayoría de gobierno."
+    "Compradores: el resultado de esta noche marcará la fiscalidad de la compra (IVA e ITP) y el futuro de los topes al alquiler; conviene esperar a conocer la mayoría antes de cerrar operaciones sensibles a impuestos.",
+    "Vendedores: la reacción de la prima de riesgo y del Euríbor el lunes dirá si la financiación se encarece; con precios en máximos, la negociación seguirá favoreciendo al comprador mientras haya incertidumbre.",
+    "Inversores y fondos: una mayoría clara reduciría la incertidumbre regulatoria y podría reactivar las operaciones en espera en Barcelona; un resultado fragmentado alargaría la pausa."
   ],
   "today": [
     {
-      "time": "Todo el día",
-      "event": "Jornada de reflexión",
-      "why": "Sin actos de campaña ni publicación de encuestas."
+      "time": "9:00-20:00",
+      "event": "Elecciones generales",
+      "why": "Se eligen 350 diputados y 209 senadores; la política de vivienda depende del resultado."
+    },
+    {
+      "time": "18:30",
+      "event": "Segundo avance de participación (Interior)",
+      "why": "A las 14:00 era del 45,6 %, récord a esa hora."
+    },
+    {
+      "time": "22:30",
+      "event": "Resultados provisionales",
+      "why": "Marcarán la reacción de la bolsa, la prima de riesgo y el Euríbor el lunes."
     },
     {
       "time": "—",
-      "event": "Mercados cerrados (fin de semana)",
-      "why": "Solo cotizan las criptomonedas."
-    },
-    {
-      "time": "Domingo",
-      "event": "Elecciones generales (9:00-20:00) y reunión de la OPEP+",
-      "why": "Gobierno, política de vivienda y precio del crudo."
+      "event": "Reunión de la OPEP+",
+      "why": "Acuerda mantener la producción en el primer trimestre de 2027."
     }
   ],
   "markets": {
-    "asof": "Fin de semana: bolsas cerradas · Ibex, DAX, CAC y FTSE: cierre del viernes 27/11 · Euro Stoxx 50: mediodía 27/11 · Wall Street: cierre del viernes 27/11 (sesión corta) · Nikkei: cierre 27/11 · Brent: cierre 27/11 · EUR/USD, oro y bono EE. UU.: 27/11 (intradía) · DXY: 25/11 · Euríbor, bono español y prima: último dato del 27/11 · Bitcoin, Ethereum y XRP: 28/11 · Cardano: 26/11",
+    "asof": "Fin de semana: bolsas cerradas · Ibex, DAX, CAC, FTSE y Wall Street: cierre del viernes 27/11 · Euro Stoxx 50: mediodía 27/11 · Nikkei: cierre 27/11 · Brent y oro: cierre 27/11 · EUR/USD y bono EE. UU.: 27/11 (intradía) · DXY: 25/11 · Euríbor, bono español y prima: último dato del 27/11 · Bitcoin, Ethereum y XRP: 29/11 · Cardano: 26/11",
     "indices": [
       {
         "id": "ibex",
@@ -266,16 +271,16 @@
           92.03,
           95.44
         ],
-        "why": "Cierre del viernes: cede un 1,2 % en la sesión, pero sube un 3 % en la semana por los ataques hutíes a refinerías saudíes y las minas en Ormuz. El domingo se reúne la OPEP+."
+        "why": "Cierre del viernes (95,4 $, +3 % semanal). Hoy la OPEP+ acuerda mantener su producción en el primer trimestre de 2027 y pide proteger las rutas marítimas, en alusión a Ormuz."
       },
       {
         "id": "gold",
         "label": "Oro",
         "unit": "$/oz",
-        "value": 3633,
+        "value": 3640.84,
         "decimals": 0,
-        "change_pct": 1.7,
-        "note": "Rebota desde mínimos de 15 meses",
+        "change_pct": 2.1,
+        "note": "Rebota desde mínimos de agosto de 2025",
         "history": [
           3874,
           3888.1,
@@ -283,9 +288,10 @@
           3535,
           3623.9,
           3516,
-          3633
+          3633,
+          3640.84
         ],
-        "why": "Rebota desde su mínimo en 15 meses (rozó los 3.500 $ el miércoles) por una pausa en la subida del dólar, aunque noviembre sigue en rojo."
+        "why": "Cierre del viernes: sube un 2,1 % tras tocar el miércoles su nivel más bajo desde agosto de 2025, ayudado por una pausa en la subida del dólar."
       },
       {
         "id": "dxy",
@@ -340,9 +346,9 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 59853,
+        "usd": 58840,
         "chg_24h": null,
-        "chg_7d": 4.2,
+        "chg_7d": -3.4,
         "history": [
           81004,
           75780,
@@ -361,17 +367,18 @@
           58883.45,
           60746,
           61579,
-          59853
+          59853,
+          58840
         ],
-        "why": "Vuelve a perder los 60.000 $: los ETF de EE. UU. suman salidas récord en noviembre (≈5.780 M$) y el precio cae un 26 % en un mes."
+        "why": "Cae por debajo de los 59.000 $: los ETF de EE. UU. encadenan ocho sesiones de salidas y el índice de miedo y codicia baja a 10 ('miedo extremo')."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1659.28,
+        "usd": 1630.52,
         "chg_24h": null,
-        "chg_7d": -4.1,
+        "chg_7d": 0.7,
         "history": [
           2240,
           1930,
@@ -387,17 +394,18 @@
           1695,
           1696.93,
           1738.18,
-          1659.28
+          1659.28,
+          1630.52
         ],
-        "why": "Retrocede hacia los 1.650 $ junto con bitcoin, en un mercado cripto en 'miedo extremo'."
+        "why": "Retrocede hacia los 1.630 $ arrastrado por bitcoin y por la falta de compradores."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.95,
+        "usd": 0.92,
         "chg_24h": null,
-        "chg_7d": -1.7,
+        "chg_7d": -4.1,
         "history": [
           1.0,
           0.9949,
@@ -413,9 +421,10 @@
           0.9171,
           0.9508,
           0.96,
-          0.95
+          0.95,
+          0.92
         ],
-        "why": "Se mantiene en torno a 0,95 $, sin fuerza para superar sus medias móviles."
+        "why": "Baja a 0,92 $ con casi todos los indicadores técnicos en negativo y menos volumen."
       },
       {
         "id": "cardano",
@@ -687,13 +696,40 @@
   "news": {
     "politica": [
       {
+        "title": "La participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023",
+        "summary": "Es un récord a esa hora; Valencia es la provincia con más participación (51,6 %). El voto por correo se suma al final.",
+        "impact": "Alto",
+        "source": "El Debate",
+        "url": "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
+        "time": "29/11",
+        "new": true
+      },
+      {
+        "title": "España elige 350 diputados y 209 senadores",
+        "summary": "Votan 38,6 millones de personas; los colegios cierran a las 20:00 y Interior prevé los resultados provisionales hacia las 22:30.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+        "time": "29/11",
+        "new": true
+      },
+      {
+        "title": "La jornada transcurre con normalidad",
+        "summary": "Todas las mesas se constituyeron; quince colegios amplían su horario por incidencias y se resolvieron los fallos con el DNI digital.",
+        "impact": "Medio",
+        "source": "Libertad Digital",
+        "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
+        "time": "29/11",
+        "new": true
+      },
+      {
         "title": "Jornada de reflexión: mañana votan 38,6 millones de personas",
         "summary": "Sin actos de campaña ni encuestas; los colegios abren a las 9:00 y cierran a las 20:00, cuando empieza el escrutinio.",
         "impact": "Alto",
         "source": "El Español",
         "url": "https://www.elespanol.com/espana/20261128/elecciones-generales-directo-resultados-encuestas-ultima-hora-pedro-sanchez-psoe-pp-vox-espana-sondeos-partidos-2026-29n/1003744475855_10.html",
         "time": "28/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Los candidatos pasan la jornada de reflexión en familia",
@@ -702,33 +738,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/la-jornada-de-reflexion-del-29n-descanso-familia-deporte-y-un-viaje-de-feijoo-a-ceuta/",
         "time": "28/11",
-        "new": true
-      },
-      {
-        "title": "Termina la campaña del 29-N",
-        "summary": "Cierres: Feijóo y Juanma Moreno en Sevilla, Sánchez y Colau en Madrid, Abascal en Valencia, el PSPV en Gandia y el PNV en Bilbao. Mañana, jornada de reflexión.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/11/27/temas-del-dia-de-efe-espana-del-viernes-27-de-noviembre-de-2026-1400-horas/",
-        "time": "27/11",
-        "new": false
-      },
-      {
-        "title": "Las encuestas rápidas sobre el debate a cuatro no dan un ganador claro",
-        "summary": "La mayoría de las consultas de medios sitúan a Feijóo por delante (40 % en SocioMétrica); el Sociómetro da la victoria a Sánchez. Son sondeos no representativos.",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/espana/politica/20261127/dice-feijoo-gano-debate-impuso-bloques-salvo-inmigracion-domino-abascal/1003744474729_0.html",
-        "time": "27/11",
-        "new": false
-      },
-      {
-        "title": "Qué proponen los partidos para elevar los ingresos de los hogares",
-        "summary": "Repaso de las propuestas fiscales y salariales de cara al 29-N.",
-        "impact": "Medio",
-        "source": "Bolsamanía",
-        "url": "https://bolsamania.com/noticias/economia/cinco-noticias-mas-importantes-viernes-27-noviembre--24306790.html",
-        "time": "27/11",
         "new": false
       }
     ],
@@ -781,13 +790,31 @@
     ],
     "sociedad": [
       {
+        "title": "El Hierro recupera 14 cadáveres de la última tragedia de un cayuco",
+        "summary": "La isla sigue en emergencia por la llegada de embarcaciones.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+        "time": "29/11",
+        "new": true
+      },
+      {
+        "title": "Murcia recurre para impedir la llegada a Cartagena del carguero hundido en Ibiza",
+        "summary": "El Med Emre, con 7.000 toneladas de gasóleo, debería llegar el lunes al puerto.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+        "time": "29/11",
+        "new": true
+      },
+      {
         "title": "El carguero hundido cerca de Ibiza será remolcado a Cartagena",
         "summary": "Llegará previsiblemente el lunes; el Gobierno de Murcia quiere que la Justicia impida su llegada.",
         "impact": "Alto",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
         "time": "28/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Las víctimas del último cayuco en El Hierro podrían ser 30",
@@ -796,7 +823,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
         "time": "28/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Valencia activa la preemergencia por el carguero hundido cerca de Ibiza",
@@ -806,27 +833,18 @@
         "url": "https://cope.es/emisoras/comunidad-valenciana/alicante-provincia/denia/noticias/comunitat-valenciana-activa-preemergencia-naufragio-carguero-cerca-ibiza-20261127_3483373.html",
         "time": "27/11",
         "new": false
-      },
-      {
-        "title": "Se hunde frente a Ibiza un carguero con 7.000 toneladas de gasóleo",
-        "summary": "Murió un tripulante y se activó el plan de emergencia; Salvamento Marítimo no ha encontrado por ahora indicios de contaminación.",
-        "impact": "Alto",
-        "source": "Libertad Digital (EFE)",
-        "url": "https://www.libertaddigital.com/sucesos/2026-11-26/salvamento-maritimo-no-halla-objetos-flotantes-ni-indicios-de-contaminacion-tras-el-naufragio-de-un-carguero-en-ibiza-7497670/",
-        "time": "26/11",
-        "new": false
-      },
-      {
-        "title": "Operativo especial en El Hierro por la llegada de cayucos",
-        "summary": "La isla sigue en emergencia migratoria tras varios días de llegadas récord.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/11/26/temas-del-dia-de-efe-espana-del-jueves-26-de-noviembre-de-2026-1330-horas/",
-        "time": "26/11",
-        "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "Colonos israelíes queman un garaje con 30 coches en Hebrón",
+        "summary": "Nuevo episodio de violencia en Cisjordania.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/america/agencias/2026/11/29/temas-del-dia-de-internacional-del-domingo-29-de-noviembre-1200-gmt/",
+        "time": "29/11",
+        "new": true
+      },
       {
         "title": "Los hutíes atacan la refinería saudí de Jazan",
         "summary": "Muere un trabajador; un bombardeo saudí en Yemen deja 11 muertos, según la agencia Saba.",
@@ -862,18 +880,18 @@
         "url": "https://www.infobae.com/america/agencias/2026/11/22/temas-del-dia-de-efe-internacional-del-domingo-22-de-noviembre-1200-gmt/",
         "time": "22/11",
         "new": false
-      },
-      {
-        "title": "Bloqueo en la COP31: la UE y Panamá rechazan el último borrador",
-        "summary": "La cumbre del clima se alarga sin acuerdo sobre la reducción de emisiones.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/11/22/temas-del-dia-de-efe-internacional-del-domingo-22-de-noviembre-1200-gmt/",
-        "time": "22/11",
-        "new": false
       }
     ],
     "mundo_eco": [
+      {
+        "title": "La OPEP+ mantiene su producción en el primer trimestre de 2027",
+        "summary": "Siete países acuerdan no cambiar las cuotas y piden proteger las rutas marítimas; la revisión de capacidades sigue abierta.",
+        "impact": "Alto",
+        "source": "El Economista",
+        "url": "https://eleconomista.es/mercados-cotizaciones/noticias/14032072/11/26/la-opep-mantendra-sin-cambios-las-cuotas-de-petroleo-a-principios-de-2027.html",
+        "time": "29/11",
+        "new": true
+      },
       {
         "title": "El Brent cierra en 95,4 $ y logra su primera subida semanal de noviembre",
         "summary": "Gana un 3 % en la semana por los riesgos sobre el suministro; la OPEP+ se reúne el domingo.",
@@ -881,7 +899,7 @@
         "source": "Infobae (Reuters)",
         "url": "https://www.infobae.com/america/mundo/2026/11/27/el-brent-registra-una-subida-semanal-por-los-riesgos-sobre-el-suministro-mundial/",
         "time": "27/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Francia: la inflación baja al 3,2 % y el PIB del tercer trimestre se revisa a −0,2 %",
@@ -909,18 +927,18 @@
         "url": "https://elperiodicodelaenergia.com/el-petroleo-de-brent-sube-un-3-5-hasta-94-6-dolares-tras-el-ataque-huti-a-una-refineria-saudi",
         "time": "27/11",
         "new": false
-      },
-      {
-        "title": "China advierte a EE. UU. por los nuevos aranceles",
-        "summary": "Pekín se reserva el derecho a responder a los gravámenes de hasta el 20 % propuestos por Washington.",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/mundo/america/eeuu/20261126/trump-mal-amigo-frena-acuerdos-rusia-impone-nuevos-aranceles-china-pese-cercania-xi-putin/1003744472377_0.html",
-        "time": "26/11",
-        "new": false
       }
     ],
     "mercados": [
+      {
+        "title": "El oro rebota un 2,1 % y cierra la semana en 3.640 dólares",
+        "summary": "Se aleja de su mínimo desde agosto de 2025 gracias a una pausa del dólar.",
+        "impact": "Medio",
+        "source": "Portafolio",
+        "url": "https://www.portafolio.co/internacional/el-oro-recupera-terreno-con-un-alza-de-us-3-640-este-27-de-noviembre-esto-impulso-la-recuperacion-del-metal-507248",
+        "time": "27/11",
+        "new": true
+      },
       {
         "title": "El Ibex sube un 2,7 % en la semana y llega al 29-N en 19.386 puntos",
         "summary": "Cerró el viernes con un alza del 1,72 %, con ArcelorMittal y Santander al frente; acumula un 12 % en el año.",
@@ -928,7 +946,7 @@
         "source": "El Español",
         "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
         "time": "27/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Wall Street firma su mejor semana desde abril de 2025",
@@ -937,7 +955,7 @@
         "source": "El Español",
         "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
         "time": "27/11",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex supera los 19.300 puntos y encamina una semana positiva",
@@ -956,18 +974,18 @@
         "url": "https://es.benzinga.com/news/usa/indices/wall-street-hoy-dow-jones-sp500-nasdaq-spacex-palo-alto-hp-271126",
         "time": "27/11",
         "new": false
-      },
-      {
-        "title": "El Nikkei sube un 2,1 % con el rebote de los chips",
-        "summary": "La inflación de Tokio (2,9 %) refuerza una subida de tipos del Banco de Japón.",
-        "impact": "Medio",
-        "source": "Investing.com",
-        "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-084-5052126",
-        "time": "27/11",
-        "new": false
       }
     ],
     "cripto": [
+      {
+        "title": "Bitcoin cae por debajo de los 59.000 dólares",
+        "summary": "Los ETF de EE. UU. suman ocho sesiones de salidas y el sentimiento está en 'miedo extremo'.",
+        "impact": "Medio",
+        "source": "Infobae",
+        "url": "https://infobae.com/tecno/2026/11/29/el-precio-de-bitcoin-para-este-dia",
+        "time": "29/11",
+        "new": true
+      },
       {
         "title": "Bitcoin vuelve a perder los 60.000 dólares",
         "summary": "Cae un 26 % en un mes y los ETF de EE. UU. suman salidas récord en noviembre.",
@@ -975,7 +993,7 @@
         "source": "La Nación",
         "url": "https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-28-de-noviembre-nid28112026/",
         "time": "28/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Bitcoin se mantiene en 61.500 dólares pese a siete sesiones de salidas de los ETF",
@@ -1003,18 +1021,18 @@
         "url": "https://diariobitcoin.com/analisis/bitcoin-rebota-pero-la-tendencia-sigue-bajo-presion-el-22-de-noviembre-de-2026",
         "time": "22/11",
         "new": false
-      },
-      {
-        "title": "Bitcoin pierde los 60.000 dólares",
-        "summary": "Cotiza en torno a 57.500 $ el sábado, contagiado por el desplome del Nasdaq; ethereum cae a 1.620 $.",
-        "impact": "Alto",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-21-de-noviembre-nid21112026/",
-        "time": "21/11",
-        "new": false
       }
     ],
     "inmo_espana": [
+      {
+        "title": "La vivienda de lujo en el centro de Sevilla vale hasta un 80 % más que hace 10 años",
+        "summary": "Las zonas exclusivas casi duplican la revalorización media de la ciudad desde 2016.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/28/924553-la-vivienda-de-lujo-en-el-centro-de-sevilla-vale-hoy-hasta-un-80-mas-que-hace-10",
+        "time": "28/11",
+        "new": true
+      },
       {
         "title": "Los pisos se encarecen un 91 % desde los mínimos de 2013",
         "summary": "Según los notarios, el precio casi se ha duplicado y crece más que la renta de los hogares.",
@@ -1075,15 +1093,6 @@
         "impact": "Medio",
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/25/925699-comprar-casa-sale-mas-barato-en-estas-ccaa-las-nuevas-rebajas-de-impuestos",
-        "time": "25/11",
-        "new": false
-      },
-      {
-        "title": "La okupación cuesta más de 1.200 millones al año",
-        "summary": "El Instituto Juan de Mariana estima unas 95.000 viviendas ocupadas ilegalmente.",
-        "impact": "Medio",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/finanzas/economia/2026/11/25/926150-la-okupacion-les-cuesta-mas-de-1-200-millones-al-ano-a-propietarios-y-administraciones",
         "time": "25/11",
         "new": false
       }
@@ -1291,7 +1300,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
         "time": "27/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Messi compra a Meliá un hotel junto a Baqueira-Beret",
@@ -1510,58 +1519,76 @@
     "hoy": {
       "politica": [
         {
-          "title": "Jornada de reflexión: mañana votan 38,6 millones de personas",
-          "summary": "Sin actos de campaña ni encuestas; los colegios abren a las 9:00 y cierran a las 20:00, cuando empieza el escrutinio.",
+          "title": "La participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023",
+          "summary": "Es un récord a esa hora; Valencia es la provincia con más participación (51,6 %). El voto por correo se suma al final.",
           "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/espana/20261128/elecciones-generales-directo-resultados-encuestas-ultima-hora-pedro-sanchez-psoe-pp-vox-espana-sondeos-partidos-2026-29n/1003744475855_10.html",
-          "time": "28/11",
+          "source": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
+          "time": "29/11",
           "new": true
         },
         {
-          "title": "Los candidatos pasan la jornada de reflexión en familia",
-          "summary": "Sánchez combina descanso y deporte, y Feijóo viaja a Ceuta sin agenda pública.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/la-jornada-de-reflexion-del-29n-descanso-familia-deporte-y-un-viaje-de-feijoo-a-ceuta/",
-          "time": "28/11",
-          "new": true
-        },
-        {
-          "title": "Interior visita el Centro Nacional de Datos de IFEMA",
-          "summary": "Desde allí se seguirá la jornada electoral y se difundirán los resultados del 29-N.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-          "time": "28/11",
-          "new": true
-        },
-        {
-          "title": "El Gobierno garantiza la seguridad del 29-N y refuerza la ciberseguridad",
-          "summary": "Las mesas se constituyen mañana a primera hora en toda España.",
-          "impact": "Medio",
-          "source": "Telecinco",
-          "url": "https://www.telecinco.es/noticias/espana/20261128/elecciones-generales-29n-jornada-reflexion-ultima-hora-directo-planes-candidatos_19_020840245.html",
-          "time": "28/11",
-          "new": true
-        },
-        {
-          "title": "Termina la campaña del 29-N",
-          "summary": "Cierres: Feijóo y Juanma Moreno en Sevilla, Sánchez y Colau en Madrid, Abascal en Valencia, el PSPV en Gandia y el PNV en Bilbao. Mañana, jornada de reflexión.",
+          "title": "España elige 350 diputados y 209 senadores",
+          "summary": "Votan 38,6 millones de personas; los colegios cierran a las 20:00 y Interior prevé los resultados provisionales hacia las 22:30.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/27/temas-del-dia-de-efe-espana-del-viernes-27-de-noviembre-de-2026-1400-horas/",
-          "time": "27/11",
-          "new": false
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "La jornada transcurre con normalidad",
+          "summary": "Todas las mesas se constituyeron; quince colegios amplían su horario por incidencias y se resolvieron los fallos con el DNI digital.",
+          "impact": "Medio",
+          "source": "Libertad Digital",
+          "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "El PP denuncia ante la Junta Electoral la actuación policial en cinco mesas de Toledo",
+          "summary": "Presentó una denuncia urgente ante la Junta Electoral Central.",
+          "impact": "Medio",
+          "source": "Libertad Digital",
+          "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "Los candidatos votan a primera hora",
+          "summary": "Feijóo vota en Madrid; Turull, en Parets del Vallès, y Aitor Esteban, en Zeberio.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+          "time": "29/11",
+          "new": true
         }
       ],
       "economia": [
         {
-          "title": "El Ibex sube un 2,7 % en la semana y llega al 29-N en 19.386 puntos",
-          "summary": "Cerró el viernes con un alza del 1,72 %, con ArcelorMittal y Santander al frente; acumula un 12 % en el año.",
+          "title": "La OPEP+ mantiene su producción en el primer trimestre de 2027",
+          "summary": "Siete países acuerdan no cambiar las cuotas y piden proteger las rutas marítimas; la revisión de capacidades sigue abierta.",
           "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
+          "source": "El Economista",
+          "url": "https://eleconomista.es/mercados-cotizaciones/noticias/14032072/11/26/la-opep-mantendra-sin-cambios-las-cuotas-de-petroleo-a-principios-de-2027.html",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "Bitcoin cae por debajo de los 59.000 dólares",
+          "summary": "Los ETF de EE. UU. suman ocho sesiones de salidas y el sentimiento está en 'miedo extremo'.",
+          "impact": "Medio",
+          "source": "Infobae",
+          "url": "https://infobae.com/tecno/2026/11/29/el-precio-de-bitcoin-para-este-dia",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "El oro rebota un 2,1 % y cierra la semana en 3.640 dólares",
+          "summary": "Se aleja de su mínimo desde agosto de 2025 gracias a una pausa del dólar.",
+          "impact": "Medio",
+          "source": "Portafolio",
+          "url": "https://www.portafolio.co/internacional/el-oro-recupera-terreno-con-un-alza-de-us-3-640-este-27-de-noviembre-esto-impulso-la-recuperacion-del-metal-507248",
           "time": "27/11",
           "new": true
         },
@@ -1572,53 +1599,53 @@
           "source": "El Español",
           "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
           "time": "27/11",
-          "new": true
-        },
-        {
-          "title": "El Brent cierra en 95,4 $ y logra su primera subida semanal de noviembre",
-          "summary": "Gana un 3 % en la semana por los riesgos sobre el suministro; la OPEP+ se reúne el domingo.",
-          "impact": "Alto",
-          "source": "Infobae (Reuters)",
-          "url": "https://www.infobae.com/america/mundo/2026/11/27/el-brent-registra-una-subida-semanal-por-los-riesgos-sobre-el-suministro-mundial/",
-          "time": "27/11",
-          "new": true
-        },
-        {
-          "title": "La inflación baja al 4,1 % en noviembre",
-          "summary": "El IPC adelantado cae ocho décimas por el abaratamiento de los carburantes; la subyacente baja al 2,6 %. Es el nivel más bajo desde julio.",
-          "impact": "Alto",
-          "source": "INE",
-          "url": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm",
-          "time": "27/11",
           "new": false
         },
         {
-          "title": "Bitcoin vuelve a perder los 60.000 dólares",
-          "summary": "Cae un 26 % en un mes y los ETF de EE. UU. suman salidas récord en noviembre.",
-          "impact": "Medio",
-          "source": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-28-de-noviembre-nid28112026/",
-          "time": "28/11",
-          "new": true
+          "title": "El Ibex sube un 2,7 % en la semana y llega al 29-N en 19.386 puntos",
+          "summary": "Cerró el viernes con un alza del 1,72 %, con ArcelorMittal y Santander al frente; acumula un 12 % en el año.",
+          "impact": "Alto",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
+          "time": "27/11",
+          "new": false
         }
       ],
       "sociedad": [
         {
-          "title": "El carguero hundido cerca de Ibiza será remolcado a Cartagena",
-          "summary": "Llegará previsiblemente el lunes; el Gobierno de Murcia quiere que la Justicia impida su llegada.",
+          "title": "El Hierro recupera 14 cadáveres de la última tragedia de un cayuco",
+          "summary": "La isla sigue en emergencia por la llegada de embarcaciones.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-          "time": "28/11",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+          "time": "29/11",
           "new": true
         },
         {
-          "title": "Las víctimas del último cayuco en El Hierro podrían ser 30",
-          "summary": "Lo asegura la ONG Caminando Fronteras; la isla sigue bajo presión por las llegadas.",
+          "title": "Murcia recurre para impedir la llegada a Cartagena del carguero hundido en Ibiza",
+          "summary": "El Med Emre, con 7.000 toneladas de gasóleo, debería llegar el lunes al puerto.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-          "time": "28/11",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "Lluvias en Galicia, el Cantábrico y los Pirineos el día de las elecciones",
+          "summary": "Nieblas matinales y bajada de temperaturas en el norte.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+          "time": "29/11",
+          "new": true
+        },
+        {
+          "title": "Una mesa de Lugo se queda 30 minutos sin papeletas del Senado",
+          "summary": "Se compensará el tiempo al cierre de la jornada.",
+          "impact": "Bajo",
+          "source": "Libertad Digital",
+          "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
+          "time": "29/11",
           "new": true
         },
         {
@@ -1629,27 +1656,18 @@
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/27/926499-alquilar-es-ya-una-mision-imposible-no-hay-oferta-y-la-demanda-por-vivienda-esta",
           "time": "27/11",
           "new": false
-        },
-        {
-          "title": "Fin de semana más cálido, con lluvias en el noroeste",
-          "summary": "Un frente atlántico dejará precipitaciones en Galicia, Asturias y el oeste de Castilla y León el día de las elecciones.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-          "time": "28/11",
-          "new": true
-        },
-        {
-          "title": "El Trineo de Viento recorrerá 3.400 km en la Antártida",
-          "summary": "La expedición recogerá muestras para dieciséis proyectos científicos.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-          "time": "28/11",
-          "new": true
         }
       ],
       "inmobiliario": [
+        {
+          "title": "La vivienda de lujo en el centro de Sevilla vale hasta un 80 % más que hace 10 años",
+          "summary": "Las zonas exclusivas casi duplican la revalorización media de la ciudad desde 2016.",
+          "impact": "Medio",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/28/924553-la-vivienda-de-lujo-en-el-centro-de-sevilla-vale-hoy-hasta-un-80-mas-que-hace-10",
+          "time": "28/11",
+          "new": true
+        },
         {
           "title": "Los pisos se encarecen un 91 % desde los mínimos de 2013",
           "summary": "Según los notarios, el precio casi se ha duplicado y crece más que la renta de los hogares.",
@@ -1675,7 +1693,7 @@
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
           "time": "27/11",
-          "new": true
+          "new": false
         },
         {
           "title": "La socimi de Messi compra a Meliá el Hotel de Tredós",
@@ -1684,21 +1702,21 @@
           "source": "Forbes",
           "url": "https://forbes.es/forbestravel/1076096/la-socimi-de-leo-messi-compra-a-melia-el-hotel-de-tredos-y-amplia-su-cartera-en-la-vall-daran/",
           "time": "27/11",
-          "new": true
-        },
-        {
-          "title": "Hyatt pone a la venta sus primeras 'branded residences' en Marbella",
-          "summary": "Villas de más de 4 millones de euros en el segmento de lujo de la Costa del Sol.",
-          "impact": "Bajo",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/deco/casas-de-ensueno/2026/11/27/926675-ya-estan-a-la-venta-las-primeras-branded-residences-de-hyatt-en-marbella-villas-que",
-          "time": "27/11",
           "new": false
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "La participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023",
+          "summary": "Es un récord a esa hora; Valencia es la provincia con más participación (51,6 %). El voto por correo se suma al final.",
+          "impact": "Alto",
+          "source": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
+          "time": "29/11",
+          "new": false
+        },
         {
           "title": "Las encuestas rápidas sobre el debate a cuatro no dan un ganador claro",
           "summary": "La mayoría de las consultas de medios sitúan a Feijóo por delante (40 % en SocioMétrica); el Sociómetro da la victoria a Sánchez. Son sondeos no representativos.",
@@ -1734,18 +1752,18 @@
           "url": "https://www.infobae.com/espana/2026/11/22/elecciones-generales-29-n-en-directo-nueva-jornada-de-mitines-por-toda-espana-sanchez-y-feijoo-estaran-en-murcia-abascal-en-zaragoza-y-colau-en-canarias/",
           "time": "22/11",
           "new": false
-        },
-        {
-          "title": "Feijóo pide no confiarse: 'Sánchez herido es más peligroso'",
-          "summary": "Tras el cara a cara, el PP intenta evitar la desmovilización; Sánchez asegura que salió satisfecho del debate.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/21/temas-del-dia-de-efe-espana-del-sabado-21-de-noviembre-de-2026-330-horas/",
-          "time": "21/11",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "La OPEP+ mantiene su producción en el primer trimestre de 2027",
+          "summary": "Siete países acuerdan no cambiar las cuotas y piden proteger las rutas marítimas; la revisión de capacidades sigue abierta.",
+          "impact": "Alto",
+          "source": "El Economista",
+          "url": "https://eleconomista.es/mercados-cotizaciones/noticias/14032072/11/26/la-opep-mantendra-sin-cambios-las-cuotas-de-petroleo-a-principios-de-2027.html",
+          "time": "29/11",
+          "new": false
+        },
         {
           "title": "Wall Street firma su mejor semana desde abril de 2025",
           "summary": "El S&P 500 sube un 5,6 % en la semana y el Nasdaq un 6,7 %, liderados por los chips de IA.",
@@ -1780,15 +1798,6 @@
           "source": "Infobae",
           "url": "https://www.infobae.com/america/agencias/2026/11/25/wall-street-cae-con-fuerza-por-ventas-en-ia-e-incertidumbre-sobre-los-aranceles-de-eeuu/",
           "time": "25/11",
-          "new": false
-        },
-        {
-          "title": "Wall Street vive su mayor subida en años con la vuelta de Huang",
-          "summary": "El lunes el S&P 500 ganó un 4,7 % y el Nasdaq un 6,5 % (Nvidia +31 %); hoy recogen beneficios los semiconductores.",
-          "impact": "Alto",
-          "source": "Estrategias de Inversión",
-          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-eeuu/dow-jones-sp-500-y-nasdaq-suben-al-cierre-tras-n-972749",
-          "time": "24/11",
           "new": false
         }
       ],
@@ -1963,9 +1972,9 @@
   },
   "agenda": [
     {
-      "date": "Dom 29 nov",
-      "event": "Elecciones generales + reunión OPEP+",
-      "why": "Escrutinio desde las 20:00: Gobierno, Ley de Vivienda y precio del crudo."
+      "date": "Lun 30 nov",
+      "event": "Reacción de los mercados al 29-N + morosidad (Banco de España)",
+      "why": "Bolsa, prima de riesgo y Euríbor tras conocerse el nuevo Parlamento."
     },
     {
       "date": "Mar 1 dic",
@@ -2033,9 +2042,9 @@
     }
   ],
   "number_of_day": {
-    "value": "38,6 millones",
-    "label": "Personas llamadas a votar mañana en las elecciones generales",
-    "context": "El resultado decidirá el rumbo de la política de vivienda: mantener la Ley de Vivienda y los topes al alquiler, o derogarlos y bajar los impuestos a la compra. Para el mercado inmobiliario es la decisión regulatoria más importante en años."
+    "value": "45,6 %",
+    "label": "Participación a las 14:00 en las elecciones generales",
+    "context": "Es cinco puntos más que en 2023 y un récord a esa hora. Una participación alta suele indicar mucha movilización; aún falta el voto por correo, que se suma al final del recuento."
   },
   "programs": {
     "title": "Vivienda en el 29-N: qué propone cada partido",
@@ -2258,7 +2267,7 @@
     },
     {
       "topic": "Petróleo Brent",
-      "now": "95,4 $ (cierre 27/11/2026; +3 % semanal)",
+      "now": "95,4 $ (cierre 27/11/2026); la OPEP+ mantiene la producción en el 1T 2027",
       "items": [
         {
           "source": "Bankinter",
