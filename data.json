@@ -1,50 +1,50 @@
 {
-  "updated": "2026-11-29T17:30:00+01:00",
-  "edition": "Domingo 29 de noviembre de 2026",
-  "headline": "España vota en unas generales con participación récord a las 14:00 (45,6 %), la OPEP+ mantiene su producción y bitcoin cae por debajo de los 59.000 dólares.",
+  "updated": "2026-11-30T17:30:00+01:00",
+  "edition": "Lunes 30 de noviembre de 2026",
+  "headline": "El PP gana el 29-N con 134 escaños y suma mayoría absoluta con Vox, Sánchez dimite como líder del PSOE y el nuevo Gobierno prepara la derogación de la Ley de Vivienda; la prima de riesgo baja a 54 puntos.",
   "brief_60s": [
-    "Elecciones generales: la participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023 y récord a esa hora; los colegios cierran a las 20:00.",
-    "Los resultados provisionales se esperan hacia las 22:30; la jornada transcurre con normalidad, con incidencias puntuales y una denuncia del PP en Toledo.",
-    "La OPEP+ mantiene su producción en el primer trimestre de 2027 y pide proteger las rutas marítimas; el Brent cerró el viernes en 95,4 $.",
-    "Bitcoin cae por debajo de los 59.000 $ con ocho sesiones seguidas de salidas de los ETF; el oro cerró la semana en 3.640 $.",
-    "El Hierro recupera 14 cadáveres de un cayuco y Murcia recurre para impedir la llegada a Cartagena del carguero hundido en Ibiza."
+    "El PP gana las elecciones con 134 escaños; con Vox (52) suma mayoría absoluta. El PSOE logra 116 y Frente Amplio 10.",
+    "Pedro Sánchez dimite como secretario general del PSOE y no recogerá su acta; Abascal quiere negociar 'pronto' el Gobierno con Feijóo.",
+    "Mercados: el Ibex abre al alza (+1,25 %) pero queda plano; la prima de riesgo baja a 54 pb y el bono al 3,80 %. El Nikkei supera los 60.000 puntos.",
+    "El Euríbor cierra noviembre en el 3,314 %, máximo desde julio de 2024; la inflación alemana baja al 2,6 % y el Brent sube a 96 $ tras la OPEP+.",
+    "Vivienda: PP y Vox coinciden en derogar la Ley de Vivienda, bajar el IVA y aprobar una nueva Ley del Suelo; el sector del alquiler pide acabar con las zonas tensionadas."
   ],
   "ukio_takeaways": [
-    "Compradores: el resultado de esta noche marcará la fiscalidad de la compra (IVA e ITP) y el futuro de los topes al alquiler; conviene esperar a conocer la mayoría antes de cerrar operaciones sensibles a impuestos.",
-    "Vendedores: la reacción de la prima de riesgo y del Euríbor el lunes dirá si la financiación se encarece; con precios en máximos, la negociación seguirá favoreciendo al comprador mientras haya incertidumbre.",
-    "Inversores y fondos: una mayoría clara reduciría la incertidumbre regulatoria y podría reactivar las operaciones en espera en Barcelona; un resultado fragmentado alargaría la pausa."
+    "Compradores: si se aprueban el IVA del 4 % para jóvenes y los avales del 100 %, comprar obra nueva será más barato en 2027; hasta entonces, las hipotecas siguen caras (Euríbor de noviembre en el 3,314 %).",
+    "Vendedores y propietarios en Barcelona: la derogación de la Ley de Vivienda acabaría con los topes estatales, pero la regulación catalana del alquiler de temporada y habitaciones sigue vigente; prudencia antes de reposicionar edificios con inquilinos.",
+    "Inversores y fondos: la mayoría absoluta y la prima en 54 pb dan estabilidad; los fondos y las promotoras ganan atractivo, aunque Vox propone más impuestos a los fondos: el pacto definirá la fiscalidad final."
   ],
   "today": [
     {
-      "time": "9:00-20:00",
-      "event": "Elecciones generales",
-      "why": "Se eligen 350 diputados y 209 senadores; la política de vivienda depende del resultado."
+      "time": "—",
+      "event": "Reunión de la Ejecutiva del PSOE: dimisión de Sánchez",
+      "why": "Una gestora dirigirá el partido hasta un nuevo congreso."
     },
     {
-      "time": "18:30",
-      "event": "Segundo avance de participación (Interior)",
-      "why": "A las 14:00 era del 45,6 %, récord a esa hora."
+      "time": "9:00",
+      "event": "Apertura de los mercados tras el 29-N",
+      "why": "El Ibex sube un 1,25 % al inicio y después se desinfla; la prima baja a 54 pb."
     },
     {
-      "time": "22:30",
-      "event": "Resultados provisionales",
-      "why": "Marcarán la reacción de la bolsa, la prima de riesgo y el Euríbor el lunes."
+      "time": "14:00",
+      "event": "IPC preliminar de Alemania: 2,6 %",
+      "why": "Anticipa una bajada de la inflación de la eurozona, que se publica mañana."
     },
     {
       "time": "—",
-      "event": "Reunión de la OPEP+",
-      "why": "Acuerda mantener la producción en el primer trimestre de 2027."
+      "event": "Cierre de noviembre del Euríbor (3,314 %)",
+      "why": "Es el índice con el que se revisan las hipotecas de diciembre."
     }
   ],
   "markets": {
-    "asof": "Fin de semana: bolsas cerradas · Ibex, DAX, CAC, FTSE y Wall Street: cierre del viernes 27/11 · Euro Stoxx 50: mediodía 27/11 · Nikkei: cierre 27/11 · Brent y oro: cierre 27/11 · EUR/USD y bono EE. UU.: 27/11 (intradía) · DXY: 25/11 · Euríbor, bono español y prima: último dato del 27/11 · Bitcoin, Ethereum y XRP: 29/11 · Cardano: 26/11",
+    "asof": "Ibex: 15:23 del 30/11 · DAX y CAC: mediodía 30/11 · Euro Stoxx 50: 15:41 del 30/11 · FTSE: cierre 27/11 · Wall Street: apertura 30/11 · Nikkei: cierre 30/11 · Brent (enero), oro y bono EE. UU.: 30/11 · EUR/USD: 27/11 (cifras contradictorias hoy) · DXY: 25/11 · Bitcoin y Ethereum: 30/11 · XRP: 29/11 · Cardano: 26/11",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 19386.6,
-        "change_pct": 1.72,
+        "value": 19396.0,
+        "change_pct": 0.04,
         "history": [
           19742.5,
           19965.5,
@@ -60,16 +60,17 @@
           18765.0,
           19011.6,
           19335.0,
-          19386.6
+          19386.6,
+          19396.0
         ],
-        "why": "Cierre del viernes: sube un 1,72 % y un 2,72 % en la semana, sin ningún valor en rojo en el balance semanal, y llega al 29-N por encima de los 19.300 puntos. Acumula un +12 % en el año."
+        "why": "Abrió con subidas del 1,25 % (19.628) tras la mayoría de PP y Vox, pero borró casi todo el avance: el resultado ya estaba descontado. Cierra noviembre en positivo."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7297.49,
-        "change_pct": 1.6,
+        "value": 7318.0,
+        "change_pct": 0.3,
         "history": [
           7416.59,
           7340.53,
@@ -81,16 +82,17 @@
           7201.68,
           7182.78,
           7230.44,
-          7297.49
+          7297.49,
+          7318.0
         ],
-        "why": "Cierre del viernes (sesión corta): sube un 5,6 % en la semana, la mejor desde abril de 2025, aunque necesita un lunes muy fuerte para evitar su peor noviembre desde 2008."
+        "why": "Abre en positivo y prolonga su mejor semana desde abril de 2025, aunque cierra noviembre con pérdidas (≈ −3 %)."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24129.5,
-        "change_pct": 2.31,
+        "value": 24264.0,
+        "change_pct": 0.6,
         "history": [
           24509.76,
           24328.38,
@@ -102,16 +104,17 @@
           23733.0,
           23585.8,
           23778.63,
-          24129.5
+          24129.5,
+          24264.0
         ],
-        "why": "Cierre del viernes: las tecnológicas y los chips de IA lideran el rebote; +6,7 % en la semana tras rozar el mercado bajista el miércoles."
+        "why": "Los chips (Broadcom, Micron) siguen tirando al alza tras el rebote de la semana pasada."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 50774.94,
-        "change_pct": 1.18,
+        "value": 50863.0,
+        "change_pct": 0.2,
         "history": [
           51608.17,
           50759.42,
@@ -122,16 +125,17 @@
           50021.0,
           50182.95,
           50526.89,
-          50774.94
+          50774.94,
+          50863.0
         ],
-        "why": "Cierre del viernes: sube casi 600 puntos y un 5,5 % en la semana, su mayor alza semanal desde 2022."
+        "why": "Sube con moderación en la última sesión de noviembre."
       },
       {
         "id": "dax",
         "label": "DAX",
         "region": "Alemania",
-        "value": 25441.0,
-        "change_pct": 0.9,
+        "value": 25486.9,
+        "change_pct": 0.22,
         "history": [
           26403.64,
           26074.04,
@@ -143,16 +147,17 @@
           25039.08,
           24702.13,
           25424.01,
-          25441.0
+          25441.0,
+          25486.9
         ],
-        "why": "Cierre del viernes: prolonga el rebote con los chips y la industria, a medida que se calman las dudas sobre la IA."
+        "why": "Sube ligeramente impulsado por la tecnología, con la inflación alemana bajando al 2,6 % en noviembre."
       },
       {
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8156.0,
-        "change_pct": 0.58,
+        "value": 8175.0,
+        "change_pct": 0.23,
         "history": [
           8313.71,
           8228.0,
@@ -164,9 +169,10 @@
           8081.14,
           8093.0,
           8133.86,
-          8156.0
+          8156.0,
+          8175.0
         ],
-        "why": "Cierre del viernes: sube menos que sus vecinos tras la revisión a la baja del PIB francés (−0,2 % en el tercer trimestre)."
+        "why": "Avanza poco: S&P ha rebajado a negativa la perspectiva de la deuda francesa por el aumento del endeudamiento y la falta de consenso político."
       },
       {
         "id": "ftse",
@@ -185,14 +191,14 @@
           10687.26,
           10699.0
         ],
-        "why": "Cierre del viernes: las mineras tiran del índice gracias al rebote del oro, la plata y el cobre."
+        "why": "Cierre del viernes (10.698,8). Hoy sube en torno a un 0,1 % a mediodía, sin dato de nivel fiable."
       },
       {
         "id": "stoxx50",
         "label": "Euro Stoxx 50",
         "region": "Eurozona",
-        "value": 6085.6,
-        "change_pct": 1.18,
+        "value": 6115.68,
+        "change_pct": 0.43,
         "history": [
           6295.0,
           6212.11,
@@ -203,16 +209,17 @@
           6072.15,
           6011.25,
           5894.46,
-          6085.6
+          6085.6,
+          6115.68
         ],
-        "why": "Dato del mediodía del viernes (6.085,6, +1,18 %); no se ha publicado un cierre fiable. Consolida los 6.000 puntos."
+        "why": "Sube hasta máximos de una semana por la tecnología, antes del dato de inflación de la eurozona de mañana."
       },
       {
         "id": "nikkei",
         "label": "Nikkei 225",
         "region": "Japón",
-        "value": 58711.11,
-        "change_pct": 2.11,
+        "value": 60070.75,
+        "change_pct": 2.3,
         "history": [
           60459.58,
           61248.59,
@@ -224,9 +231,10 @@
           58644.63,
           57011.62,
           57499.16,
-          58711.11
+          58711.11,
+          60070.75
         ],
-        "why": "Cierre del viernes (Tokio no cotiza el fin de semana): +2,1 % con el rebote de los chips; la inflación de Tokio refuerza una subida de tipos del Banco de Japón."
+        "why": "Supera por primera vez los 60.000 puntos con el rebote de la tecnología asiática (el Kospi sube un 6,2 %)."
       }
     ],
     "fx_commodities": [
@@ -254,10 +262,10 @@
         "id": "brent",
         "label": "Brent",
         "unit": "$",
-        "value": 95.44,
+        "value": 96.4,
         "decimals": 2,
-        "change_pct": -1.2,
-        "note": "Primera subida semanal de noviembre (+3 %)",
+        "change_pct": 1.0,
+        "note": "Contrato de enero; −19 % en noviembre",
         "history": [
           95.4,
           91.82,
@@ -269,18 +277,19 @@
           89.11,
           87.8,
           92.03,
-          95.44
+          95.44,
+          96.4
         ],
-        "why": "Cierre del viernes (95,4 $, +3 % semanal). Hoy la OPEP+ acuerda mantener su producción en el primer trimestre de 2027 y pide proteger las rutas marítimas, en alusión a Ormuz."
+        "why": "Sube un 1 % después de que la OPEP+ mantenga la producción del primer trimestre de 2027 y por la tensión en Ormuz, aunque noviembre se salda con una caída cercana al 19 %."
       },
       {
         "id": "gold",
         "label": "Oro",
         "unit": "$/oz",
-        "value": 3640.84,
+        "value": 3673.19,
         "decimals": 0,
-        "change_pct": 2.1,
-        "note": "Rebota desde mínimos de agosto de 2025",
+        "change_pct": 0.6,
+        "note": "−5,4 % en noviembre",
         "history": [
           3874,
           3888.1,
@@ -289,9 +298,10 @@
           3623.9,
           3516,
           3633,
-          3640.84
+          3640.84,
+          3673.19
         ],
-        "why": "Cierre del viernes: sube un 2,1 % tras tocar el miércoles su nivel más bajo desde agosto de 2025, ayudado por una pausa en la subida del dólar."
+        "why": "Sigue recuperándose desde mínimos de agosto de 2025, pero cierra noviembre con una caída del 5,4 % por la fortaleza del dólar y las subidas de tipos previstas."
       },
       {
         "id": "dxy",
@@ -313,10 +323,10 @@
         "id": "us10y",
         "label": "Bono EE. UU. 10a",
         "unit": "%",
-        "value": 4.92,
+        "value": 4.95,
         "decimals": 2,
         "change_pct": null,
-        "note": "Repunta desde el mínimo del 4,80 % del miércoles",
+        "note": "Roza el 5 %",
         "history": [
           5.14,
           5.12,
@@ -324,9 +334,10 @@
           4.95,
           4.89,
           4.86,
-          4.92
+          4.92,
+          4.95
         ],
-        "why": "Sube porque la calma en las bolsas reduce la demanda de deuda como refugio y la Fed se prepara para subir tipos."
+        "why": "Sube hacia el 5 % porque los inversores salen de la deuda refugio y esperan una subida de la Fed en diciembre."
       },
       {
         "id": "fed",
@@ -346,9 +357,9 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 58840,
-        "chg_24h": null,
-        "chg_7d": -3.4,
+        "usd": 59385.35,
+        "chg_24h": -0.96,
+        "chg_7d": -2.7,
         "history": [
           81004,
           75780,
@@ -368,17 +379,18 @@
           60746,
           61579,
           59853,
-          58840
+          58840,
+          59385.35
         ],
-        "why": "Cae por debajo de los 59.000 $: los ETF de EE. UU. encadenan ocho sesiones de salidas y el índice de miedo y codicia baja a 10 ('miedo extremo')."
+        "why": "No consigue superar los 60.000 $ y cae brevemente por debajo de 59.000 $; cierra noviembre con salidas récord de los ETF."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1630.52,
-        "chg_24h": null,
-        "chg_7d": 0.7,
+        "usd": 1657.17,
+        "chg_24h": 0.15,
+        "chg_7d": -2.9,
         "history": [
           2240,
           1930,
@@ -395,9 +407,10 @@
           1696.93,
           1738.18,
           1659.28,
-          1630.52
+          1630.52,
+          1657.17
         ],
-        "why": "Retrocede hacia los 1.630 $ arrastrado por bitcoin y por la falta de compradores."
+        "why": "Estable en torno a 1.650 $, muy lejos de los 2.218 $ de hace un mes."
       },
       {
         "id": "xrp",
@@ -456,9 +469,9 @@
       "change": 0.013,
       "change_unit": "pp",
       "date": "27/11/2026 (diario)",
-      "detail": "Media provisional de noviembre: 3,313 % (mes más caro del año)",
+      "detail": "Media de noviembre: 3,314 % (casi cerrada), la más alta desde julio de 2024 y 1,1 puntos más que hace un año",
       "source": "Euribordiario",
-      "url": "https://www.euribordiario.es/noticias/euribor-actualizado-hoy-media-a-27-noviembre-3313",
+      "url": "https://www.euribordiario.es/noticias/euribor-30-noviembre-2026-media-mes-3314",
       "history": [
         3.247,
         3.239,
@@ -474,9 +487,9 @@
         3.328,
         3.341
       ],
-      "next_release": "2026-11-30",
+      "next_release": "2026-12-01",
       "good_when": "down",
-      "why": "Repunta tras dos bajadas: el mercado sigue descontando una subida del BCE al 2,75 % el 17 de diciembre."
+      "why": "Cierra noviembre como el mes más caro del año para las hipotecas: el mercado descuenta una subida del BCE el 17 de diciembre."
     },
     {
       "id": "bce",
@@ -564,15 +577,15 @@
     {
       "id": "bono10",
       "label": "Bono España 10a",
-      "value": 3.86,
+      "value": 3.802,
       "unit": "%",
       "decimals": 2,
-      "change": 0.017,
+      "change": -0.039,
       "change_unit": "pp",
-      "date": "27/11/2026 (intradía)",
-      "detail": "Prima de riesgo: ≈59 pb",
+      "date": "30/11/2026",
+      "detail": "Prima de riesgo: 54 pb",
       "source": "El Boletín",
-      "url": "https://www.elboletin.com/el-ibex-35-acelera-su-subida-al-145-a-media-sesion-y-supera-los-19-300-puntos/",
+      "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
       "history": [
         3.952,
         3.962,
@@ -582,24 +595,25 @@
         3.838,
         3.868,
         3.843,
-        3.86
+        3.86,
+        3.802
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Repunta ligeramente porque la vuelta del apetito por las bolsas reduce la demanda de deuda como refugio."
+      "why": "Baja al 3,80 % tras las elecciones: la mayoría clara de PP y Vox reduce la incertidumbre y el resultado ya estaba descontado."
     },
     {
       "id": "prima",
       "label": "Prima de riesgo",
-      "value": 59,
+      "value": 54,
       "unit": " pb",
       "decimals": 0,
-      "change": -2,
+      "change": -5,
       "change_unit": "pb",
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "detail": "Diferencial del bono español frente al alemán a 10 años (corrige el dato de 65 pb publicado ayer)",
       "source": "El Boletín",
-      "url": "https://www.elboletin.com/el-ibex-35-acelera-su-subida-al-145-a-media-sesion-y-supera-los-19-300-puntos/",
+      "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
       "history": [
         45,
         65,
@@ -608,11 +622,12 @@
         59,
         61,
         61,
-        59
+        59,
+        54
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Baja a unos 59 pb a dos días de las elecciones: el mercado no ve riesgo fiscal en el resultado, gane quien gane."
+      "why": "Baja a 54 pb: los inversores ven un Gobierno con mayoría estable y no esperan riesgos fiscales a corto plazo."
     }
   ],
   "real_estate": {
@@ -696,13 +711,40 @@
   "news": {
     "politica": [
       {
+        "title": "El PP gana las elecciones con 134 escaños y suma mayoría absoluta con Vox",
+        "summary": "El PSOE obtiene 116, Vox sube a 52 (+19) y Frente Amplio 10; queda pendiente el voto exterior (CERA), que puede mover algún escaño.",
+        "impact": "Alto",
+        "source": "Público",
+        "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html",
+        "time": "29/11",
+        "new": true
+      },
+      {
+        "title": "Sánchez dimite como secretario general del PSOE",
+        "summary": "No recogerá su acta de diputado; una gestora dirigirá el partido hasta un nuevo congreso. Sigue como presidente en funciones.",
+        "impact": "Alto",
+        "source": "El Diario de Madrid",
+        "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "Abascal quiere negociar 'pronto' el Gobierno con Feijóo",
+        "summary": "Vox usará sus 52 escaños y no descarta ninguna fórmula, de coalición o de apoyo a la investidura.",
+        "impact": "Alto",
+        "source": "El Español",
+        "url": "https://www.elespanol.com/espana/politica/20261130/abascal-advierte-sanchez-pasar-pagina-no-impunidad-espera-negociar-pronto-gobierno-feijoo/1003744478191_0.html",
+        "time": "30/11",
+        "new": true
+      },
+      {
         "title": "La participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023",
         "summary": "Es un récord a esa hora; Valencia es la provincia con más participación (51,6 %). El voto por correo se suma al final.",
         "impact": "Alto",
         "source": "El Debate",
         "url": "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
         "time": "29/11",
-        "new": true
+        "new": false
       },
       {
         "title": "España elige 350 diputados y 209 senadores",
@@ -711,37 +753,28 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
         "time": "29/11",
-        "new": true
-      },
-      {
-        "title": "La jornada transcurre con normalidad",
-        "summary": "Todas las mesas se constituyeron; quince colegios amplían su horario por incidencias y se resolvieron los fallos con el DNI digital.",
-        "impact": "Medio",
-        "source": "Libertad Digital",
-        "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
-        "time": "29/11",
-        "new": true
-      },
-      {
-        "title": "Jornada de reflexión: mañana votan 38,6 millones de personas",
-        "summary": "Sin actos de campaña ni encuestas; los colegios abren a las 9:00 y cierran a las 20:00, cuando empieza el escrutinio.",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/espana/20261128/elecciones-generales-directo-resultados-encuestas-ultima-hora-pedro-sanchez-psoe-pp-vox-espana-sondeos-partidos-2026-29n/1003744475855_10.html",
-        "time": "28/11",
-        "new": false
-      },
-      {
-        "title": "Los candidatos pasan la jornada de reflexión en familia",
-        "summary": "Sánchez combina descanso y deporte, y Feijóo viaja a Ceuta sin agenda pública.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/11/28/la-jornada-de-reflexion-del-29n-descanso-familia-deporte-y-un-viaje-de-feijoo-a-ceuta/",
-        "time": "28/11",
         "new": false
       }
     ],
     "economia": [
+      {
+        "title": "La prima de riesgo baja a 54 puntos tras las elecciones",
+        "summary": "El bono a 10 años cae al 3,80 %; los analistas no esperan grandes movimientos porque el resultado estaba descontado.",
+        "impact": "Alto",
+        "source": "El Boletín",
+        "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "El Euríbor cierra noviembre en el 3,314 %, máximo desde julio de 2024",
+        "summary": "Es 1,1 puntos más que hace un año: las hipotecas que se revisen con este dato subirán.",
+        "impact": "Alto",
+        "source": "Euribordiario",
+        "url": "https://www.euribordiario.es/noticias/euribor-30-noviembre-2026-media-mes-3314",
+        "time": "30/11",
+        "new": true
+      },
       {
         "title": "La inflación baja al 4,1 % en noviembre",
         "summary": "El IPC adelantado cae ocho décimas por el abaratamiento de los carburantes; la subyacente baja al 2,6 %. Es el nivel más bajo desde julio.",
@@ -768,24 +801,6 @@
         "url": "https://www.euribordiario.es/noticias/euribor-actualizado-hoy-media-a-27-noviembre-3313",
         "time": "27/11",
         "new": false
-      },
-      {
-        "title": "Las actas del BCE muestran apoyo a una nueva subida de tipos",
-        "summary": "Un número importante de consejeros veía argumentos para subir ya en octubre; el mercado da por probable una subida en diciembre.",
-        "impact": "Alto",
-        "source": "Investing.com",
-        "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-actas-del-bce-petroleo-y-wall-street-3944502",
-        "time": "26/11",
-        "new": false
-      },
-      {
-        "title": "El Euríbor baja al 3,328 %, su mayor caída en más de dos semanas",
-        "summary": "La media provisional de noviembre se queda en el 3,31 %, la más alta del año.",
-        "impact": "Medio",
-        "source": "Euribor.com.es",
-        "url": "https://www.euribor.com.es/2026/11/26/euribor-gracias/",
-        "time": "26/11",
-        "new": false
       }
     ],
     "sociedad": [
@@ -796,7 +811,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
         "time": "29/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Murcia recurre para impedir la llegada a Cartagena del carguero hundido en Ibiza",
@@ -805,7 +820,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
         "time": "29/11",
-        "new": true
+        "new": false
       },
       {
         "title": "El carguero hundido cerca de Ibiza será remolcado a Cartagena",
@@ -837,13 +852,31 @@
     ],
     "mundo_geo": [
       {
+        "title": "EE. UU. destruye una embarcación iraní que intentaba minar Ormuz",
+        "summary": "Irán dice estar preparado para romper el bloqueo estadounidense.",
+        "impact": "Alto",
+        "source": "Radiomundo",
+        "url": "https://enperspectiva.uy/en-perspectiva-programa/noticias-del-lunes-30-de-noviembre-de-2026/",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "Rusia ataca instalaciones energéticas en seis regiones de Ucrania",
+        "summary": "Dos muertas en Zaporiyia y Odesa.",
+        "impact": "Alto",
+        "source": "Euronews",
+        "url": "https://es.euronews.com/video/2026/11/30/ultimas-noticias-30-noviembre-2026-manana",
+        "time": "30/11",
+        "new": true
+      },
+      {
         "title": "Colonos israelíes queman un garaje con 30 coches en Hebrón",
         "summary": "Nuevo episodio de violencia en Cisjordania.",
         "impact": "Medio",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/11/29/temas-del-dia-de-internacional-del-domingo-29-de-noviembre-1200-gmt/",
         "time": "29/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Los hutíes atacan la refinería saudí de Jazan",
@@ -862,27 +895,36 @@
         "url": "https://www.elespanol.com/mundo/america/eeuu/20261126/trump-mal-amigo-frena-acuerdos-rusia-impone-nuevos-aranceles-china-pese-cercania-xi-putin/1003744472377_0.html",
         "time": "26/11",
         "new": false
-      },
-      {
-        "title": "Tres petroleros arden tras chocar con minas en Ormuz",
-        "summary": "La Armada iraní informa del incidente con buques escoltados por EE. UU.; aun así, el Brent baja a unos 89 $, cerca de mínimos de tres meses.",
-        "impact": "Alto",
-        "source": "France 24",
-        "url": "https://www.france24.com/es/medio-oriente/20261124-oriente-medio-ocho-palestinos-mueren-en-ataques-israel%C3%ADes-tres-petroleros-chocan-con-minas-en-ormuz",
-        "time": "24/11",
-        "new": false
-      },
-      {
-        "title": "Irán, dispuesto a reabrir Ormuz si hay acuerdo con EE. UU.",
-        "summary": "Teherán se abre a reabrir el estrecho, aunque rechaza sacar del país su uranio enriquecido; una salida al conflicto abarataría el petróleo.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/11/22/temas-del-dia-de-efe-internacional-del-domingo-22-de-noviembre-1200-gmt/",
-        "time": "22/11",
-        "new": false
       }
     ],
     "mundo_eco": [
+      {
+        "title": "S&P rebaja a negativa la perspectiva de la deuda de Francia",
+        "summary": "Mantiene la nota A+, pero alerta del aumento de la deuda y la falta de consenso político.",
+        "impact": "Alto",
+        "source": "Radiomundo",
+        "url": "https://enperspectiva.uy/en-perspectiva-programa/noticias-del-lunes-30-de-noviembre-de-2026/",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "La inflación alemana baja al 2,6 % en noviembre",
+        "summary": "Mínimo desde junio; mañana se publica el dato de la eurozona (previsión: 3,9 %).",
+        "impact": "Medio",
+        "source": "Demócrata",
+        "url": "https://www.democrata.es/economia/la-inflacion-en-alemania-se-enfria-en-noviembre-hasta-el-2-6/",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "El Brent sube a 96,4 $ tras la decisión de la OPEP+",
+        "summary": "La alianza mantiene su producción hasta marzo y aplaza las cuotas de 2027; el crudo cierra noviembre con una caída cercana al 19 %.",
+        "impact": "Medio",
+        "source": "El Boletín",
+        "url": "https://www.elboletin.com/el-petroleo-brent-sube-hasta-los-9640-dolares-tras-la-decision-de-la-opep-y-la-tension-en-ormuz/",
+        "time": "30/11",
+        "new": true
+      },
       {
         "title": "La OPEP+ mantiene su producción en el primer trimestre de 2027",
         "summary": "Siete países acuerdan no cambiar las cuotas y piden proteger las rutas marítimas; la revisión de capacidades sigue abierta.",
@@ -890,7 +932,7 @@
         "source": "El Economista",
         "url": "https://eleconomista.es/mercados-cotizaciones/noticias/14032072/11/26/la-opep-mantendra-sin-cambios-las-cuotas-de-petroleo-a-principios-de-2027.html",
         "time": "29/11",
-        "new": true
+        "new": false
       },
       {
         "title": "El Brent cierra en 95,4 $ y logra su primera subida semanal de noviembre",
@@ -900,36 +942,27 @@
         "url": "https://www.infobae.com/america/mundo/2026/11/27/el-brent-registra-una-subida-semanal-por-los-riesgos-sobre-el-suministro-mundial/",
         "time": "27/11",
         "new": false
-      },
-      {
-        "title": "Francia: la inflación baja al 3,2 % y el PIB del tercer trimestre se revisa a −0,2 %",
-        "summary": "Datos débiles en las grandes economías de la eurozona; la inflación de la zona euro se publica el martes.",
-        "impact": "Medio",
-        "source": "FXStreet",
-        "url": "https://www.fxstreet.es/news/el-euro-retrocede-ligeramente-dentro-del-rango-presionado-por-los-debiles-datos-de-paises-clave-de-la-eurozona-202611270950",
-        "time": "27/11",
-        "new": false
-      },
-      {
-        "title": "SAP prepara un nuevo ajuste que podría afectar a 10.000 empleados",
-        "summary": "La tecnológica alemana reestructura su plantilla en todo el mundo.",
-        "impact": "Medio",
-        "source": "Bolsamanía",
-        "url": "https://bolsamania.com/noticias/economia/cinco-noticias-mas-importantes-viernes-27-noviembre--24306790.html",
-        "time": "27/11",
-        "new": false
-      },
-      {
-        "title": "El Brent se acerca a los 95 dólares por los ataques hutíes a refinerías saudíes",
-        "summary": "Los ataques a Ras Tanura y Jazan y las minas en Ormuz elevan el crudo antes de la OPEP+ del domingo.",
-        "impact": "Alto",
-        "source": "El Periódico de la Energía",
-        "url": "https://elperiodicodelaenergia.com/el-petroleo-de-brent-sube-un-3-5-hasta-94-6-dolares-tras-el-ataque-huti-a-una-refineria-saudi",
-        "time": "27/11",
-        "new": false
       }
     ],
     "mercados": [
+      {
+        "title": "El Ibex abre al alza tras el 29-N, pero borra la subida",
+        "summary": "Llegó a subir un 1,25 % (19.628) y a media tarde quedaba plano en 19.396: el resultado ya estaba descontado.",
+        "impact": "Alto",
+        "source": "Bolsamanía",
+        "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-sube-un-004-hasta-19396-puntos--24323474.html",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "El Nikkei supera por primera vez los 60.000 puntos",
+        "summary": "Sube un 2,3 % y el Kospi un 6,2 % con el rebote de la tecnología.",
+        "impact": "Medio",
+        "source": "Dólar Hoy",
+        "url": "https://dolarhoy.com/mercado/wall-street-sube-en-la-previa-pero-va-camino-a-su-peor-noviembre-desde-2008-2026113011260",
+        "time": "30/11",
+        "new": true
+      },
       {
         "title": "El oro rebota un 2,1 % y cierra la semana en 3.640 dólares",
         "summary": "Se aleja de su mínimo desde agosto de 2025 gracias a una pausa del dólar.",
@@ -937,7 +970,7 @@
         "source": "Portafolio",
         "url": "https://www.portafolio.co/internacional/el-oro-recupera-terreno-con-un-alza-de-us-3-640-este-27-de-noviembre-esto-impulso-la-recuperacion-del-metal-507248",
         "time": "27/11",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex sube un 2,7 % en la semana y llega al 29-N en 19.386 puntos",
@@ -956,27 +989,18 @@
         "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
         "time": "27/11",
         "new": false
-      },
-      {
-        "title": "El Ibex supera los 19.300 puntos y encamina una semana positiva",
-        "summary": "Sube cerca de un 1,5 % a media sesión tras el rebote del 2,3 % del jueves (cierre en 19.057,9).",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744474361_10.html",
-        "time": "27/11",
-        "new": false
-      },
-      {
-        "title": "Wall Street rebota en la sesión corta del Black Friday",
-        "summary": "El Dow sube un 0,7 % y el Nasdaq un 0,8 %, aunque el S&P 500 encamina su peor noviembre desde 2008.",
-        "impact": "Medio",
-        "source": "Benzinga",
-        "url": "https://es.benzinga.com/news/usa/indices/wall-street-hoy-dow-jones-sp500-nasdaq-spacex-palo-alto-hp-271126",
-        "time": "27/11",
-        "new": false
       }
     ],
     "cripto": [
+      {
+        "title": "Bitcoin no logra superar los 60.000 dólares",
+        "summary": "Cierra noviembre con salidas récord de los ETF y el ether, un 25 % por debajo de hace un mes.",
+        "impact": "Medio",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/tecno/2026/11/30/criptomonedas-valor-de-las-principales-divisas-digitales-hoy-lunes-30-de-noviembre/",
+        "time": "30/11",
+        "new": true
+      },
       {
         "title": "Bitcoin cae por debajo de los 59.000 dólares",
         "summary": "Los ETF de EE. UU. suman ocho sesiones de salidas y el sentimiento está en 'miedo extremo'.",
@@ -984,7 +1008,7 @@
         "source": "Infobae",
         "url": "https://infobae.com/tecno/2026/11/29/el-precio-de-bitcoin-para-este-dia",
         "time": "29/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Bitcoin vuelve a perder los 60.000 dólares",
@@ -1012,18 +1036,36 @@
         "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-precio-cotizacion-y-variacion-del-mercado-al-26-de-noviembre-nid26112026/",
         "time": "26/11",
         "new": false
-      },
-      {
-        "title": "Bitcoin rebota por encima de los 60.000 dólares",
-        "summary": "Recupera parte del desplome del viernes, aunque la tendencia de fondo sigue siendo bajista.",
-        "impact": "Medio",
-        "source": "DiarioBitcoin",
-        "url": "https://diariobitcoin.com/analisis/bitcoin-rebota-pero-la-tendencia-sigue-bajo-presion-el-22-de-noviembre-de-2026",
-        "time": "22/11",
-        "new": false
       }
     ],
     "inmo_espana": [
+      {
+        "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
+        "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "Las promotoras, entre los sectores que más pueden ganar con un Gobierno PP-Vox",
+        "summary": "Los analistas destacan a las inmobiliarias cotizadas si se impulsa la oferta de suelo.",
+        "impact": "Medio",
+        "source": "Capital",
+        "url": "https://capital.es/actualidad/estos-son-los-sectores-que-podrian-beneficiarse-de-un-gobierno-pp-vox/239302",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "Colliers: operaciones de más de 20 millones en zonas de la Costa del Sol antes impensables",
+        "summary": "El lujo sigue atrayendo capital internacional.",
+        "impact": "Bajo",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/925154-colliers-se-han-cerrado-operaciones-de-mas-de-20-millones-en-zonas-de-la-costa-del",
+        "time": "30/11",
+        "new": true
+      },
       {
         "title": "La vivienda de lujo en el centro de Sevilla vale hasta un 80 % más que hace 10 años",
         "summary": "Las zonas exclusivas casi duplican la revalorización media de la ciudad desde 2016.",
@@ -1031,7 +1073,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/28/924553-la-vivienda-de-lujo-en-el-centro-de-sevilla-vale-hoy-hasta-un-80-mas-que-hace-10",
         "time": "28/11",
-        "new": true
+        "new": false
       },
       {
         "title": "Los pisos se encarecen un 91 % desde los mínimos de 2013",
@@ -1067,33 +1109,6 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/26/926425-el-indice-registral-de-actividad-inmobiliaria-retrocede-un-0-5-en-el-tercer",
         "time": "26/11",
-        "new": false
-      },
-      {
-        "title": "Los municipios del entorno de Madrid y Barcelona se encarecen más que las capitales",
-        "summary": "El precio crece a un ritmo más de dos veces superior, con subidas de hasta 74.000 € en un año.",
-        "impact": "Medio",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/ultimas-noticias/",
-        "time": "26/11",
-        "new": false
-      },
-      {
-        "title": "España suma 260.000 desahucios desde 2018",
-        "summary": "Una media de 88 al día durante las dos legislaturas de Sánchez, según datos oficiales.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/25/925856-las-dos-legislaturas-de-pedro-sanchez-terminan-con-260-000-desahucios",
-        "time": "25/11",
-        "new": false
-      },
-      {
-        "title": "Comprar casa sale más barato en estas comunidades",
-        "summary": "Varias autonomías rebajan impuestos a la compra; Madrid deja el ITP en el 4 % para menores de 40 años.",
-        "impact": "Medio",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/25/925699-comprar-casa-sale-mas-barato-en-estas-ccaa-las-nuevas-rebajas-de-impuestos",
-        "time": "25/11",
         "new": false
       }
     ],
@@ -1173,6 +1188,33 @@
     ],
     "regulacion": [
       {
+        "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
+        "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "Las diez propuestas de Vox en vivienda",
+        "summary": "IVA del 0 % en la primera casa, más impuestos a los fondos y desalojo de okupas en 24 horas; serán parte de la negociación con el PP.",
+        "impact": "Alto",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14032299/11/26/las-diez-propuestas-de-vox-en-vivienda-eliminar-el-iva-de-la-primera-casa-gravar-a-los-fondos-y-desalojar-a-los-okupas-en-24-horas.html",
+        "time": "30/11",
+        "new": true
+      },
+      {
+        "title": "Alquiler Seguro pide al nuevo Gobierno derogar la Ley de Vivienda y las zonas tensionadas",
+        "summary": "El sector del alquiler reclama acabar con los topes para recuperar la oferta.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926910-alquiler-seguro-pide-al-nuevo-gobierno-derogar-la-ley-de-vivienda-y-las-zonas",
+        "time": "30/11",
+        "new": true
+      },
+      {
         "title": "7,5 millones de viviendas, en el punto de mira fiscal",
         "summary": "Las viviendas no habituales podrían pagar más impuestos con el nuevo decreto de vivienda.",
         "impact": "Alto",
@@ -1216,36 +1258,18 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/17/924725-el-gobierno-tramita-por-via-urgente-la-regulacion-de-los-proveedores-sociales-de",
         "time": "17/11",
         "new": false
-      },
-      {
-        "title": "Convalidado el decreto de vivienda: límites a fondos hasta 2030 y tope del 2 % al alquiler",
-        "summary": "La Diputación Permanente aprobó el RDL 29/2026 por 35 votos a 34. Limita hasta 2030 ciertas compras de vivienda por fondos y grandes tenedores, topa las subidas de alquiler al 2 % hasta 2027, permite prórrogas extraordinarias y crea la línea TU CASA de 10.000 millones.",
-        "impact": "Alto",
-        "source": "idealista",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/12/923779-la-diputacion-permanente-convalida-el-decreto-de-vivienda-y-rechaza-el-de",
-        "time": "12/11",
-        "new": false
-      },
-      {
-        "title": "Decae el decreto de alquileres indefinidos",
-        "summary": "El RDL 28/2026, que imponía prórrogas de cinco años e indemnizar al inquilino si no se renovaba, no fue convalidado y no llegará a aplicarse.",
-        "impact": "Alto",
-        "source": "Wolorent",
-        "url": "https://www.wolorent.com/blog/convalidacion-decreto-vivienda-diputacion-permanente-congreso",
-        "time": "12/11",
-        "new": false
-      },
-      {
-        "title": "Préstamos al 0 % para la primera vivienda",
-        "summary": "El decreto convalidado incluye financiación sin intereses con aval del Estado de hasta el 20 % del valor de la vivienda (máximo 50.000 €), a devolver en 10 años.",
-        "impact": "Alto",
-        "source": "idealista",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/12/923779-la-diputacion-permanente-convalida-el-decreto-de-vivienda-y-rechaza-el-de",
-        "time": "12/11",
-        "new": false
       }
     ],
     "hipotecas": [
+      {
+        "title": "El Euríbor cierra noviembre en el 3,314 %, máximo desde julio de 2024",
+        "summary": "Es 1,1 puntos más que hace un año: las hipotecas que se revisen con este dato subirán.",
+        "impact": "Alto",
+        "source": "Euribordiario",
+        "url": "https://www.euribordiario.es/noticias/euribor-30-noviembre-2026-media-mes-3314",
+        "time": "30/11",
+        "new": true
+      },
       {
         "title": "El Euríbor repunta al 3,341 %; la media de noviembre, en el 3,313 %",
         "summary": "Noviembre se encamina a cerrar como el mes más caro del año para las hipotecas.",
@@ -1280,15 +1304,6 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/2026/11/25/el-euribor-se-acerca-a-maximos-anuales-2/",
         "time": "25/11",
-        "new": false
-      },
-      {
-        "title": "El Euríbor sube al 3,376 %, a un paso del máximo del año",
-        "summary": "La media de noviembre (3,31 %) supera en más de un punto la de hace un año.",
-        "impact": "Alto",
-        "source": "Euribordiario",
-        "url": "https://www.euribordiario.es/noticias/euribor-hoy-aumenta-24-noviembre-2026-3308",
-        "time": "24/11",
         "new": false
       }
     ],
@@ -1424,6 +1439,15 @@
     ],
     "alquiler": [
       {
+        "title": "Alquiler Seguro pide al nuevo Gobierno derogar la Ley de Vivienda y las zonas tensionadas",
+        "summary": "El sector del alquiler reclama acabar con los topes para recuperar la oferta.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926910-alquiler-seguro-pide-al-nuevo-gobierno-derogar-la-ley-de-vivienda-y-las-zonas",
+        "time": "30/11",
+        "new": true
+      },
+      {
         "title": "Alquilar es ya 'misión imposible': 43 interesados por anuncio",
         "summary": "La oferta de alquiler permanente cae un 10 % anual y cada anuncio recibe cinco veces más contactos que en 2018.",
         "impact": "Alto",
@@ -1457,15 +1481,6 @@
         "source": "El Confidencial Digital",
         "url": "https://www.elconfidencialdigital.com/elconfidencialdigital/ecd-judicial/legal/barcelona-662-euros-habitacion-pese-alza-oferta/202611190947261503790.html",
         "time": "19/11",
-        "new": false
-      },
-      {
-        "title": "La oferta de alquiler en Barcelona cae un 25 %: solo 516 anuncios",
-        "summary": "Madrid tiene 4.142; 12 capitales no llegan a 30 pisos anunciados, según idealista.",
-        "impact": "Alto",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/america/agencias/2026/11/21/la-oferta-de-alquiler-no-alcanza-las-30-viviendas-en-12-capitales-espanolas-segun-idealista/",
-        "time": "21/11",
         "new": false
       }
     ],
@@ -1519,96 +1534,96 @@
     "hoy": {
       "politica": [
         {
-          "title": "La participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023",
-          "summary": "Es un récord a esa hora; Valencia es la provincia con más participación (51,6 %). El voto por correo se suma al final.",
+          "title": "El PP gana las elecciones con 134 escaños y suma mayoría absoluta con Vox",
+          "summary": "El PSOE obtiene 116, Vox sube a 52 (+19) y Frente Amplio 10; queda pendiente el voto exterior (CERA), que puede mover algún escaño.",
           "impact": "Alto",
-          "source": "El Debate",
-          "url": "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
+          "source": "Público",
+          "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html",
           "time": "29/11",
           "new": true
         },
         {
-          "title": "España elige 350 diputados y 209 senadores",
-          "summary": "Votan 38,6 millones de personas; los colegios cierran a las 20:00 y Interior prevé los resultados provisionales hacia las 22:30.",
+          "title": "Sánchez dimite como secretario general del PSOE",
+          "summary": "No recogerá su acta de diputado; una gestora dirigirá el partido hasta un nuevo congreso. Sigue como presidente en funciones.",
           "impact": "Alto",
+          "source": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html",
+          "time": "30/11",
+          "new": true
+        },
+        {
+          "title": "Abascal quiere negociar 'pronto' el Gobierno con Feijóo",
+          "summary": "Vox usará sus 52 escaños y no descarta ninguna fórmula, de coalición o de apoyo a la investidura.",
+          "impact": "Alto",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261130/abascal-advierte-sanchez-pasar-pagina-no-impunidad-espera-negociar-pronto-gobierno-feijoo/1003744478191_0.html",
+          "time": "30/11",
+          "new": true
+        },
+        {
+          "title": "Feijóo pide respeto a la salida de Sánchez",
+          "summary": "El PP celebra la victoria y prepara la negociación de la investidura.",
+          "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
-          "time": "29/11",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre-de-2026-1330-horas/",
+          "time": "30/11",
           "new": true
         },
         {
-          "title": "La jornada transcurre con normalidad",
-          "summary": "Todas las mesas se constituyeron; quince colegios amplían su horario por incidencias y se resolvieron los fallos con el DNI digital.",
-          "impact": "Medio",
-          "source": "Libertad Digital",
-          "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
-          "time": "29/11",
-          "new": true
-        },
-        {
-          "title": "El PP denuncia ante la Junta Electoral la actuación policial en cinco mesas de Toledo",
-          "summary": "Presentó una denuncia urgente ante la Junta Electoral Central.",
-          "impact": "Medio",
-          "source": "Libertad Digital",
-          "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
-          "time": "29/11",
-          "new": true
-        },
-        {
-          "title": "Los candidatos votan a primera hora",
-          "summary": "Feijóo vota en Madrid; Turull, en Parets del Vallès, y Aitor Esteban, en Zeberio.",
+          "title": "Macron felicita a Feijóo por la victoria del PP",
+          "summary": "Primeras felicitaciones internacionales al próximo presidente.",
           "impact": "Bajo",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
-          "time": "29/11",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/temas-del-dia-de-efe-internacional-del-lunes-30-de-noviembre-1200-gmt/",
+          "time": "30/11",
           "new": true
         }
       ],
       "economia": [
         {
-          "title": "La OPEP+ mantiene su producción en el primer trimestre de 2027",
-          "summary": "Siete países acuerdan no cambiar las cuotas y piden proteger las rutas marítimas; la revisión de capacidades sigue abierta.",
+          "title": "La prima de riesgo baja a 54 puntos tras las elecciones",
+          "summary": "El bono a 10 años cae al 3,80 %; los analistas no esperan grandes movimientos porque el resultado estaba descontado.",
           "impact": "Alto",
-          "source": "El Economista",
-          "url": "https://eleconomista.es/mercados-cotizaciones/noticias/14032072/11/26/la-opep-mantendra-sin-cambios-las-cuotas-de-petroleo-a-principios-de-2027.html",
-          "time": "29/11",
+          "source": "El Boletín",
+          "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
+          "time": "30/11",
           "new": true
         },
         {
-          "title": "Bitcoin cae por debajo de los 59.000 dólares",
-          "summary": "Los ETF de EE. UU. suman ocho sesiones de salidas y el sentimiento está en 'miedo extremo'.",
+          "title": "El Ibex abre al alza tras el 29-N, pero borra la subida",
+          "summary": "Llegó a subir un 1,25 % (19.628) y a media tarde quedaba plano en 19.396: el resultado ya estaba descontado.",
+          "impact": "Alto",
+          "source": "Bolsamanía",
+          "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-sube-un-004-hasta-19396-puntos--24323474.html",
+          "time": "30/11",
+          "new": true
+        },
+        {
+          "title": "El Euríbor cierra noviembre en el 3,314 %, máximo desde julio de 2024",
+          "summary": "Es 1,1 puntos más que hace un año: las hipotecas que se revisen con este dato subirán.",
+          "impact": "Alto",
+          "source": "Euribordiario",
+          "url": "https://www.euribordiario.es/noticias/euribor-30-noviembre-2026-media-mes-3314",
+          "time": "30/11",
+          "new": true
+        },
+        {
+          "title": "El Brent sube a 96,4 $ tras la decisión de la OPEP+",
+          "summary": "La alianza mantiene su producción hasta marzo y aplaza las cuotas de 2027; el crudo cierra noviembre con una caída cercana al 19 %.",
           "impact": "Medio",
-          "source": "Infobae",
-          "url": "https://infobae.com/tecno/2026/11/29/el-precio-de-bitcoin-para-este-dia",
-          "time": "29/11",
+          "source": "El Boletín",
+          "url": "https://www.elboletin.com/el-petroleo-brent-sube-hasta-los-9640-dolares-tras-la-decision-de-la-opep-y-la-tension-en-ormuz/",
+          "time": "30/11",
           "new": true
         },
         {
-          "title": "El oro rebota un 2,1 % y cierra la semana en 3.640 dólares",
-          "summary": "Se aleja de su mínimo desde agosto de 2025 gracias a una pausa del dólar.",
+          "title": "La inflación alemana baja al 2,6 % en noviembre",
+          "summary": "Mínimo desde junio; mañana se publica el dato de la eurozona (previsión: 3,9 %).",
           "impact": "Medio",
-          "source": "Portafolio",
-          "url": "https://www.portafolio.co/internacional/el-oro-recupera-terreno-con-un-alza-de-us-3-640-este-27-de-noviembre-esto-impulso-la-recuperacion-del-metal-507248",
-          "time": "27/11",
+          "source": "Demócrata",
+          "url": "https://www.democrata.es/economia/la-inflacion-en-alemania-se-enfria-en-noviembre-hasta-el-2-6/",
+          "time": "30/11",
           "new": true
-        },
-        {
-          "title": "Wall Street firma su mejor semana desde abril de 2025",
-          "summary": "El S&P 500 sube un 5,6 % en la semana y el Nasdaq un 6,7 %, liderados por los chips de IA.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
-          "time": "27/11",
-          "new": false
-        },
-        {
-          "title": "El Ibex sube un 2,7 % en la semana y llega al 29-N en 19.386 puntos",
-          "summary": "Cerró el viernes con un alza del 1,72 %, con ArcelorMittal y Santander al frente; acumula un 12 % en el año.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
-          "time": "27/11",
-          "new": false
         }
       ],
       "sociedad": [
@@ -1619,7 +1634,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
           "time": "29/11",
-          "new": true
+          "new": false
         },
         {
           "title": "Murcia recurre para impedir la llegada a Cartagena del carguero hundido en Ibiza",
@@ -1628,86 +1643,104 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
           "time": "29/11",
-          "new": true
+          "new": false
         },
         {
-          "title": "Lluvias en Galicia, el Cantábrico y los Pirineos el día de las elecciones",
-          "summary": "Nieblas matinales y bajada de temperaturas en el norte.",
+          "title": "La UNESCO examina la candidatura de la jota",
+          "summary": "España aspira a incluirla en el Patrimonio Cultural Inmaterial.",
           "impact": "Bajo",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
-          "time": "29/11",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre-de-2026-1330-horas/",
+          "time": "30/11",
           "new": true
         },
         {
-          "title": "Una mesa de Lugo se queda 30 minutos sin papeletas del Senado",
-          "summary": "Se compensará el tiempo al cierre de la jornada.",
+          "title": "'La bola negra' opta al premio del público en los Gotham",
+          "summary": "La película española compite en los premios del cine independiente de Nueva York.",
           "impact": "Bajo",
-          "source": "Libertad Digital",
-          "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
-          "time": "29/11",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre-de-2026-1330-horas/",
+          "time": "30/11",
           "new": true
         },
         {
-          "title": "Alquilar es ya 'misión imposible': 43 interesados por anuncio",
-          "summary": "La oferta de alquiler permanente cae un 10 % anual y cada anuncio recibe cinco veces más contactos que en 2018.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/27/926499-alquilar-es-ya-una-mision-imposible-no-hay-oferta-y-la-demanda-por-vivienda-esta",
-          "time": "27/11",
-          "new": false
+          "title": "El Barcelona gana 1-5 al Deportivo",
+          "summary": "Goleada en un partido marcado por la jornada electoral.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/temas-del-dia-de-efe-espana-del-lunes-30-de-noviembre-de-2026-1330-horas/",
+          "time": "30/11",
+          "new": true
         }
       ],
       "inmobiliario": [
         {
-          "title": "La vivienda de lujo en el centro de Sevilla vale hasta un 80 % más que hace 10 años",
-          "summary": "Las zonas exclusivas casi duplican la revalorización media de la ciudad desde 2016.",
-          "impact": "Medio",
+          "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
+          "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
+          "impact": "Alto",
           "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/28/924553-la-vivienda-de-lujo-en-el-centro-de-sevilla-vale-hoy-hasta-un-80-mas-que-hace-10",
-          "time": "28/11",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
+          "time": "30/11",
           "new": true
         },
         {
-          "title": "Los pisos se encarecen un 91 % desde los mínimos de 2013",
-          "summary": "Según los notarios, el precio casi se ha duplicado y crece más que la renta de los hogares.",
+          "title": "Las diez propuestas de Vox en vivienda",
+          "summary": "IVA del 0 % en la primera casa, más impuestos a los fondos y desalojo de okupas en 24 horas; serán parte de la negociación con el PP.",
           "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/27/926607-el-precio-de-los-pisos-casi-se-duplica-desde-los-minimos-de-2013",
-          "time": "27/11",
-          "new": false
+          "source": "El Economista",
+          "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14032299/11/26/las-diez-propuestas-de-vox-en-vivienda-eliminar-el-iva-de-la-primera-casa-gravar-a-los-fondos-y-desalojar-a-los-okupas-en-24-horas.html",
+          "time": "30/11",
+          "new": true
         },
         {
-          "title": "Alquilar es ya 'misión imposible': 43 interesados por anuncio",
-          "summary": "La oferta de alquiler permanente cae un 10 % anual y cada anuncio recibe cinco veces más contactos que en 2018.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/27/926499-alquilar-es-ya-una-mision-imposible-no-hay-oferta-y-la-demanda-por-vivienda-esta",
-          "time": "27/11",
-          "new": false
-        },
-        {
-          "title": "Brains: nueve grandes operaciones inmobiliarias en España en la última semana",
-          "summary": "El resumen semanal (21-27 nov) recoge hoteles, oficinas y vivienda en alquiler, a la espera del 29-N.",
+          "title": "Alquiler Seguro pide al nuevo Gobierno derogar la Ley de Vivienda y las zonas tensionadas",
+          "summary": "El sector del alquiler reclama acabar con los topes para recuperar la oferta.",
           "impact": "Medio",
-          "source": "Brains Real Estate News",
-          "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
-          "time": "27/11",
-          "new": false
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926910-alquiler-seguro-pide-al-nuevo-gobierno-derogar-la-ley-de-vivienda-y-las-zonas",
+          "time": "30/11",
+          "new": true
         },
         {
-          "title": "La socimi de Messi compra a Meliá el Hotel de Tredós",
-          "summary": "Suma su tercer hotel en el Val d'Aran por menos de 10 millones, según las estimaciones.",
+          "title": "Las promotoras, entre los sectores que más pueden ganar con un Gobierno PP-Vox",
+          "summary": "Los analistas destacan a las inmobiliarias cotizadas si se impulsa la oferta de suelo.",
           "impact": "Medio",
-          "source": "Forbes",
-          "url": "https://forbes.es/forbestravel/1076096/la-socimi-de-leo-messi-compra-a-melia-el-hotel-de-tredos-y-amplia-su-cartera-en-la-vall-daran/",
-          "time": "27/11",
-          "new": false
+          "source": "Capital",
+          "url": "https://capital.es/actualidad/estos-son-los-sectores-que-podrian-beneficiarse-de-un-gobierno-pp-vox/239302",
+          "time": "30/11",
+          "new": true
+        },
+        {
+          "title": "Colliers: operaciones de más de 20 millones en zonas de la Costa del Sol antes impensables",
+          "summary": "El lujo sigue atrayendo capital internacional.",
+          "impact": "Bajo",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/925154-colliers-se-han-cerrado-operaciones-de-mas-de-20-millones-en-zonas-de-la-costa-del",
+          "time": "30/11",
+          "new": true
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "El PP gana las elecciones con 134 escaños y suma mayoría absoluta con Vox",
+          "summary": "El PSOE obtiene 116, Vox sube a 52 (+19) y Frente Amplio 10; queda pendiente el voto exterior (CERA), que puede mover algún escaño.",
+          "impact": "Alto",
+          "source": "Público",
+          "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html",
+          "time": "29/11",
+          "new": false
+        },
+        {
+          "title": "Sánchez dimite como secretario general del PSOE",
+          "summary": "No recogerá su acta de diputado; una gestora dirigirá el partido hasta un nuevo congreso. Sigue como presidente en funciones.",
+          "impact": "Alto",
+          "source": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html",
+          "time": "30/11",
+          "new": false
+        },
         {
           "title": "La participación a las 14:00 llega al 45,6 %, cinco puntos más que en 2023",
           "summary": "Es un récord a esa hora; Valencia es la provincia con más participación (51,6 %). El voto por correo se suma al final.",
@@ -1734,27 +1767,18 @@
           "url": "https://www.infobae.com/espana/agencias/2026/11/24/temas-del-dia-de-efe-espana-del-martes-24-de-noviembre-de-2026-1330-horas/",
           "time": "24/11",
           "new": false
-        },
-        {
-          "title": "Últimas encuestas: PP primera fuerza y mayoría con Vox",
-          "summary": "Hoy es el último día para publicar sondeos; la mayoría sitúa a PP y Vox por encima de 176 escaños (40dB, algo por debajo de 190; GAD3, 194).",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/23/temas-del-dia-de-efe-espana-del-lunes-23-de-noviembre-de-2026-1330-horas/",
-          "time": "23/11",
-          "new": false
-        },
-        {
-          "title": "Sánchez y Feijóo coinciden en Murcia en el último domingo de campaña",
-          "summary": "Mítines separados por media hora; Sánchez reunió a unas 7.000 personas tras ser declarado persona non grata por el Gobierno regional.",
-          "impact": "Alto",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/espana/2026/11/22/elecciones-generales-29-n-en-directo-nueva-jornada-de-mitines-por-toda-espana-sanchez-y-feijoo-estaran-en-murcia-abascal-en-zaragoza-y-colau-en-canarias/",
-          "time": "22/11",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "La prima de riesgo baja a 54 puntos tras las elecciones",
+          "summary": "El bono a 10 años cae al 3,80 %; los analistas no esperan grandes movimientos porque el resultado estaba descontado.",
+          "impact": "Alto",
+          "source": "El Boletín",
+          "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
+          "time": "30/11",
+          "new": false
+        },
         {
           "title": "La OPEP+ mantiene su producción en el primer trimestre de 2027",
           "summary": "Siete países acuerdan no cambiar las cuotas y piden proteger las rutas marítimas; la revisión de capacidades sigue abierta.",
@@ -1789,15 +1813,6 @@
           "source": "Investing.com",
           "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-actas-del-bce-petroleo-y-wall-street-3944502",
           "time": "26/11",
-          "new": false
-        },
-        {
-          "title": "Wall Street se desploma por la inflación, los aranceles y la IA",
-          "summary": "El PCE de octubre sube al 3,8 % y Trump propone aranceles a 14 economías (UE, 15-20 %); el Nasdaq cae en torno a un 4 %.",
-          "impact": "Alto",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2026/11/25/wall-street-cae-con-fuerza-por-ventas-en-ia-e-incertidumbre-sobre-los-aranceles-de-eeuu/",
-          "time": "25/11",
           "new": false
         }
       ],
@@ -1850,6 +1865,15 @@
       ],
       "inmobiliario": [
         {
+          "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
+          "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
+          "impact": "Alto",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
+          "time": "30/11",
+          "new": false
+        },
+        {
           "title": "Los notarios calculan que faltarán 1,4 millones de viviendas en 2030",
           "summary": "El déficit se agrava porque los hogares crecen más deprisa que la construcción.",
           "impact": "Alto",
@@ -1882,15 +1906,6 @@
           "impact": "Alto",
           "source": "Metrópoli Abierta",
           "url": "https://metropoliabierta.elespanol.com/gran-barcelona/20261124/barcelona-amplia-parque-publico-vivienda-govern-compra-pisos-badalona-terrassa-dedicados-alquiler-social/1003742814740_0.html",
-          "time": "24/11",
-          "new": false
-        },
-        {
-          "title": "El último Consejo de Ministros prorroga el impuesto a la banca para vivienda",
-          "summary": "Prevé recaudar 1.400 millones en 2027 para política de vivienda; aprueba también una rebaja del IRPF a autónomos de 465 millones.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/24/925801-el-gobierno-prorroga-el-impuesto-a-la-banca-para-recaudar-1-400-millones-y",
           "time": "24/11",
           "new": false
         }
@@ -1972,14 +1987,19 @@
   },
   "agenda": [
     {
-      "date": "Lun 30 nov",
-      "event": "Reacción de los mercados al 29-N + morosidad (Banco de España)",
-      "why": "Bolsa, prima de riesgo y Euríbor tras conocerse el nuevo Parlamento."
-    },
-    {
       "date": "Mar 1 dic",
       "event": "Subasta de Letras a 6 y 12 meses + IPC de la eurozona (avance)",
-      "why": "Tipos a corto e inflación europea, a dos semanas del BCE."
+      "why": "Tipos a corto e inflación europea (previsión: 3,9 %), a dos semanas del BCE."
+    },
+    {
+      "date": "Mié 2 dic",
+      "event": "Paro registrado y afiliación de noviembre",
+      "why": "Primer dato de empleo tras las elecciones."
+    },
+    {
+      "date": "Diciembre",
+      "event": "Constitución de las Cortes y negociación de la investidura",
+      "why": "De ello depende el calendario de la derogación de la Ley de Vivienda."
     },
     {
       "date": "Diciembre",
@@ -2042,42 +2062,37 @@
     }
   ],
   "number_of_day": {
-    "value": "45,6 %",
-    "label": "Participación a las 14:00 en las elecciones generales",
-    "context": "Es cinco puntos más que en 2023 y un récord a esa hora. Una participación alta suele indicar mucha movilización; aún falta el voto por correo, que se suma al final del recuento."
+    "value": "3,314 %",
+    "label": "Euríbor medio de noviembre, el más alto desde julio de 2024",
+    "context": "Es 1,1 puntos más que hace un año. En una hipoteca de 200.000 € a 25 años (Euríbor + 1 %) que se revise ahora, la cuota mensual sube unos 120 € respecto a hace un año. Por eso, aunque el nuevo Gobierno baje impuestos a la compra, la financiación seguirá siendo el principal freno a corto plazo."
   },
   "programs": {
-    "title": "Vivienda en el 29-N: qué propone cada partido",
-    "source": "idealista / Deia / EFE / debate del 19-N",
-    "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/18/924300-las-propuestas-de-los-partidos-en-materia-de-vivienda-para-el-29n-del-millon-de",
+    "title": "Vivienda: qué hará el nuevo Gobierno",
+    "source": "idealista / El Economista / Público",
+    "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
     "rows": [
       {
-        "party": "PP",
+        "party": "PP (134 escaños, Gobierno)",
         "law": "Derogar la Ley de Vivienda",
-        "key": "Un millón de viviendas en cuatro años con una nueva ley del suelo, IVA del 4 % para jóvenes, trámites más ágiles y avales públicos de hasta el 100 % de la hipoteca."
+        "key": "En los primeros 100 días: nueva Ley del Suelo, ley contra la ocupación ilegal y reforma de la Propiedad Horizontal. Un millón de viviendas en cuatro años, IVA del 4 % en la obra nueva para menores de 40 años y avales públicos de hasta el 100 % para la primera compra."
       },
       {
-        "party": "PSOE",
-        "law": "Mantener y desarrollar la Ley",
-        "key": "Movilizar el 1 % del PIB al año, parque estatal de 100.000 pisos (Casa 47), congelar alquileres, registro de fondos y socimis e impuesto a las fortunas de más de 100 millones para financiar vivienda."
-      },
-      {
-        "party": "Vox",
+        "party": "Vox (52 escaños, socio)",
         "law": "Derogar la Ley de Vivienda",
-        "key": "IVA 0 % en la primera vivienda nueva, bonificación del 100 % del ITP en la usada, rebajas fiscales y 'prioridad nacional' en la vivienda protegida."
+        "key": "IVA del 0 % en la primera vivienda nueva, bonificación del 100 % del ITP en la usada, más impuestos a los fondos, desalojo de okupas en 24 horas y 'prioridad nacional' en la vivienda protegida."
       },
       {
-        "party": "Frente Amplio (Sumar)",
-        "law": "Mantener y reforzar",
-        "key": "Movilizar viviendas vacías de grandes propietarios, usar activos públicos y de la Sareb y endurecer la fiscalidad de la vivienda turística."
+        "party": "PSOE (116 escaños, oposición)",
+        "law": "Mantener la Ley",
+        "key": "Defiende los topes al alquiler en zonas tensionadas y el parque público de vivienda; el partido queda en manos de una gestora tras la dimisión de Sánchez."
       },
       {
-        "party": "Podemos",
+        "party": "Frente Amplio y otros (oposición)",
         "law": "Mantener y reforzar",
-        "key": "Tope del 30 % de la renta destinada al alquiler."
+        "key": "Se opondrán a la derogación; en Cataluña, la regulación autonómica del alquiler de temporada y de habitaciones seguirá vigente salvo cambios del Parlament."
       }
     ],
-    "note": "Resumen neutral de las propuestas públicas recogidas por los medios citados; los programas pueden matizarse hasta el 29-N."
+    "note": "El acuerdo de Gobierno entre PP y Vox aún no está cerrado. Mientras no se derogue, la Ley de Vivienda y los topes en zonas tensionadas (como Barcelona) siguen en vigor."
   },
   "signals": [
     {
@@ -2090,7 +2105,7 @@
       "label": "Financiación",
       "status": "bad",
       "value": "Tensionada",
-      "text": "Euríbor en el 3,341 % y media de noviembre del 3,313 % (mes más caro del año); la inflación baja al 4,1 %, pero el BCE apunta a subir el 17 de diciembre."
+      "text": "El Euríbor cierra noviembre en el 3,314 % (máximo desde julio de 2024); la prima de riesgo baja a 54 pb tras las elecciones."
     },
     {
       "label": "Actividad",
@@ -2100,9 +2115,9 @@
     },
     {
       "label": "Regulación",
-      "status": "bad",
-      "value": "Más intervención",
-      "text": "RDL 29/2026 vigente (límites a fondos hasta 2030, tope del 2 %); el 29-N decidirá si se mantiene la Ley de Vivienda (PSOE, Sumar) o se deroga (PP, Vox)."
+      "status": "warn",
+      "value": "Cambio de ciclo",
+      "text": "PP y Vox suman mayoría absoluta y pactarán derogar la Ley de Vivienda y las zonas tensionadas; hasta entonces, los topes de Barcelona siguen vigentes."
     },
     {
       "label": "Comprador extranjero",
@@ -2114,13 +2129,13 @@
       "label": "Inversión institucional",
       "status": "warn",
       "value": "Cautela",
-      "text": "41 operaciones de más de 100 M€ en 2026 (Savills); las bolsas rebotan, pero los fondos esperan al 29-N antes de cerrar grandes operaciones."
+      "text": "El resultado electoral despeja la incertidumbre: el sector espera reactivar operaciones en espera; las promotoras, entre los sectores que más pueden ganar."
     }
   ],
   "forecasts": [
     {
       "topic": "Euríbor a 12 meses",
-      "now": "3,34 % (27/11/2026); media de noviembre 3,31 %",
+      "now": "3,34 % (27/11/2026); media de noviembre 3,314 %, máximo desde julio de 2024",
       "items": [
         {
           "source": "Funcas (panel)",
@@ -2137,7 +2152,7 @@
           "url": "https://futurfinances.com/?p=51397"
         }
       ],
-      "read": "Ambas previsiones son anteriores al último repunte: hoy el Euríbor está medio punto por encima de lo que esperaban para diciembre. La guerra de Irán y el petróleo han retrasado las bajadas."
+      "read": "El Euríbor cierra noviembre medio punto por encima de lo que esperaban los analistas. Si el BCE sube en diciembre, como descuenta el mercado, se mantendrá por encima del 3 % en los primeros meses de 2027."
     },
     {
       "topic": "Tipos del BCE (depósito)",
@@ -2193,25 +2208,39 @@
           "url": "https://futurfinances.com/?p=51397"
         }
       ],
-      "read": "Bruselas sube su previsión de inflación al 3,9 % por el petróleo caro; la caída del Brent de hoy (-4 %) sería la primera buena noticia si se consolida."
+      "read": "La inflación baja al 4,1 % en noviembre por los carburantes. CaixaBank prevé una media del 2,5 % en 2027 y S&P del 3,4 %: la bajada del petróleo será clave."
     },
     {
       "topic": "PIB de España",
       "now": "+0,6 % trimestral (3T)",
       "items": [
         {
+          "source": "Goldman Sachs",
+          "date": "11/2026",
+          "horizon": "2027",
+          "value": "1,9 %",
+          "url": "https://www.bolsamania.com/noticias/economia/goldman-sachs-enfria-previsiones-espana-anticipa-2027-debil-europa--24203064.html"
+        },
+        {
+          "source": "S&P Global Ratings",
+          "date": "11/2026",
+          "horizon": "2027 / 2028",
+          "value": "2,2 % / 2,0 %",
+          "url": "https://www.bolsamania.com/noticias/economia/sp-preve-espana-frene-crecimiento-22-2027-inflacion-34--24261212.html"
+        },
+        {
+          "source": "CaixaBank Research",
+          "date": "09/11/2026",
+          "horizon": "2027",
+          "value": "2,0 % (inflación media 2,5 %)",
+          "url": "https://www.caixabank.com/es/actualidad/noticias/economia-espanola-crecimiento-2027-caixabank-research"
+        },
+        {
           "source": "Comisión Europea",
           "date": "17/11/2026",
           "horizon": "2026",
           "value": "+2,6 %",
           "url": "https://www.infobae.com/espana/agencias/2026/11/17/economia-dice-que-las-previsiones-de-bruselas-confirman-la-trayectoria-singular-de-espana/"
-        },
-        {
-          "source": "CaixaBank Research",
-          "date": "09/11/2026",
-          "horizon": "2026 / 2027",
-          "value": "+2,6 % / +2,0 %",
-          "url": "https://es.ara.cat/economia/macroeconomia/caixabank-espanola-seguira-economia-europea-crecera_1_5905111.html"
         },
         {
           "source": "Bankinter",
@@ -2221,7 +2250,7 @@
           "url": "https://futurfinances.com/?p=51397"
         }
       ],
-      "read": "Bruselas coincide con CaixaBank: España crecerá un 2,6 % en 2026, la que más entre las grandes economías del euro, aunque frenará en 2027."
+      "read": "Todas prevén que España frene en 2027 (entre el 1,8 % y el 2,2 %), aunque seguirá creciendo más que la eurozona. El motivo es el efecto retrasado de la energía cara de 2026."
     },
     {
       "topic": "Precio de la vivienda en España",
@@ -2267,7 +2296,7 @@
     },
     {
       "topic": "Petróleo Brent",
-      "now": "95,4 $ (cierre 27/11/2026); la OPEP+ mantiene la producción en el 1T 2027",
+      "now": "96,4 $ (30/11/2026, contrato de enero); −19 % en noviembre",
       "items": [
         {
           "source": "Bankinter",
@@ -2277,7 +2306,7 @@
           "url": "https://futurfinances.com/blog/bankinter-preve-euribor-265-275-finales-2026/"
         }
       ],
-      "read": "Si el crudo no baja, las previsiones de inflación y tipos tendrán que revisarse al alza."
+      "read": "La OPEP+ mantiene la producción hasta marzo y aplaza la decisión sobre las cuotas. Si Ormuz se calma, el crudo podría seguir bajando; si no, se mantendrá cerca de 90-100 $."
     }
   ],
   "rules": [
@@ -2584,10 +2613,10 @@
     }
   ],
   "diagnosis": {
-    "verdict": "No hay recesión, pero sí una corrección bursátil: el S&P 500 y el Nasdaq entraron en corrección la semana pasada por las dudas sobre la IA. La economía real aguanta (PMI de la eurozona en 51,7) y el petróleo baja, lo que reduce el riesgo de estanflación.",
+    "verdict": "No hay recesión. La corrección bursátil de noviembre se ha frenado: Wall Street firmó su mejor semana desde abril de 2025 y el Nikkei supera los 60.000 puntos. La economía real aguanta y la inflación empieza a bajar en Europa (Alemania 2,6 %, Francia 3,2 %, España 4,1 %).",
     "phase": "Desaceleración con inflación alta y corrección en los mercados (fase tardía del ciclo)",
     "type": "Crisis de oferta energética: la guerra de Irán y el estrecho de Ormuz encarecen petróleo y gas.",
-    "explain": "El origen sigue siendo energético, pero el foco ha cambiado: el Brent ha caído un 20 % en noviembre (aumento de oferta y posible reapertura de Ormuz) y el problema ahora son las valoraciones de la IA, que llevaron al Nasdaq a caer un 10 % en una semana. Los bancos centrales siguen apuntando a subir en diciembre por la inflación pasada, aunque un crudo más barato puede frenar las subidas en 2027. España crece más que sus socios, pero con la inflación más alta de las grandes economías del euro tras Italia.",
+    "explain": "El origen sigue siendo energético (guerra de Irán y Ormuz), pero el petróleo ha caído cerca de un 19 % en noviembre y la OPEP+ mantiene su producción. El susto de las valoraciones de la IA se ha suavizado con el rebote de los chips. Los bancos centrales (Fed el 8-9 y BCE el 17 de diciembre) siguen apuntando a subir tipos por la inflación pasada, aunque la bajada de los precios energéticos puede frenar nuevas subidas en 2027. En Europa crecen los riesgos fiscales: S&P rebaja a negativa la perspectiva de Francia.",
     "regions": [
       {
         "name": "España",
@@ -2747,10 +2776,10 @@
       }
     ],
     "spain": {
-      "verdict": "España crece más que Europa y bate récords de empleo, pero la inflación alta se come la subida de los sueldos y no queda margen fiscal. No hay crisis: hay pérdida de poder adquisitivo y tensión en vivienda.",
+      "verdict": "España crece más que Europa y bate récords de empleo; la inflación baja al 4,1 % y los sueldos vuelven a ganar algo de poder de compra. Las elecciones dan una mayoría clara a PP y Vox, lo que reduce la incertidumbre en los mercados (prima en 54 pb), pero abre un cambio de rumbo en vivienda y fiscalidad.",
       "phase": "Expansión tardía: empleo fuerte, precios y tipos al alza",
       "type": "Sin crisis general. Riesgo de estanflación importada por la energía y crisis de acceso a la vivienda.",
-      "explain": "El motor es el empleo (22,6 millones de afiliados), los servicios y el turismo, que siguen en máximos. El punto débil son los precios: la inflación general está en el 4,9 % y la subyacente en el 3,1 %, casi un punto por encima de la media europea. Los sueldos suben al mismo ritmo que los precios, así que las familias no ganan poder de compra y ahorran menos. Las cuentas públicas mejoran en porcentaje por el crecimiento, pero el déficit vuelve a subir por las ayudas energéticas y España incumplirá las reglas fiscales europeas. Las elecciones del 29-N añaden incertidumbre sobre impuestos y vivienda. Bruselas y CaixaBank prevén un crecimiento del 2,6 % en 2026, pero Eurostat confirma que la inflación española (4,9 %) casi dobla la del euro (4,0 %). Las compraventas de vivienda caen un 13,4 % en septiembre y la preocupación por la vivienda marca récord en el CIS (59,5 %).",
+      "explain": "El motor sigue siendo el empleo (22,6 millones de afiliados), los servicios y el turismo. La inflación cae al 4,1 % en noviembre (subyacente 2,6 %) por los carburantes, de modo que los salarios (+4,9 %) superan por primera vez en meses a los precios. El Euríbor cierra noviembre en el 3,314 %, el nivel más alto desde julio de 2024, y las compraventas caen con fuerza (−15,4 % en octubre según los notarios) mientras los precios siguen subiendo. El 29-N el PP gana con 134 escaños y, con Vox (52), suma mayoría absoluta; Sánchez dimite como líder del PSOE. El nuevo Gobierno prevé derogar la Ley de Vivienda, bajar impuestos a la compra y aprobar una nueva Ley del Suelo. Las previsiones para 2027 se mueven entre el 1,8 % (FMI) y el 2,2 % (S&P).",
       "risk": "Bajo",
       "score": 25,
       "dashboard": [
@@ -2804,7 +2833,7 @@
         },
         {
           "label": "Prima de riesgo",
-          "value": "59 pb",
+          "value": "54 pb",
           "status": "good",
           "id": "prima"
         },
@@ -2845,7 +2874,7 @@
         },
         {
           "t": "Confianza de los mercados",
-          "d": "Prima de riesgo baja pese a una deuda cercana al 100 %.",
+          "d": "La prima de riesgo baja a 54 pb tras las elecciones: los inversores ven estabilidad política y no esperan sorpresas fiscales.",
           "id": "prima"
         },
         {
@@ -2861,8 +2890,8 @@
           "id": "ipc_sub"
         },
         {
-          "t": "Sueldos que solo empatan con los precios",
-          "d": "El coste salarial sube un 4,9 %, igual que el IPC: no hay ganancia real.",
+          "t": "Poder de compra muy justo",
+          "d": "Con la inflación en el 4,1 % los sueldos (+4,9 %) vuelven a ganar algo de poder de compra, pero muy poco tras dos años de precios altos.",
           "id": "poder_adq"
         },
         {
@@ -2985,7 +3014,7 @@
           "id": "afiliacion"
         },
         {
-          "text": "Prima de riesgo por encima de 150 pb tras las elecciones → dudas sobre las cuentas.",
+          "text": "Prima de riesgo por encima de 100 pb durante la formación del nuevo Gobierno → dudas sobre las cuentas.",
           "id": "prima"
         },
         {
@@ -3006,7 +3035,7 @@
   "macro": {
     "updated": "2026-11-15",
     "curve": {
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "points": [
         {
           "plazo": "6 m",
@@ -3026,7 +3055,7 @@
         {
           "plazo": "10 a",
           "years": 10,
-          "value": 3.86
+          "value": 3.802
         },
         {
           "plazo": "15 a",
@@ -3112,12 +3141,12 @@
           {
             "id": "bono10",
             "label": "Bono a 10 años",
-            "value": 3.86,
+            "value": 3.802,
             "unit": "%",
             "decimals": 3,
-            "change": 0.017,
+            "change": -0.058,
             "change_unit": null,
-            "date": "27/11/2026",
+            "date": "30/11/2026",
             "detail": "",
             "source": "Mercado",
             "url": "https://www.idealista.com/news/taxonomy/term/17056",
@@ -3130,10 +3159,11 @@
               3.838,
               3.868,
               3.843,
-              3.86
+              3.86,
+              3.802
             ],
             "good_when": null,
-            "why": "Repunta ligeramente con la vuelta del apetito por el riesgo.",
+            "why": "Baja tras las elecciones por la menor incertidumbre política.",
             "situation": "Rango normal (3-4,5 %); con una prima de riesgo baja frente a Alemania."
           },
           {
@@ -3176,12 +3206,12 @@
           {
             "id": "pendiente",
             "label": "Pendiente 10 a − 12 m",
-            "value": 0.792,
+            "value": 0.734,
             "unit": " pp",
             "decimals": 2,
             "change": null,
             "change_unit": null,
-            "date": "27/11/2026",
+            "date": "30/11/2026",
             "detail": "",
             "source": "Cálculo propio",
             "url": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-12-meses-x-al-x",
