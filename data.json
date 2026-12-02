@@ -1,50 +1,45 @@
 {
-  "updated": "2026-12-01T17:30:00+01:00",
-  "edition": "Martes 1 de diciembre de 2026",
-  "headline": "La inflación de la eurozona baja al 3,7 %, las Letras a 12 meses tocan máximos desde 2024 y el alquiler en Barcelona se frena (+0,2 %) mientras PP y Vox abren la negociación de la investidura.",
+  "updated": "2026-12-02T17:30:00+01:00",
+  "edition": "Miércoles 2 de diciembre de 2026",
+  "headline": "El paro baja a mínimos de noviembre desde 2007, NEPI negocia comprar Diagonal Mar por 490 millones y el Ibex recupera los 19.600 puntos con Inditex; el bono de EE. UU. supera el 5 %.",
   "brief_60s": [
-    "La inflación de la eurozona baja al 3,7 % en noviembre (subyacente 2,4 %), por debajo de lo previsto; el euro cae a mínimos de 19 meses (1,089 $).",
-    "El Tesoro coloca Letras a 12 meses al 3,096 %, máximo desde julio de 2024, en la última subasta antes de la reunión del BCE del 17 de diciembre.",
-    "La industria española crea empleo por primera vez en 15 meses (PMI 52,3); el Ibex roza los 19.500 puntos y la prima baja a unos 52 pb.",
-    "Vivienda: el alquiler sube un 6 % en España en noviembre, pero en Barcelona solo un 0,2 % (20,4 €/m²); el 3 % TAE ya es el suelo de las hipotecas.",
-    "PP y Vox nombran negociadores para una investidura en enero; el PSOE abre el proceso para sustituir a Sánchez."
+    "El paro baja en 4.234 personas en noviembre (2.418.399), el nivel más bajo para ese mes desde 2007; la afiliación pierde 11.036 por la hostelería, pero suma 787.895 en un año.",
+    "Inditex gana 4.982 millones hasta octubre (+7,8 %) y sube más de un 4 %: el Ibex recupera los 19.600 puntos y encadena cinco sesiones al alza.",
+    "El bono de EE. UU. a 10 años supera el 5 % y el dólar toca máximos desde marzo de 2025; Nvidia cae un 4 % tras admitir que parte de sus chips llegaron a China.",
+    "Barcelona: NEPI Rockcastle negocia comprar Diagonal Mar a DWS por 490 millones, y un incendio en un piso sobreocupado de Sant Boi deja cuatro muertos.",
+    "Política: Tezanos dimite del CIS, el PSOE propone a Armengol para la gestora y Vox prevé cerrar en diciembre el pacto con el PP. Muere Warren Buffett a los 96 años."
   ],
   "ukio_takeaways": [
-    "Compradores: con las Letras al 3,1 % y el Euríbor en el 3,32 %, no hay hipotecas por debajo del 3 % TAE; conviene cerrar la financiación antes de la previsible subida del BCE del 17 de diciembre.",
-    "Propietarios y vendedores en Barcelona: el alquiler casi no sube (+0,2 %) con los topes vigentes, frente al +6 % en España; si el nuevo Gobierno deroga la Ley de Vivienda, la rentabilidad de los edificios en alquiler podría mejorar en 2027.",
-    "Inversores y fondos: el euro débil (1,089 $) abarata los activos españoles para el capital en dólares, y la prima de riesgo en 52 pb confirma la confianza en España tras las elecciones."
+    "Compradores: el empleo aguanta (paro en mínimos de noviembre desde 2007), lo que sostiene la demanda de vivienda, pero el bono de EE. UU. por encima del 5 % presiona al alza los tipos también en Europa.",
+    "Vendedores y propietarios en Barcelona: la operación de Diagonal Mar (490 M€) confirma que los grandes inversores vuelven a la ciudad tras el 29-N; el incendio de Sant Boi recuerda el riesgo reputacional y legal de los pisos sobreocupados.",
+    "Inversores y fondos: el dólar fuerte y el euro en 1,087 abaratan los activos españoles para el capital internacional; los centros comerciales y el retail de calidad vuelven a atraer compradores."
   ],
   "today": [
     {
-      "time": "10:30",
-      "event": "Subasta de Letras a 6 y 12 meses",
-      "why": "12 meses al 3,096 %, máximo desde julio de 2024."
+      "time": "09:00",
+      "event": "Paro registrado y afiliación de noviembre",
+      "why": "El paro baja a mínimos de noviembre desde 2007."
     },
     {
-      "time": "11:00",
-      "event": "IPC de la eurozona (avance): 3,7 %",
-      "why": "Última referencia de inflación antes de la reunión del BCE del 17 de diciembre."
-    },
-    {
-      "time": "—",
-      "event": "PMI manufacturero de España: 52,3",
-      "why": "La industria crea empleo por primera vez en 15 meses."
+      "time": "Antes de la apertura",
+      "event": "Resultados de Inditex (9 meses)",
+      "why": "Beneficio de 4.982 M€; la acción lidera el Ibex."
     },
     {
       "time": "—",
-      "event": "Huang (Nvidia) comparece ante el Congreso de EE. UU.",
-      "why": "Las exportaciones de chips a China pueden mover a las tecnológicas."
+      "event": "Huang (Nvidia) ante el Congreso de EE. UU.",
+      "why": "Admite que parte de sus chips se desviaron a China; las tecnológicas caen."
     }
   ],
   "markets": {
-    "asof": "Ibex: 15:03 del 01/12 · DAX, CAC y FTSE: apertura 01/12 · Euro Stoxx 50: 11:35 del 01/12 · Wall Street: mediodía 01/12 · Nikkei: cierre 01/12 · EUR/USD, Brent (febrero), oro y bono EE. UU.: 01/12 · DXY: 25/11 · Cripto: 01/12",
+    "asof": "Ibex: mediodía 02/12 · DAX, CAC, FTSE y Euro Stoxx 50: cierre 01/12 · Wall Street: mediodía 02/12 · Nikkei: cierre 02/12 · EUR/USD y DXY: 01/12 · Bono EE. UU.: 02/12 · Brent: 01/12 (cifras contradictorias hoy: 92,8-96,3 $) · Oro: 01/12 · Cripto: 02/12 mañana",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 19472.6,
-        "change_pct": 0.4,
+        "value": 19641.0,
+        "change_pct": 0.88,
         "history": [
           19742.5,
           19965.5,
@@ -62,16 +57,17 @@
           19335.0,
           19386.6,
           19396.0,
-          19472.6
+          19472.6,
+          19641.0
         ],
-        "why": "Sube un 0,4 % y se acerca a los 19.500 puntos con la inflación europea bajando más de lo previsto (3,7 %); Grifols cae un 5 % por el recorte de una firma de análisis y el descuento del dividendo."
+        "why": "Recupera los 19.600 puntos con Inditex disparada (+4 %) tras sus resultados récord y el buen dato de paro; quinta sesión al alza."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7372.09,
-        "change_pct": 0.37,
+        "value": 7410.3,
+        "change_pct": 0.08,
         "history": [
           7416.59,
           7340.53,
@@ -85,16 +81,17 @@
           7230.44,
           7297.49,
           7318.0,
-          7372.09
+          7372.09,
+          7410.3
         ],
-        "why": "Sube tras su peor noviembre desde 2008 (−3,1 %): Nvidia gana un 4 % mientras su consejero delegado comparece ante el Congreso."
+        "why": "Plano: los valores tradicionales suben, pero Nvidia cae un 4 % tras reconocer ante el Congreso que parte de sus chips se desviaron a China, y Marvell decepciona."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24615.0,
-        "change_pct": 0.56,
+        "value": 24670.63,
+        "change_pct": -0.52,
         "history": [
           24509.76,
           24328.38,
@@ -108,16 +105,17 @@
           23778.63,
           24129.5,
           24264.0,
-          24615.0
+          24615.0,
+          24670.63
         ],
-        "why": "Las tecnológicas siguen recuperándose, con Nvidia al frente."
+        "why": "Baja por los chips (Nvidia y Marvell) y por el bono a 10 años por encima del 5 %."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 50827.0,
-        "change_pct": -0.07,
+        "value": 51345.58,
+        "change_pct": 0.81,
         "history": [
           51608.17,
           50759.42,
@@ -130,16 +128,17 @@
           50526.89,
           50774.94,
           50863.0,
-          50827.0
+          50827.0,
+          51345.58
         ],
-        "why": "Plano: los valores tradicionales no acompañan a la tecnología y el bono a 10 años roza el 5 %."
+        "why": "Sube más de 400 puntos y supera los 51.000 con la rotación desde la tecnología hacia los valores tradicionales."
       },
       {
         "id": "dax",
         "label": "DAX",
         "region": "Alemania",
-        "value": 25558.9,
-        "change_pct": 0.78,
+        "value": 25578.0,
+        "change_pct": 0.8,
         "history": [
           26403.64,
           26074.04,
@@ -153,16 +152,17 @@
           25424.01,
           25441.0,
           25486.9,
-          25558.9
+          25558.9,
+          25578.0
         ],
-        "why": "Estrena diciembre al alza en máximos de más de una semana, con la tecnología al frente y la inflación de la eurozona en descenso."
+        "why": "Cierre del martes: sube un 0,8 % con la inflación europea bajando más de lo previsto. Hoy avanza poco (+0,3 % a mediodía)."
       },
       {
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8206.45,
-        "change_pct": 0.69,
+        "value": 8218.0,
+        "change_pct": 0.83,
         "history": [
           8313.71,
           8228.0,
@@ -176,16 +176,17 @@
           8133.86,
           8156.0,
           8175.0,
-          8206.45
+          8206.45,
+          8218.0
         ],
-        "why": "Recupera los 8.200 puntos pese a la rebaja de perspectiva de S&P sobre la deuda francesa."
+        "why": "Cierre del martes. Hoy sigue subiendo (+0,8 % a mediodía) con el lujo y la banca."
       },
       {
         "id": "ftse",
         "label": "FTSE 100",
         "region": "Reino Unido",
-        "value": 10766.1,
-        "change_pct": 0.66,
+        "value": 10785.0,
+        "change_pct": 0.84,
         "history": [
           10811.77,
           10551.0,
@@ -196,16 +197,17 @@
           10548.0,
           10687.26,
           10699.0,
-          10766.1
+          10766.1,
+          10785.0
         ],
-        "why": "Abre diciembre con subidas en línea con el resto de Europa."
+        "why": "Cierre del martes, con las mineras y la banca al frente."
       },
       {
         "id": "stoxx50",
         "label": "Euro Stoxx 50",
         "region": "Eurozona",
-        "value": 6122.73,
-        "change_pct": 0.5,
+        "value": 6136.0,
+        "change_pct": 0.72,
         "history": [
           6295.0,
           6212.11,
@@ -218,16 +220,17 @@
           5894.46,
           6085.6,
           6115.68,
-          6122.73
+          6122.73,
+          6136.0
         ],
-        "why": "Recupera los 6.100 puntos; noviembre fue un mes de corrección, pero acumula un +8,5 % en el año."
+        "why": "Cierre del martes, en máximos de más de una semana. Hoy sube alrededor de un 0,6 % a mediodía."
       },
       {
         "id": "nikkei",
         "label": "Nikkei 225",
         "region": "Japón",
-        "value": 60355.85,
-        "change_pct": 0.47,
+        "value": 60632.73,
+        "change_pct": 0.46,
         "history": [
           60459.58,
           61248.59,
@@ -241,19 +244,20 @@
           57499.16,
           58711.11,
           60070.75,
-          60355.85
+          60355.85,
+          60632.73
         ],
-        "why": "Cuarta sesión seguida al alza y se consolida por encima de los 60.000 puntos, aunque sigue un 17 % por debajo de su máximo de junio."
+        "why": "Quinta sesión al alza con la compra de valores de IA, aunque lejos del máximo intradía (61.764)."
       }
     ],
     "fx_commodities": [
       {
         "id": "eurusd",
         "label": "EUR/USD",
-        "value": 1.089,
+        "value": 1.0865,
         "decimals": 4,
         "change_pct": null,
-        "note": "Mínimo de 19 meses",
+        "note": "Mínimo desde marzo de 2025",
         "history": [
           1.1023,
           1.0997,
@@ -264,9 +268,10 @@
           1.094,
           1.0935,
           1.0951,
-          1.089
+          1.089,
+          1.0865
         ],
-        "why": "El euro cae a mínimos de 19 meses: la inflación europea baja más de lo esperado y la Fed se prepara para subir tipos, lo que favorece al dólar."
+        "why": "El euro sigue bajando porque el bono de EE. UU. supera el 5 % y la Fed se prepara para subir tipos."
       },
       {
         "id": "brent",
@@ -318,27 +323,28 @@
       {
         "id": "dxy",
         "label": "Índice dólar (DXY)",
-        "value": 103.9,
+        "value": 104.64,
         "decimals": 2,
         "change_pct": null,
-        "note": "Cerca de máximos desde abril de 2025",
+        "note": "Máximo desde marzo de 2025",
         "history": [
           103.61,
           103.76,
           103.8,
           104.26,
-          103.9
+          103.9,
+          104.64
         ],
-        "why": "El dólar se mantiene fuerte por la inflación PCE del 3,8 % y la perspectiva de más subidas de tipos."
+        "why": "El dólar se fortalece con el bono a 10 años por encima del 5 % y una subida de tipos de la Fed casi descontada."
       },
       {
         "id": "us10y",
         "label": "Bono EE. UU. 10a",
         "unit": "%",
-        "value": 4.99,
+        "value": 5.07,
         "decimals": 2,
         "change_pct": null,
-        "note": "Roza el 5 %",
+        "note": "Por encima del 5 %",
         "history": [
           5.14,
           5.12,
@@ -348,9 +354,10 @@
           4.86,
           4.92,
           4.95,
-          4.99
+          4.99,
+          5.07
         ],
-        "why": "Sube casi al 5 % por la expectativa de una subida de la Fed (≈95 % de probabilidad) y la vuelta del apetito por la bolsa."
+        "why": "Supera el 5 % porque el mercado da casi por hecha una subida de la Fed en diciembre y espera el informe de empleo."
       },
       {
         "id": "fed",
@@ -370,9 +377,9 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 60563.77,
-        "chg_24h": 1.73,
-        "chg_7d": 0.6,
+        "usd": 59784,
+        "chg_24h": 0.26,
+        "chg_7d": 1.5,
         "history": [
           81004,
           75780,
@@ -394,17 +401,18 @@
           59853,
           58840,
           59385.35,
-          60563.77
+          60563.77,
+          59784
         ],
-        "why": "Recupera los 60.000 $ con el rebote de las tecnológicas, tras cerrar noviembre con salidas récord de los ETF."
+        "why": "Se queda justo por debajo de los 60.000 $ a la espera de la Fed y con la tecnología a la baja."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1695.84,
-        "chg_24h": 1.97,
-        "chg_7d": -0.7,
+        "usd": 1667.66,
+        "chg_24h": 0.36,
+        "chg_7d": -1.6,
         "history": [
           2240,
           1930,
@@ -423,17 +431,18 @@
           1659.28,
           1630.52,
           1657.17,
-          1695.84
+          1695.84,
+          1667.66
         ],
-        "why": "Sube un 2 % y vuelve a rozar los 1.700 $ con la mejora del sentimiento."
+        "why": "Estable en torno a 1.670 $."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.9498,
-        "chg_24h": 0.72,
-        "chg_7d": 7.9,
+        "usd": 0.9387,
+        "chg_24h": -0.79,
+        "chg_7d": 0.8,
         "history": [
           1.0,
           0.9949,
@@ -451,17 +460,18 @@
           0.96,
           0.95,
           0.92,
-          0.9498
+          0.9498,
+          0.9387
         ],
-        "why": "Se sostiene en torno a 0,95 $, con ligeras subidas."
+        "why": "Cede ligeramente por debajo de 0,95 $."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.1512,
-        "chg_24h": null,
-        "chg_7d": -8.0,
+        "usd": 0.14784,
+        "chg_24h": -0.22,
+        "chg_7d": -9.5,
         "history": [
           0.1643,
           0.1634,
@@ -470,9 +480,10 @@
           0.1388,
           0.1457,
           0.1491,
-          0.1512
+          0.1512,
+          0.14784
         ],
-        "why": "Ronda los 0,15 $, todavía por debajo de sus medias de 50 y 200 días: tendencia bajista."
+        "why": "Sin cambios relevantes en torno a 0,15 $."
       }
     ]
   },
@@ -486,7 +497,7 @@
       "change": -0.007,
       "change_unit": "pp",
       "date": "01/12/2026 (diario)",
-      "detail": "Media de noviembre: 3,314 % (máximo desde julio de 2024). Diciembre empieza en el 3,324 %",
+      "detail": "Media de noviembre: 3,314 %. Media provisional de diciembre: 3,324 %",
       "source": "Economía Responsable",
       "url": "https://www.economiaresponsablefinanzas.com/euribor/euribor-hoy-1-diciembre-2026/",
       "history": [
@@ -507,7 +518,7 @@
       ],
       "next_release": "2026-12-02",
       "good_when": "down",
-      "why": "Empieza diciembre con una ligera bajada, pero sigue en máximos de casi dos años porque el BCE se prepara para subir tipos el 17 de diciembre."
+      "why": "Sigue en máximos de casi dos años; el fixing de hoy aún no se ha publicado."
     },
     {
       "id": "bce",
@@ -595,15 +606,15 @@
     {
       "id": "bono10",
       "label": "Bono España 10a",
-      "value": 3.81,
+      "value": 3.841,
       "unit": "%",
       "decimals": 2,
-      "change": 0.008,
+      "change": 0.031,
       "change_unit": "pp",
-      "date": "01/12/2026 (intradía)",
-      "detail": "Prima de riesgo: ≈52 pb",
-      "source": "El Boletín",
-      "url": "https://www.elboletin.com/el-ibex-35-se-acerca-a-los-19-500-puntos-con-grifols-desplomandose-un-5-y-la-banca-pendiente-de-la-deuda/",
+      "date": "02/12/2026 (intradía)",
+      "detail": "Prima de riesgo: ≈54 pb",
+      "source": "Demócrata",
+      "url": "https://www.democrata.es/economia/el-ibex-35-recupera-los-19-600-puntos-a-media-sesion-con-un-alza-del-0-88-e-inditex-disparada-un-4/",
       "history": [
         3.952,
         3.962,
@@ -615,24 +626,25 @@
         3.843,
         3.86,
         3.802,
-        3.81
+        3.81,
+        3.841
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Estable en torno al 3,81 %: la deuda española sigue apoyada por el resultado electoral."
+      "why": "Repunta ligeramente con la subida del bono estadounidense por encima del 5 %."
     },
     {
       "id": "prima",
       "label": "Prima de riesgo",
-      "value": 52,
+      "value": 54,
       "unit": " pb",
       "decimals": 0,
-      "change": -2,
+      "change": 2,
       "change_unit": "pb",
-      "date": "01/12/2026",
+      "date": "02/12/2026",
       "detail": "Diferencial del bono español frente al alemán a 10 años (corrige el dato de 65 pb publicado ayer)",
-      "source": "El Boletín",
-      "url": "https://www.elboletin.com/el-ibex-35-se-acerca-a-los-19-500-puntos-con-grifols-desplomandose-un-5-y-la-banca-pendiente-de-la-deuda/",
+      "source": "Demócrata",
+      "url": "https://www.democrata.es/economia/el-ibex-35-recupera-los-19-600-puntos-a-media-sesion-con-un-alza-del-0-88-e-inditex-disparada-un-4/",
       "history": [
         45,
         65,
@@ -643,11 +655,12 @@
         61,
         59,
         54,
-        52
+        52,
+        54
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Baja a unos 52 pb, cerca de mínimos desde 2009: los inversores ven estabilidad política tras el 29-N."
+      "why": "Estable en torno a 54 pb: la deuda española mantiene la confianza tras las elecciones."
     }
   ],
   "real_estate": {
@@ -731,13 +744,40 @@
   "news": {
     "politica": [
       {
+        "title": "Vox prevé cerrar en diciembre la negociación con el PP",
+        "summary": "El PP habla de un acuerdo 'relativamente sencillo'; Albiol propone pactar primero un programa común.",
+        "impact": "Alto",
+        "source": "Diario de Avisos",
+        "url": "https://diariodeavisos.elespanol.com/2026/12/pactos-elecciones-29n-pp-vox-psoe-ultima-hora/",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "El PSOE propone a Armengol para presidir la gestora",
+        "summary": "El Comité Federal del sábado 5 aprobará la gestora que dirigirá el partido hasta un congreso extraordinario.",
+        "impact": "Alto",
+        "source": "Diario de Avisos",
+        "url": "https://diariodeavisos.elespanol.com/2026/12/pactos-elecciones-29n-pp-vox-psoe-ultima-hora/",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "Tezanos dimite como presidente del CIS",
+        "summary": "Deja el cargo tras las elecciones del 29-N.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+        "time": "02/12",
+        "new": true
+      },
+      {
         "title": "El PP quiere una investidura 'rápida' de Feijóo y un pacto 'muy detallado' con Vox",
         "summary": "PP (134) y Vox (52) suman 186 escaños; las Cortes se constituyen el 23 de diciembre y la investidura sería en enero.",
         "impact": "Alto",
         "source": "The Objective",
         "url": "https://theobjective.com/espana/politica/2026-12-01/feijoo-investidura-vox-negociacion/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "PP y Vox nombran a sus equipos negociadores",
@@ -746,37 +786,28 @@
         "source": "Moncloa.com",
         "url": "https://www.moncloa.com/2026/12/01/negociacion-pp-vox-investidura-feijoo-3478725/",
         "time": "01/12",
-        "new": true
-      },
-      {
-        "title": "El PSOE abre el proceso para renovar su dirección",
-        "summary": "Chivite pide el congreso antes de las autonómicas y Carmen Calvo, después; Teresa Ribera descarta suceder a Sánchez.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-martes-1-de-diciembre-de-2026-1330-horas/",
-        "time": "01/12",
-        "new": true
-      },
-      {
-        "title": "El PP gana las elecciones con 134 escaños y suma mayoría absoluta con Vox",
-        "summary": "El PSOE obtiene 116, Vox sube a 52 (+19) y Frente Amplio 10; queda pendiente el voto exterior (CERA), que puede mover algún escaño.",
-        "impact": "Alto",
-        "source": "Público",
-        "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html",
-        "time": "29/11",
-        "new": false
-      },
-      {
-        "title": "Sánchez dimite como secretario general del PSOE",
-        "summary": "No recogerá su acta de diputado; una gestora dirigirá el partido hasta un nuevo congreso. Sigue como presidente en funciones.",
-        "impact": "Alto",
-        "source": "El Diario de Madrid",
-        "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html",
-        "time": "30/11",
         "new": false
       }
     ],
     "economia": [
+      {
+        "title": "El paro baja en 4.234 personas en noviembre, mínimo desde 2007 para ese mes",
+        "summary": "La afiliación pierde 11.036 cotizantes por la hostelería, pero suma 787.895 en un año (+3,6 %).",
+        "impact": "Alto",
+        "source": "El Boletín",
+        "url": "https://www.elboletin.com/el-paro-cae-a-minimos-desde-2007-y-la-afiliacion-marca-record-en-noviembre/",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "Inditex gana 4.982 millones hasta octubre, un 7,8 % más",
+        "summary": "Las acciones suben más de un 4 % y lideran el Ibex.",
+        "impact": "Alto",
+        "source": "Investing.com",
+        "url": "https://es.investing.com/news/stock-market-news/inditex-la-mejor-del-ibex-35-tras-presentar-resultados-que-hacemos-con-la-accion-3949652",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "La inflación de la eurozona baja al 3,7 % en noviembre",
         "summary": "Tres décimas menos y por debajo de lo previsto; la subyacente cae al 2,4 % y España reduce su diferencial (4,1 %).",
@@ -784,7 +815,7 @@
         "source": "Infobae (EFE)",
         "url": "https://www.infobae.com/america/agencias/2026/12/01/la-inflacion-bajo-tres-decimas-en-noviembre-en-la-eurozona-hasta-el-37/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las Letras a 12 meses suben al 3,096 %, máximo desde julio de 2024",
@@ -793,7 +824,7 @@
         "source": "El Español",
         "url": "https://www.elespanol.com/invertia/mercados/20261201/tesoro-publico-adjudica-millones-letras-eleva-rentabilidad-maximos-anos/1003744479020_0.html",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La industria española crea empleo por primera vez en 15 meses",
@@ -802,28 +833,28 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/la-industria-espanola-acelera-su-crecimiento-en-noviembre-y-crea-empleo-por-primera-vez-en-15-meses/",
         "time": "01/12",
-        "new": true
-      },
-      {
-        "title": "La prima de riesgo baja a 54 puntos tras las elecciones",
-        "summary": "El bono a 10 años cae al 3,80 %; los analistas no esperan grandes movimientos porque el resultado estaba descontado.",
-        "impact": "Alto",
-        "source": "El Boletín",
-        "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
-        "time": "30/11",
-        "new": false
-      },
-      {
-        "title": "El Euríbor cierra noviembre en el 3,314 %, máximo desde julio de 2024",
-        "summary": "Es 1,1 puntos más que hace un año: las hipotecas que se revisen con este dato subirán.",
-        "impact": "Alto",
-        "source": "Euribordiario",
-        "url": "https://www.euribordiario.es/noticias/euribor-30-noviembre-2026-media-mes-3314",
-        "time": "30/11",
         "new": false
       }
     ],
     "sociedad": [
+      {
+        "title": "Cuatro muertos en el incendio de un piso sobreocupado en Sant Boi",
+        "summary": "Doce personas vivían de alquiler en la vivienda; los Mossos no ven indicios de delito.",
+        "impact": "Alto",
+        "source": "Metrópoli Abierta",
+        "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "La UNESCO declara la jota Patrimonio Cultural Inmaterial",
+        "summary": "Reconocimiento a uno de los bailes populares más extendidos de España.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "Día Mundial del Sida: 'Acabar con el sida empieza por el acceso'",
         "summary": "Actos en Madrid con la ministra de Sanidad y en Barcelona con el tapiz memorial en el Ayuntamiento.",
@@ -831,7 +862,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/11/30/hoy-sera-noticia-martes-1-de-diciembre/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Hierro recupera 14 cadáveres de la última tragedia de un cayuco",
@@ -850,27 +881,18 @@
         "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
         "time": "29/11",
         "new": false
-      },
-      {
-        "title": "El carguero hundido cerca de Ibiza será remolcado a Cartagena",
-        "summary": "Llegará previsiblemente el lunes; el Gobierno de Murcia quiere que la Justicia impida su llegada.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-        "time": "28/11",
-        "new": false
-      },
-      {
-        "title": "Las víctimas del último cayuco en El Hierro podrían ser 30",
-        "summary": "Lo asegura la ONG Caminando Fronteras; la isla sigue bajo presión por las llegadas.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-sabado-28-de-noviembre-de-2026-1330-horas/",
-        "time": "28/11",
-        "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "Nuevos ataques a petroleros en el estrecho de Ormuz",
+        "summary": "El crudo vuelve a subir con fuerza por los riesgos de suministro.",
+        "impact": "Alto",
+        "source": "El CEO",
+        "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-2-de-diciembre-de-2026-apertura/",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "La UE aprueba 4,5 millones de ayuda humanitaria adicional para Haití",
         "summary": "Nuevo paquete para la crisis en el país caribeño.",
@@ -878,7 +900,7 @@
         "source": "Yahoo Noticias (EFE)",
         "url": "https://es-us.noticias.yahoo.com/noticias-01-diciembre-2026-mediod%C3%ADa-110025292.html",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "EE. UU. destruye una embarcación iraní que intentaba minar Ormuz",
@@ -906,18 +928,36 @@
         "url": "https://www.infobae.com/america/agencias/2026/11/29/temas-del-dia-de-internacional-del-domingo-29-de-noviembre-1200-gmt/",
         "time": "29/11",
         "new": false
-      },
-      {
-        "title": "Los hutíes atacan la refinería saudí de Jazan",
-        "summary": "Muere un trabajador; un bombardeo saudí en Yemen deja 11 muertos, según la agencia Saba.",
-        "impact": "Alto",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/america/mundo/2026/11/27/combates-entre-huties-y-fuerzas-sauditas-los-rebeldes-bombardearon-una-refineria-en-arabia-y-reportaron-11-muertos-en-yemen/",
-        "time": "27/11",
-        "new": false
       }
     ],
     "mundo_eco": [
+      {
+        "title": "Muere Warren Buffett a los 96 años",
+        "summary": "El 'Oráculo de Omaha', presidente emérito de Berkshire Hathaway y uno de los mayores inversores de la historia.",
+        "impact": "Alto",
+        "source": "El Financiero",
+        "url": "https://www.elfinanciero.com.mx/mundo/2026/12/01/muere-warren-buffett-el-oraculo-de-omaha-y-presidente-emerito-de-berkshire-hathaway-a-los-96-anos/",
+        "time": "01/12",
+        "new": true
+      },
+      {
+        "title": "Huang admite que parte de los chips de Nvidia se desviaron a China",
+        "summary": "Las acciones caen un 4 % y Marvell también decepciona.",
+        "impact": "Alto",
+        "source": "Quartz",
+        "url": "https://qz.com/nasdaq-100-futures-slide-chip-stocks-nvidia-120226",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "El bono de EE. UU. a 10 años supera el 5 %",
+        "summary": "La Fed se encamina a otra subida de tipos y el dólar toca máximos desde marzo de 2025.",
+        "impact": "Alto",
+        "source": "Dólar Hoy",
+        "url": "https://dolarhoy.com/internacional/la-fed-va-hacia-otra-suba-de-tasas-y-el-bono-a-10-anos-de-ee-uu-vuelve-a-rendir-mas-de-5-202612114290",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "La inflación de la eurozona baja al 3,7 % en noviembre",
         "summary": "Tres décimas menos y por debajo de lo previsto; la subyacente cae al 2,4 % y España reduce su diferencial (4,1 %).",
@@ -925,7 +965,7 @@
         "source": "Infobae (EFE)",
         "url": "https://www.infobae.com/america/agencias/2026/12/01/la-inflacion-bajo-tres-decimas-en-noviembre-en-la-eurozona-hasta-el-37/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Huang defiende ante el Congreso que Nvidia cumplió las reglas de exportación",
@@ -934,37 +974,37 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/estados-unidos/2026/12/01/el-ceo-de-nvidia-jensen-huang-se-presenta-a-testificar-ante-el-congreso-tras-el-escandalo-por-presunto-espionaje-chino/",
         "time": "01/12",
-        "new": true
-      },
-      {
-        "title": "S&P rebaja a negativa la perspectiva de la deuda de Francia",
-        "summary": "Mantiene la nota A+, pero alerta del aumento de la deuda y la falta de consenso político.",
-        "impact": "Alto",
-        "source": "Radiomundo",
-        "url": "https://enperspectiva.uy/en-perspectiva-programa/noticias-del-lunes-30-de-noviembre-de-2026/",
-        "time": "30/11",
-        "new": false
-      },
-      {
-        "title": "La inflación alemana baja al 2,6 % en noviembre",
-        "summary": "Mínimo desde junio; mañana se publica el dato de la eurozona (previsión: 3,9 %).",
-        "impact": "Medio",
-        "source": "Demócrata",
-        "url": "https://www.democrata.es/economia/la-inflacion-en-alemania-se-enfria-en-noviembre-hasta-el-2-6/",
-        "time": "30/11",
-        "new": false
-      },
-      {
-        "title": "El Brent sube a 96,4 $ tras la decisión de la OPEP+",
-        "summary": "La alianza mantiene su producción hasta marzo y aplaza las cuotas de 2027; el crudo cierra noviembre con una caída cercana al 19 %.",
-        "impact": "Medio",
-        "source": "El Boletín",
-        "url": "https://www.elboletin.com/el-petroleo-brent-sube-hasta-los-9640-dolares-tras-la-decision-de-la-opep-y-la-tension-en-ormuz/",
-        "time": "30/11",
         "new": false
       }
     ],
     "mercados": [
+      {
+        "title": "El Ibex recupera los 19.600 puntos",
+        "summary": "Sube un 0,88 % a media sesión impulsado por Inditex y Repsol; encadena cinco sesiones al alza.",
+        "impact": "Medio",
+        "source": "Capital",
+        "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-088-y-recupera-los-19-600-puntos-impulsado-por-inditex/240032",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "El bono de EE. UU. a 10 años supera el 5 %",
+        "summary": "La Fed se encamina a otra subida de tipos y el dólar toca máximos desde marzo de 2025.",
+        "impact": "Alto",
+        "source": "Dólar Hoy",
+        "url": "https://dolarhoy.com/internacional/la-fed-va-hacia-otra-suba-de-tasas-y-el-bono-a-10-anos-de-ee-uu-vuelve-a-rendir-mas-de-5-202612114290",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "Huang admite que parte de los chips de Nvidia se desviaron a China",
+        "summary": "Las acciones caen un 4 % y Marvell también decepciona.",
+        "impact": "Alto",
+        "source": "Quartz",
+        "url": "https://qz.com/nasdaq-100-futures-slide-chip-stocks-nvidia-120226",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "El Ibex se acerca a los 19.500 puntos; Grifols cae un 5 %",
         "summary": "Europa estrena diciembre al alza y el euro cae a mínimos de 19 meses.",
@@ -972,7 +1012,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/el-ibex-35-se-acerca-a-los-19-500-puntos-con-grifols-desplomandose-un-5-y-la-banca-pendiente-de-la-deuda/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Huang defiende ante el Congreso que Nvidia cumplió las reglas de exportación",
@@ -981,37 +1021,19 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/estados-unidos/2026/12/01/el-ceo-de-nvidia-jensen-huang-se-presenta-a-testificar-ante-el-congreso-tras-el-escandalo-por-presunto-espionaje-chino/",
         "time": "01/12",
-        "new": true
-      },
-      {
-        "title": "El Nikkei encadena cuatro sesiones al alza y se consolida sobre los 60.000",
-        "summary": "Cierra en 60.355,85 puntos (+0,47 %).",
-        "impact": "Bajo",
-        "source": "AD HOC NEWS",
-        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-schliesst-0-47-prozent-hoeher-bei-60-355-85-punkten/70571255",
-        "time": "01/12",
-        "new": true
-      },
-      {
-        "title": "El Ibex abre al alza tras el 29-N, pero borra la subida",
-        "summary": "Llegó a subir un 1,25 % (19.628) y a media tarde quedaba plano en 19.396: el resultado ya estaba descontado.",
-        "impact": "Alto",
-        "source": "Bolsamanía",
-        "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-sube-un-004-hasta-19396-puntos--24323474.html",
-        "time": "30/11",
-        "new": false
-      },
-      {
-        "title": "El Nikkei supera por primera vez los 60.000 puntos",
-        "summary": "Sube un 2,3 % y el Kospi un 6,2 % con el rebote de la tecnología.",
-        "impact": "Medio",
-        "source": "Dólar Hoy",
-        "url": "https://dolarhoy.com/mercado/wall-street-sube-en-la-previa-pero-va-camino-a-su-peor-noviembre-desde-2008-2026113011260",
-        "time": "30/11",
         "new": false
       }
     ],
     "cripto": [
+      {
+        "title": "Bitcoin se mantiene justo por debajo de los 60.000 dólares",
+        "summary": "El mercado espera la decisión de la Fed.",
+        "impact": "Bajo",
+        "source": "Forbes",
+        "url": "https://www.forbes.com/digital-assets/crypto-prices/",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "Bitcoin recupera los 60.000 dólares",
         "summary": "Sube un 1,7 % en 24 horas con el rebote de la tecnología.",
@@ -1019,7 +1041,7 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/tecno/2026/12/01/asi-cotizan-las-principales-criptomonedas-del-mundo-digital-este-martes-1-de-diciembre/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Bitcoin no logra superar los 60.000 dólares",
@@ -1047,18 +1069,18 @@
         "url": "https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-28-de-noviembre-nid28112026/",
         "time": "28/11",
         "new": false
-      },
-      {
-        "title": "Bitcoin se mantiene en 61.500 dólares pese a siete sesiones de salidas de los ETF",
-        "summary": "El índice de miedo y codicia sigue en 'miedo extremo'.",
-        "impact": "Medio",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/tecno/2026/11/27/precio-de-ethereum-bitcoin-y-otras-principales-criptomonedas-para-este-viernes-27-de-noviembre/",
-        "time": "27/11",
-        "new": false
       }
     ],
     "inmo_espana": [
+      {
+        "title": "Los promotores denuncian 15.000 viviendas protegidas 'bloqueadas' en Madrid",
+        "summary": "Asprima cifra el freno en el 27 % del potencial desde la ley autonómica de junio.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927354-los-promotores-elevan-a-15-000-las-viviendas-protegidas-bloqueadas-por-los",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "El alquiler sube un 6 % en España en noviembre, hasta 15,2 €/m²",
         "summary": "Según idealista; Barcelona es de las pocas grandes ciudades donde casi no sube (+0,2 %).",
@@ -1066,7 +1088,7 @@
         "source": "Forbes España",
         "url": "https://forbes.es/ultima-hora/1077966/el-alquiler-sube-un-6-en-noviembre-en-espana-hasta-los-152-euros-por-metro-cuadrado-segun-idealista/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
@@ -1121,18 +1143,27 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/26/926480-los-notarios-calculan-que-faltaran-1-4-millones-de-viviendas-en-espana-en-2030",
         "time": "26/11",
         "new": false
-      },
-      {
-        "title": "Los notarios constatan la mayor caída del año en la venta de viviendas",
-        "summary": "Las compraventas bajan un 15,4 % en octubre y las hipotecas un 12,6 %, mientras el precio sube un 15,6 %; alertan de inseguridad jurídica ante el 29-N.",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261126/notarios-constatan-mayor-caida-ano-venta-viviendas-alertan-inseguridad-juridica/1003744473160_0.html",
-        "time": "26/11",
-        "new": false
       }
     ],
     "inmo_bcn": [
+      {
+        "title": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 millones",
+        "summary": "DWS elige su oferta en exclusiva; el precio es 5 millones menor que el que pagó en 2016 y la operación podría cerrarse en el primer semestre de 2027.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927355-nepi-negocia-la-compra-de-diagonal-mar-por-490-millones-cinco-menos-de-lo-que-pago",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "Sant Boi: doce personas en un piso de alquiler, cuatro muertos",
+        "summary": "El incendio mortal vuelve a poner el foco en la sobreocupación por la falta de vivienda asequible en el área de Barcelona.",
+        "impact": "Alto",
+        "source": "Metrópoli Abierta",
+        "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "Barcelona frena la escalada del alquiler: +0,2 % en noviembre",
         "summary": "El metro cuadrado se queda en 20,4 €, frente al +6 % de la media nacional, con los topes en vigor.",
@@ -1140,7 +1171,7 @@
         "source": "Metrópoli Abierta",
         "url": "https://metropoliabierta.elespanol.com/economia/20261201/barcelona-frena-escalada-alquiler-repunta-noviembre-frente-media-nacional/1003742816709_0.html",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Barcelona compra seis pisos de la reserva del 30 % en el Eixample",
@@ -1185,24 +1216,6 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/america/agencias/2026/11/21/la-oferta-de-alquiler-no-alcanza-las-30-viviendas-en-12-capitales-espanolas-segun-idealista/",
         "time": "21/11",
-        "new": false
-      },
-      {
-        "title": "Neinor y Cevasa suman 410 pisos al plan de alquiler asequible de Barcelona",
-        "summary": "Arranca la segunda fase de su alianza: 717 viviendas protegidas en ocho promociones; las primeras 340 ya están en obras.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/20/925226-neinor-y-cevasa-suman-410-pisos-al-plan-de-alquiler-asequible-de-barcelona",
-        "time": "20/11",
-        "new": false
-      },
-      {
-        "title": "Barcelona: la vivienda tasada sube un 10,8 %, hasta 4.616 €/m²",
-        "summary": "Según Tinsa, el precio en la ciudad crece algo menos que la media española en el tercer trimestre.",
-        "impact": "Alto",
-        "source": "Capital",
-        "url": "https://capital.es/economia/la-vivienda-nueva-y-usada-se-encarece-un-147-interanual-en-el-tercer-trimestre-de-2026/222043",
-        "time": "20/11",
         "new": false
       }
     ],
@@ -1288,7 +1301,7 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/2026/12/01/el-3-de-tae-se-consolida-como-suelo-de-todas-las/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor empieza diciembre en el 3,324 %",
@@ -1297,7 +1310,7 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/2026/12/01/el-euribor-comienza-diciembre-bajando/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor cierra noviembre en el 3,314 %, máximo desde julio de 2024",
@@ -1328,6 +1341,15 @@
       }
     ],
     "inversion": [
+      {
+        "title": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 millones",
+        "summary": "DWS elige su oferta en exclusiva; el precio es 5 millones menor que el que pagó en 2016 y la operación podría cerrarse en el primer semestre de 2027.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927355-nepi-negocia-la-compra-de-diagonal-mar-por-490-millones-cinco-menos-de-lo-que-pago",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "Brains: nueve grandes operaciones inmobiliarias en España en la última semana",
         "summary": "El resumen semanal (21-27 nov) recoge hoteles, oficinas y vivienda en alquiler, a la espera del 29-N.",
@@ -1390,18 +1412,18 @@
         "url": "https://hospitality-on.com/en/hospitality/spain-eu33-billion-invested-hotels-driven-local-buyers",
         "time": "Nov",
         "new": false
-      },
-      {
-        "title": "España, el país más atractivo de Europa para invertir en inmuebles",
-        "summary": "Por primera vez encabeza el ranking de CBRE, por delante de Reino Unido, Polonia e Italia.",
-        "impact": "Alto",
-        "source": "idealista",
-        "url": "https://www.idealista.com/news/taxonomy/term/3821",
-        "time": "2026",
-        "new": false
       }
     ],
     "desinversion": [
+      {
+        "title": "DWS vende Diagonal Mar: negocia en exclusiva con NEPI por 490 millones",
+        "summary": "DWS elige su oferta en exclusiva; el precio es 5 millones menor que el que pagó en 2016 y la operación podría cerrarse en el primer semestre de 2027.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927355-nepi-negocia-la-compra-de-diagonal-mar-por-490-millones-cinco-menos-de-lo-que-pago",
+        "time": "02/12",
+        "new": true
+      },
       {
         "title": "Brookfield vende 1.550 viviendas que compró a Blackstone hace meses",
         "summary": "Negocia dos carteras (unas 850 y 700 viviendas) con un fondo asiático y un family office español; la incertidumbre regulatoria puede condicionar la operación.",
@@ -1446,15 +1468,6 @@
         "url": "https://www.elsaltodiario.com/madrid/giro-fondos-buitre-abre-debate-destino-decenas-miles-viviendas-venta",
         "time": "Feb",
         "new": false
-      },
-      {
-        "title": "Cerberus vende 3.300 pisos en alquiler",
-        "summary": "Ha encargado a Deutsche Bank la desinversión de una cartera valorada en hasta 800 millones, sobre todo en Madrid y Valencia.",
-        "impact": "Medio",
-        "source": "Brainsre",
-        "url": "https://brainsre.news/resumen-semanal-inmobiliario-12-16-enero-2026/",
-        "time": "Ene",
-        "new": false
       }
     ],
     "alquiler": [
@@ -1465,7 +1478,7 @@
         "source": "Metrópoli Abierta",
         "url": "https://metropoliabierta.elespanol.com/economia/20261201/barcelona-frena-escalada-alquiler-repunta-noviembre-frente-media-nacional/1003742816709_0.html",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El alquiler sube un 6 % en España en noviembre, hasta 15,2 €/m²",
@@ -1474,7 +1487,7 @@
         "source": "Forbes España",
         "url": "https://forbes.es/ultima-hora/1077966/el-alquiler-sube-un-6-en-noviembre-en-espana-hasta-los-152-euros-por-metro-cuadrado-segun-idealista/",
         "time": "01/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Alquiler Seguro pide al nuevo Gobierno derogar la Ley de Vivienda y las zonas tensionadas",
@@ -1506,6 +1519,24 @@
     ],
     "obra_nueva": [
       {
+        "title": "Los promotores denuncian 15.000 viviendas protegidas 'bloqueadas' en Madrid",
+        "summary": "Asprima cifra el freno en el 27 % del potencial desde la ley autonómica de junio.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927354-los-promotores-elevan-a-15-000-las-viviendas-protegidas-bloqueadas-por-los",
+        "time": "02/12",
+        "new": true
+      },
+      {
+        "title": "Bogaris levantará un centro comercial de 50.000 m² en Los Berrocales",
+        "summary": "El nuevo barrio madrileño tendrá más de 22.000 viviendas, la mitad protegidas.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/retail/2026/12/02/927324-bogaris-levantara-un-centro-comercial-con-50-000-m2-en-el-barrio-de-los-berrocales",
+        "time": "02/12",
+        "new": true
+      },
+      {
         "title": "Hyatt pone a la venta sus primeras 'branded residences' en Marbella",
         "summary": "Villas de más de 4 millones de euros en el segmento de lujo de la Costa del Sol.",
         "impact": "Bajo",
@@ -1531,212 +1562,194 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/25/926213-el-ico-aprueba-un-plan-de-1-160-millones-para-impulsar-la-construccion",
         "time": "25/11",
         "new": false
-      },
-      {
-        "title": "Los visados de obra nueva superan las 93.000 viviendas hasta julio",
-        "summary": "Máximo desde 2008 (+10,9 %); 2026 podría cerrar con más de 100.000 viviendas terminadas por primera vez desde 2012.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/construccion/2026/11/23/925436-los-visados-de-obra-nueva-superan-las-93-000-viviendas-hasta-julio-maximos",
-        "time": "23/11",
-        "new": false
-      },
-      {
-        "title": "Neinor y Cevasa suman 410 pisos al plan de alquiler asequible de Barcelona",
-        "summary": "Arranca la segunda fase de su alianza: 717 viviendas protegidas en ocho promociones; las primeras 340 ya están en obras.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/20/925226-neinor-y-cevasa-suman-410-pisos-al-plan-de-alquiler-asequible-de-barcelona",
-        "time": "20/11",
-        "new": false
       }
     ],
     "hoy": {
       "politica": [
         {
-          "title": "El PP quiere una investidura 'rápida' de Feijóo y un pacto 'muy detallado' con Vox",
-          "summary": "PP (134) y Vox (52) suman 186 escaños; las Cortes se constituyen el 23 de diciembre y la investidura sería en enero.",
+          "title": "Vox prevé cerrar en diciembre la negociación con el PP",
+          "summary": "El PP habla de un acuerdo 'relativamente sencillo'; Albiol propone pactar primero un programa común.",
           "impact": "Alto",
-          "source": "The Objective",
-          "url": "https://theobjective.com/espana/politica/2026-12-01/feijoo-investidura-vox-negociacion/",
-          "time": "01/12",
+          "source": "Diario de Avisos",
+          "url": "https://diariodeavisos.elespanol.com/2026/12/pactos-elecciones-29n-pp-vox-psoe-ultima-hora/",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "PP y Vox nombran a sus equipos negociadores",
-          "summary": "Tellado y Varela por el PP; Lluis y Méndez Monasterio por Vox. Inmigración y Presupuestos, posibles escollos.",
+          "title": "El PSOE propone a Armengol para presidir la gestora",
+          "summary": "El Comité Federal del sábado 5 aprobará la gestora que dirigirá el partido hasta un congreso extraordinario.",
           "impact": "Alto",
-          "source": "Moncloa.com",
-          "url": "https://www.moncloa.com/2026/12/01/negociacion-pp-vox-investidura-feijoo-3478725/",
-          "time": "01/12",
+          "source": "Diario de Avisos",
+          "url": "https://diariodeavisos.elespanol.com/2026/12/pactos-elecciones-29n-pp-vox-psoe-ultima-hora/",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "El PSOE abre el proceso para renovar su dirección",
-          "summary": "Chivite pide el congreso antes de las autonómicas y Carmen Calvo, después; Teresa Ribera descarta suceder a Sánchez.",
+          "title": "Tezanos dimite como presidente del CIS",
+          "summary": "Deja el cargo tras las elecciones del 29-N.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-martes-1-de-diciembre-de-2026-1330-horas/",
-          "time": "01/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "Feijóo reúne a la Junta Directiva Nacional del PP",
-          "summary": "Pide lealtad y da por hecho el acuerdo con Vox.",
+          "title": "PP y Vox apuestan por la discreción antes de negociar",
+          "summary": "Aún no hay acuerdo ni se ha concretado si Vox entrará en el Gobierno.",
+          "impact": "Medio",
+          "source": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/espana/politica/reacciones-a-la-victoria-del-pp-en-las-elecciones-del-29-n-en-directo-negociaciones-discretas-con-vox-y-la-sucesion-de-sanchez-en-el-psoe.html",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Absueltos los cuatro policías juzgados por dejar tuerto a un votante del 1-O",
+          "summary": "La sentencia se ha conocido en Barcelona.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/30/hoy-sera-noticia-martes-1-de-diciembre/",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "Vox pide no hacer caso a las 'teorías' sobre su postura negociadora",
-          "summary": "Evita concretar si entrará en el Gobierno o solo apoyará la investidura.",
-          "impact": "Medio",
-          "source": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13706953_1127141.html",
-          "time": "01/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+          "time": "02/12",
           "new": true
         }
       ],
       "economia": [
         {
-          "title": "La inflación de la eurozona baja al 3,7 % en noviembre",
-          "summary": "Tres décimas menos y por debajo de lo previsto; la subyacente cae al 2,4 % y España reduce su diferencial (4,1 %).",
+          "title": "El paro baja en 4.234 personas en noviembre, mínimo desde 2007 para ese mes",
+          "summary": "La afiliación pierde 11.036 cotizantes por la hostelería, pero suma 787.895 en un año (+3,6 %).",
           "impact": "Alto",
-          "source": "Infobae (EFE)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/01/la-inflacion-bajo-tres-decimas-en-noviembre-en-la-eurozona-hasta-el-37/",
-          "time": "01/12",
+          "source": "El Boletín",
+          "url": "https://www.elboletin.com/el-paro-cae-a-minimos-desde-2007-y-la-afiliacion-marca-record-en-noviembre/",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "Las Letras a 12 meses suben al 3,096 %, máximo desde julio de 2024",
-          "summary": "El Tesoro coloca 5.795 millones en la última subasta antes del BCE; las de 6 meses, al 2,921 %.",
+          "title": "Inditex gana 4.982 millones hasta octubre, un 7,8 % más",
+          "summary": "Las acciones suben más de un 4 % y lideran el Ibex.",
           "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/mercados/20261201/tesoro-publico-adjudica-millones-letras-eleva-rentabilidad-maximos-anos/1003744479020_0.html",
+          "source": "Investing.com",
+          "url": "https://es.investing.com/news/stock-market-news/inditex-la-mejor-del-ibex-35-tras-presentar-resultados-que-hacemos-con-la-accion-3949652",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "El bono de EE. UU. a 10 años supera el 5 %",
+          "summary": "La Fed se encamina a otra subida de tipos y el dólar toca máximos desde marzo de 2025.",
+          "impact": "Alto",
+          "source": "Dólar Hoy",
+          "url": "https://dolarhoy.com/internacional/la-fed-va-hacia-otra-suba-de-tasas-y-el-bono-a-10-anos-de-ee-uu-vuelve-a-rendir-mas-de-5-202612114290",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Muere Warren Buffett a los 96 años",
+          "summary": "El 'Oráculo de Omaha', presidente emérito de Berkshire Hathaway y uno de los mayores inversores de la historia.",
+          "impact": "Alto",
+          "source": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/mundo/2026/12/01/muere-warren-buffett-el-oraculo-de-omaha-y-presidente-emerito-de-berkshire-hathaway-a-los-96-anos/",
           "time": "01/12",
           "new": true
         },
         {
-          "title": "La industria española crea empleo por primera vez en 15 meses",
-          "summary": "El PMI manufacturero sube a 52,3, máximo desde agosto de 2025, aunque los pedidos apenas crecen por la incertidumbre.",
+          "title": "El Ibex recupera los 19.600 puntos",
+          "summary": "Sube un 0,88 % a media sesión impulsado por Inditex y Repsol; encadena cinco sesiones al alza.",
           "impact": "Medio",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/la-industria-espanola-acelera-su-crecimiento-en-noviembre-y-crea-empleo-por-primera-vez-en-15-meses/",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "El Ibex se acerca a los 19.500 puntos; Grifols cae un 5 %",
-          "summary": "Europa estrena diciembre al alza y el euro cae a mínimos de 19 meses.",
-          "impact": "Medio",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/el-ibex-35-se-acerca-a-los-19-500-puntos-con-grifols-desplomandose-un-5-y-la-banca-pendiente-de-la-deuda/",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "El Euríbor empieza diciembre en el 3,324 %",
-          "summary": "Ligera bajada tras cerrar noviembre en el 3,314 %, máximo desde julio de 2024.",
-          "impact": "Medio",
-          "source": "Euribor.com.es",
-          "url": "https://www.euribor.com.es/2026/12/01/el-euribor-comienza-diciembre-bajando/",
-          "time": "01/12",
+          "source": "Capital",
+          "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-088-y-recupera-los-19-600-puntos-impulsado-por-inditex/240032",
+          "time": "02/12",
           "new": true
         }
       ],
       "sociedad": [
         {
-          "title": "Día Mundial del Sida: 'Acabar con el sida empieza por el acceso'",
-          "summary": "Actos en Madrid con la ministra de Sanidad y en Barcelona con el tapiz memorial en el Ayuntamiento.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/30/hoy-sera-noticia-martes-1-de-diciembre/",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "El alquiler sube un 6 % en España en noviembre, hasta 15,2 €/m²",
-          "summary": "Según idealista; Barcelona es de las pocas grandes ciudades donde casi no sube (+0,2 %).",
+          "title": "Cuatro muertos en el incendio de un piso sobreocupado en Sant Boi",
+          "summary": "Doce personas vivían de alquiler en la vivienda; los Mossos no ven indicios de delito.",
           "impact": "Alto",
-          "source": "Forbes España",
-          "url": "https://forbes.es/ultima-hora/1077966/el-alquiler-sube-un-6-en-noviembre-en-espana-hasta-los-152-euros-por-metro-cuadrado-segun-idealista/",
-          "time": "01/12",
+          "source": "Metrópoli Abierta",
+          "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "Congreso del Observatorio contra la Violencia Doméstica y de Género",
-          "summary": "El Poder Judicial celebra su décimo congreso.",
+          "title": "La UNESCO declara la jota Patrimonio Cultural Inmaterial",
+          "summary": "Reconocimiento a uno de los bailes populares más extendidos de España.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/30/hoy-sera-noticia-martes-1-de-diciembre/",
-          "time": "01/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "Se presenta la Guía Michelin España y Portugal 2027",
-          "summary": "Nuevas estrellas para la gastronomía de ambos países.",
+          "title": "Las pinturas de Sijena regresan a Aragón desde el MNAC",
+          "summary": "Nuevo capítulo del litigio entre Aragón y Cataluña.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Detenidas dos activistas de PETA en una audiencia del papa León XIV",
+          "summary": "Se saltaron el cordón de seguridad en el Vaticano.",
           "impact": "Bajo",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/30/hoy-sera-noticia-martes-1-de-diciembre/",
-          "time": "01/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+          "time": "02/12",
           "new": true
         },
         {
-          "title": "El pueblo más barato de la provincia de Barcelona: casas desde 60.000 €",
-          "summary": "Los municipios del interior ofrecen precios cinco veces menores que la capital.",
+          "title": "Nieblas densas en buena parte de España",
+          "summary": "Las altas presiones mantienen la estabilidad, con nieblas en el Ebro, Galicia y ambas mesetas.",
           "impact": "Bajo",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926838-el-pueblo-mas-barato-de-barcelona-para-comprar-casa-viviendas-desde-60-000-euros",
-          "time": "30/11",
-          "new": false
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
+          "time": "02/12",
+          "new": true
         }
       ],
       "inmobiliario": [
         {
-          "title": "Barcelona frena la escalada del alquiler: +0,2 % en noviembre",
-          "summary": "El metro cuadrado se queda en 20,4 €, frente al +6 % de la media nacional, con los topes en vigor.",
-          "impact": "Alto",
-          "source": "Metrópoli Abierta",
-          "url": "https://metropoliabierta.elespanol.com/economia/20261201/barcelona-frena-escalada-alquiler-repunta-noviembre-frente-media-nacional/1003742816709_0.html",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "El alquiler sube un 6 % en España en noviembre, hasta 15,2 €/m²",
-          "summary": "Según idealista; Barcelona es de las pocas grandes ciudades donde casi no sube (+0,2 %).",
-          "impact": "Alto",
-          "source": "Forbes España",
-          "url": "https://forbes.es/ultima-hora/1077966/el-alquiler-sube-un-6-en-noviembre-en-espana-hasta-los-152-euros-por-metro-cuadrado-segun-idealista/",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "El 3 % de TAE se consolida como suelo de todas las hipotecas",
-          "summary": "Con el Euríbor en máximos, ya no hay hipotecas por debajo de ese coste.",
-          "impact": "Alto",
-          "source": "Euribor.com.es",
-          "url": "https://www.euribor.com.es/2026/12/01/el-3-de-tae-se-consolida-como-suelo-de-todas-las/",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "Las Letras a 12 meses tocan máximos de 2024: aviso para las hipotecas",
-          "summary": "El Tesoro coloca 5.795 millones en la última subasta antes del BCE; las de 6 meses, al 2,921 %.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/mercados/20261201/tesoro-publico-adjudica-millones-letras-eleva-rentabilidad-maximos-anos/1003744479020_0.html",
-          "time": "01/12",
-          "new": true
-        },
-        {
-          "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
-          "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
+          "title": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 millones",
+          "summary": "DWS elige su oferta en exclusiva; el precio es 5 millones menor que el que pagó en 2016 y la operación podría cerrarse en el primer semestre de 2027.",
           "impact": "Alto",
           "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
-          "time": "30/11",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927355-nepi-negocia-la-compra-de-diagonal-mar-por-490-millones-cinco-menos-de-lo-que-pago",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Sant Boi: doce personas en un piso de alquiler, cuatro muertos",
+          "summary": "El incendio mortal vuelve a poner el foco en la sobreocupación por la falta de vivienda asequible en el área de Barcelona.",
+          "impact": "Alto",
+          "source": "Metrópoli Abierta",
+          "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Los promotores denuncian 15.000 viviendas protegidas 'bloqueadas' en Madrid",
+          "summary": "Asprima cifra el freno en el 27 % del potencial desde la ley autonómica de junio.",
+          "impact": "Alto",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927354-los-promotores-elevan-a-15-000-las-viviendas-protegidas-bloqueadas-por-los",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Bogaris levantará un centro comercial de 50.000 m² en Los Berrocales",
+          "summary": "El nuevo barrio madrileño tendrá más de 22.000 viviendas, la mitad protegidas.",
+          "impact": "Medio",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/retail/2026/12/02/927324-bogaris-levantara-un-centro-comercial-con-50-000-m2-en-el-barrio-de-los-berrocales",
+          "time": "02/12",
+          "new": true
+        },
+        {
+          "title": "Marbella convertirá la plaza de toros de Puerto Banús en hotel y residencia de estudiantes",
+          "summary": "Nuevo uso para un activo singular de la Costa del Sol.",
+          "impact": "Medio",
+          "source": "idealista/news",
+          "url": "https://idealista.com/news/inmobiliario/construccion/2026/12/01/927066-marbella-transformara-la-plaza-de-toros-de-puerto-banus-en-un-hotel-y-una",
+          "time": "01/12",
           "new": false
         }
       ]
@@ -1791,6 +1804,15 @@
       ],
       "economia": [
         {
+          "title": "El paro baja en 4.234 personas en noviembre, mínimo desde 2007 para ese mes",
+          "summary": "La afiliación pierde 11.036 cotizantes por la hostelería, pero suma 787.895 en un año (+3,6 %).",
+          "impact": "Alto",
+          "source": "El Boletín",
+          "url": "https://www.elboletin.com/el-paro-cae-a-minimos-desde-2007-y-la-afiliacion-marca-record-en-noviembre/",
+          "time": "02/12",
+          "new": false
+        },
+        {
           "title": "La inflación de la eurozona baja al 3,7 % en noviembre",
           "summary": "Tres décimas menos y por debajo de lo previsto; la subyacente cae al 2,4 % y España reduce su diferencial (4,1 %).",
           "impact": "Alto",
@@ -1825,18 +1847,18 @@
           "url": "https://www.elespanol.com/invertia/mercados/20261127/ibex-recupera-puntos-subir-semana-wall-street-repunta-jornada-medio-gas/1003744475196_0.html",
           "time": "27/11",
           "new": false
-        },
-        {
-          "title": "La inflación baja al 4,1 % en noviembre",
-          "summary": "El IPC adelantado cae ocho décimas por el abaratamiento de los carburantes; la subyacente baja al 2,6 %. Es el nivel más bajo desde julio.",
-          "impact": "Alto",
-          "source": "INE",
-          "url": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm",
-          "time": "27/11",
-          "new": false
         }
       ],
       "sociedad": [
+        {
+          "title": "Cuatro muertos en el incendio de un piso sobreocupado en Sant Boi",
+          "summary": "Doce personas vivían de alquiler en la vivienda; los Mossos no ven indicios de delito.",
+          "impact": "Alto",
+          "source": "Metrópoli Abierta",
+          "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
+          "time": "02/12",
+          "new": false
+        },
         {
           "title": "Las víctimas del último cayuco en El Hierro podrían ser 30",
           "summary": "Lo asegura la ONG Caminando Fronteras; la isla sigue bajo presión por las llegadas.",
@@ -1872,18 +1894,18 @@
           "url": "https://www.infobae.com/espana/agencias/2026/11/24/temas-del-dia-de-efe-espana-del-martes-24-de-noviembre-de-2026-1330-horas/",
           "time": "24/11",
           "new": false
-        },
-        {
-          "title": "Marc Márquez logra su octavo Mundial de MotoGP",
-          "summary": "España prepara además la fase final de la Copa Davis en Bolonia.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/23/temas-del-dia-de-efe-espana-del-lunes-23-de-noviembre-de-2026-1330-horas/",
-          "time": "23/11",
-          "new": false
         }
       ],
       "inmobiliario": [
+        {
+          "title": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 millones",
+          "summary": "DWS elige su oferta en exclusiva; el precio es 5 millones menor que el que pagó en 2016 y la operación podría cerrarse en el primer semestre de 2027.",
+          "impact": "Alto",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927355-nepi-negocia-la-compra-de-diagonal-mar-por-490-millones-cinco-menos-de-lo-que-pago",
+          "time": "02/12",
+          "new": false
+        },
         {
           "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
           "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
@@ -1918,15 +1940,6 @@
           "source": "El Español",
           "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261126/notarios-constatan-mayor-caida-ano-venta-viviendas-alertan-inseguridad-juridica/1003744473160_0.html",
           "time": "26/11",
-          "new": false
-        },
-        {
-          "title": "El ICO aprueba 1.160 millones para la construcción industrializada de viviendas",
-          "summary": "El plan busca acelerar la producción de vivienda con métodos de fábrica.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/25/926213-el-ico-aprueba-un-plan-de-1-160-millones-para-impulsar-la-construccion",
-          "time": "25/11",
           "new": false
         }
       ]
@@ -2007,14 +2020,14 @@
   },
   "agenda": [
     {
-      "date": "Mié 2 dic",
-      "event": "Paro registrado y afiliación de noviembre",
-      "why": "Primer dato de empleo tras las elecciones."
-    },
-    {
       "date": "Jue 3 dic",
       "event": "PMI de servicios y subasta de Bonos y Obligaciones",
       "why": "Termómetro de la actividad y coste de la deuda a largo plazo."
+    },
+    {
+      "date": "Sáb 5 dic",
+      "event": "Comité Federal del PSOE",
+      "why": "Aprobará la gestora que dirigirá el partido tras la dimisión de Sánchez."
     },
     {
       "date": "Diciembre",
@@ -2082,9 +2095,9 @@
     }
   ],
   "number_of_day": {
-    "value": "3,096 %",
-    "label": "Rentabilidad de las Letras del Tesoro a 12 meses",
-    "context": "Es lo que paga el Estado por pedir prestado a un año, el máximo desde julio de 2024. Este tipo se mueve casi a la par que el Euríbor, así que es una señal anticipada de lo que costarán las hipotecas variables en los próximos meses."
+    "value": "2.418.399",
+    "label": "Parados registrados en noviembre",
+    "context": "Es la cifra más baja en un mes de noviembre desde 2007, antes de la crisis financiera. Más empleo significa más hogares capaces de pedir una hipoteca o de pagar un alquiler, lo que sostiene la demanda de vivienda pese a los tipos altos."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2143,13 +2156,13 @@
       "label": "Comprador extranjero",
       "status": "good",
       "value": "Favorable",
-      "text": "El euro cae a 1,089 dólares, mínimo de 19 meses: comprar en España es más barato para los inversores en dólares."
+      "text": "El euro baja a 1,087 dólares, mínimo desde marzo de 2025: los activos españoles son más baratos para los inversores en dólares."
     },
     {
       "label": "Inversión institucional",
       "status": "warn",
       "value": "Cautela",
-      "text": "El resultado electoral despeja la incertidumbre: el sector espera reactivar operaciones en espera; las promotoras, entre los sectores que más pueden ganar."
+      "text": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 M€ a DWS: el capital internacional vuelve a los grandes activos de Barcelona tras el 29-N."
     }
   ],
   "forecasts": [
@@ -2813,7 +2826,7 @@
         },
         {
           "label": "Empleo",
-          "value": "22,62 M afiliados",
+          "value": "22,61 M afiliados",
           "status": "good",
           "id": "afiliacion"
         },
@@ -2855,7 +2868,7 @@
         },
         {
           "label": "Prima de riesgo",
-          "value": "52 pb",
+          "value": "54 pb",
           "status": "good",
           "id": "prima"
         },
@@ -3057,7 +3070,7 @@
   "macro": {
     "updated": "2026-11-15",
     "curve": {
-      "date": "01/12/2026",
+      "date": "02/12/2026",
       "points": [
         {
           "plazo": "6 m",
@@ -3077,7 +3090,7 @@
         {
           "plazo": "10 a",
           "years": 10,
-          "value": 3.81
+          "value": 3.841
         },
         {
           "plazo": "15 a",
@@ -3165,12 +3178,12 @@
           {
             "id": "bono10",
             "label": "Bono a 10 años",
-            "value": 3.81,
+            "value": 3.841,
             "unit": "%",
             "decimals": 3,
-            "change": 0.008,
+            "change": 0.031,
             "change_unit": null,
-            "date": "01/12/2026",
+            "date": "02/12/2026",
             "detail": "",
             "source": "Mercado",
             "url": "https://www.idealista.com/news/taxonomy/term/17056",
@@ -3185,7 +3198,8 @@
               3.843,
               3.86,
               3.802,
-              3.81
+              3.81,
+              3.841
             ],
             "good_when": null,
             "why": "Estable tras el resultado electoral.",
@@ -3231,12 +3245,12 @@
           {
             "id": "pendiente",
             "label": "Pendiente 10 a − 12 m",
-            "value": 0.714,
+            "value": 0.745,
             "unit": " pp",
             "decimals": 2,
             "change": null,
             "change_unit": null,
-            "date": "01/12/2026",
+            "date": "02/12/2026",
             "detail": "",
             "source": "Cálculo propio",
             "url": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-12-meses-x-al-x",
@@ -3344,37 +3358,41 @@
           {
             "id": "afiliacion",
             "label": "Afiliados a la Seguridad Social",
-            "value": 22624165,
+            "value": 22613129,
             "unit": "",
             "decimals": 0,
-            "change": 0.8,
+            "change": -0.05,
             "change_unit": "% mes",
-            "date": "Octubre 2026",
+            "date": "Noviembre 2026",
             "detail": "",
-            "source": "Seguridad Social",
-            "url": "https://revista.seg-social.es/-/afiliacion-octubre-2026",
-            "history": [],
+            "source": "Seguridad Social / EjePrime",
+            "url": "https://www.ejeprime.com/mercado/el-paro-baja-en-4234-personas-en-noviembre-y-los-afiliados-en-11036-hasta-226-millones",
+            "history": [
+              22613129
+            ],
             "good_when": "up",
-            "why": "+186.612 en el mes, el mayor octubre de la serie; casi 491.000 altas vinculadas a la regularización extraordinaria.",
-            "situation": "Récord histórico: 784.573 más que hace un año. Los extranjeros ya son el 16,4 % de los afiliados.",
-            "display": "22,62 M"
+            "why": "Pierde 11.036 afiliados en el mes por el fin de la temporada en la hostelería, algo habitual en noviembre.",
+            "situation": "Cerca del récord: 787.895 afiliados más que hace un año (+3,6 %).",
+            "display": "22,61 M"
           },
           {
             "id": "paro_reg",
             "label": "Paro registrado",
-            "value": 2422633,
+            "value": 2418399,
             "unit": "",
             "decimals": 0,
-            "change": 1.8,
+            "change": -0.17,
             "change_unit": "% mes",
-            "date": "Octubre 2026",
+            "date": "Noviembre 2026",
             "detail": "",
-            "source": "Ministerio de Trabajo / El Salto",
-            "url": "https://www.elsaltodiario.com/desempleo/afiliacion-bate-nuevo-record-octubre-impulsado-regularizacion-paro-sube-43-128-personas",
-            "history": [],
+            "source": "Ministerio de Trabajo / El Boletín",
+            "url": "https://www.elboletin.com/el-paro-cae-a-minimos-desde-2007-y-la-afiliacion-marca-record-en-noviembre/",
+            "history": [
+              2418399
+            ],
             "good_when": "down",
-            "why": "+43.128 en el mes, en parte por personas regularizadas que se inscriben por primera vez.",
-            "situation": "Sexto mes de subida, pero con afiliación récord: es efecto de nuevas inscripciones, no de despidos.",
+            "why": "Baja en 4.234 personas por los servicios y los contratos de Black Friday y Navidad; es el paro más bajo en un mes de noviembre desde 2007.",
+            "situation": "Mínimo de 2007 para un noviembre y 6.562 parados menos que hace un año: el mercado laboral aguanta.",
             "display": "2,42 M"
           }
         ]
