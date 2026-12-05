@@ -1,50 +1,45 @@
 {
-  "updated": "2026-12-04T17:30:00+01:00",
-  "edition": "Viernes 4 de diciembre de 2026",
-  "headline": "OpenAI incumple sus objetivos y hunde a las tecnológicas, EE. UU. destruye empleo y bitcoin toca los 50.000 dólares; en vivienda, las compraventas caen un 22,7 % y Barcelona multa a Vandor por la reserva del 30 %.",
+  "updated": "2026-12-05T17:30:00+01:00",
+  "edition": "Sábado 5 de diciembre de 2026",
+  "headline": "Bitcoin se hunde hasta los 40.800 dólares, Wall Street cierra la semana con caídas por OpenAI y el PSOE aprueba por unanimidad la gestora de Armengol; la OCDE eleva el crecimiento de España al 2,6 %.",
   "brief_60s": [
-    "OpenAI ingresa un 20 % menos de lo previsto: Nvidia cae un 8 %, el Nasdaq un 2,5 % y el Nikkei pierde los 60.000 puntos.",
-    "EE. UU. destruye 6.000 empleos en noviembre (se esperaban 80.000); el bono a 10 años baja al 5,03 % y la subida de la Fed del día 9 ya no es tan segura.",
-    "Bitcoin toca los 50.000 $, mínimos de dos años, con el sentimiento en 'miedo extremo' (6/100).",
-    "Vivienda: los registradores confirman el frenazo (compraventas −22,7 %, hipotecas −19,8 % en octubre); BBVA prevé que los precios se moderen hasta el 3,9 % en 2028 y Tinsa ve la menor subida desde 2025.",
-    "Barcelona multa con 580.000 € a Vandor por incumplir el 30 % de VPO. Belarra deja Podemos y huelga en los controles de El Prat."
+    "Bitcoin toca los 40.810 $, mínimo desde enero de 2024, tras caer más de un 15 % en un día por el miedo a la computación cuántica; ether y XRP marcan mínimos de un año.",
+    "Wall Street cerró el viernes a la baja (S&P −1,5 %, Nasdaq −2,4 %) por OpenAI y Nvidia; el Ibex cayó un 0,63 %, pero gana un 0,4 % en la semana, y el FTSE marcó un récord.",
+    "La OCDE eleva al 2,6 % el crecimiento de España en 2026, aunque avisa de una inflación del 3,8 %.",
+    "El Comité Federal del PSOE aprueba por unanimidad la gestora de Francina Armengol, que decidirá la fecha del congreso.",
+    "Arranca el puente de la Constitución con 7,5 millones de desplazamientos y lluvias en el Mediterráneo por una dana."
   ],
   "ukio_takeaways": [
-    "Compradores: la caída de las compraventas (−22,7 %) y la moderación de precios dan más margen para negociar; el Euríbor sigue en el 3,36 %, pero el mal dato de empleo en EE. UU. podría frenar las subidas de tipos.",
-    "Vendedores y promotores en Barcelona: la multa a Vandor (580.000 €) demuestra que el Ayuntamiento aplica la reserva del 30 % de VPO en rehabilitaciones integrales; hay que calcularla en cualquier operación de reforma de edificio.",
-    "Inversores y fondos: el desplome de la tecnología y de las criptomonedas puede llevar capital hacia activos reales; el inmobiliario residencial en alquiler sigue siendo refugio, aunque con menos volumen de operaciones."
+    "Compradores: la caída de las compraventas y la desaceleración de precios prevista por BBVA dan margen para negociar en las operaciones de diciembre.",
+    "Vendedores: el crecimiento sólido (OCDE: 2,6 %) sostiene la demanda, pero con tipos altos los compradores son más selectivos; conviene ajustar precios en los activos con menos atractivo.",
+    "Inversores y fondos: el desplome de las criptomonedas y de la tecnología refuerza el atractivo del inmobiliario como activo real; atención a la Fed (8-9 de diciembre) y al BCE (17 de diciembre)."
   ],
   "today": [
     {
-      "time": "14:30",
-      "event": "Informe de empleo de EE. UU. (noviembre): −6.000",
-      "why": "Peor de lo previsto; puede frenar la subida de la Fed del 9 de diciembre."
-    },
-    {
       "time": "—",
-      "event": "Registradores: compraventas de octubre −22,7 %",
-      "why": "Confirma el cambio de tendencia en el mercado de vivienda."
-    },
-    {
-      "time": "—",
-      "event": "Huelga en los controles de seguridad de El Prat",
-      "why": "Puede afectar a los viajes de Navidad."
-    },
-    {
-      "time": "Mañana",
       "event": "Comité Federal del PSOE",
-      "why": "Aprobará la gestora tras la dimisión de Sánchez."
+      "why": "Aprueba la gestora de Armengol por unanimidad."
+    },
+    {
+      "time": "—",
+      "event": "Mercados cerrados (fin de semana)",
+      "why": "Solo cotizan las criptomonedas, en plena caída."
+    },
+    {
+      "time": "—",
+      "event": "Puente de la Constitución",
+      "why": "7,5 millones de desplazamientos de largo recorrido por carretera."
     }
   ],
   "markets": {
-    "asof": "Ibex: mediodía 04/12 · DAX, CAC, FTSE y Euro Stoxx 50: apertura 04/12 · Wall Street: mañana 04/12 · Nikkei: cierre 04/12 · Bono EE. UU.: 04/12 · Brent, DXY: 03/12 · EUR/USD y oro: 01/12 (cifras contradictorias) · Bitcoin, Ethereum y XRP: 04/12 · Cardano: 03/12",
+    "asof": "Fin de semana: bolsas cerradas · Ibex, DAX, CAC, FTSE y Wall Street: cierre del viernes 04/12 · Euro Stoxx 50: apertura 04/12 · Nikkei: cierre 04/12 · Brent: cierre 04/12 · Bono EE. UU.: 04/12 · DXY: 03/12 · EUR/USD y oro: 01/12 (cifras contradictorias) · Bitcoin, Ethereum y XRP: 05/12 · Cardano: 03/12",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 19595.5,
-        "change_pct": 0.03,
+        "value": 19466.3,
+        "change_pct": -0.63,
         "history": [
           19742.5,
           19965.5,
@@ -65,16 +60,17 @@
           19472.6,
           19641.0,
           19500.7,
-          19595.5
+          19595.5,
+          19466.3
         ],
-        "why": "Plano a mediodía pese al hundimiento de Asia y de las criptomonedas; por la tarde vuelve a terreno negativo y complica el cierre semanal."
+        "why": "Cierre del viernes: cae un 0,63 % por las dudas sobre la IA (OpenAI y Nvidia), pero gana un 0,4 % en la semana, la segunda semana seguida al alza. Indra sube casi un 15 % en cinco días."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7313.61,
-        "change_pct": -1.25,
+        "value": 7297.07,
+        "change_pct": -1.47,
         "history": [
           7416.59,
           7340.53,
@@ -91,16 +87,17 @@
           7372.09,
           7410.3,
           7356.76,
-          7313.61
+          7313.61,
+          7297.07
         ],
-        "why": "Cae más de un 1 %: OpenAI ingresa un 20 % menos de lo previsto y Nvidia se hunde un 8 %; el dato flojo de empleo (−6.000) apenas compensa."
+        "why": "Cierre del viernes: cae un 1,5 % por el informe de que OpenAI ingresa un 20 % menos de lo previsto y el posible retraso del informe trimestral de Nvidia (−7,8 %); la semana termina plana."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24158.15,
-        "change_pct": -2.48,
+        "value": 24186.78,
+        "change_pct": -2.37,
         "history": [
           24509.76,
           24328.38,
@@ -117,16 +114,17 @@
           24615.0,
           24670.63,
           24566.87,
-          24158.15
+          24158.15,
+          24186.78
         ],
-        "why": "Se desploma casi un 2,5 % por la venta de chips e IA (Nvidia, AMD, Oracle) tras el informe sobre OpenAI."
+        "why": "Cierre del viernes: se hunde un 2,4 % con la infraestructura de IA (CoreWeave −12 %, Oracle −9,5 %)."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 51129.69,
-        "change_pct": -0.05,
+        "value": 50760.79,
+        "change_pct": -0.77,
         "history": [
           51608.17,
           50759.42,
@@ -142,16 +140,17 @@
           50827.0,
           51345.58,
           50853.0,
-          51129.69
+          51129.69,
+          50760.79
         ],
-        "why": "Aguanta plano porque pesa menos la tecnología y el empleo débil reduce la presión de los tipos."
+        "why": "Cierre del viernes: el empleo débil (−6.000 puestos) no compensa la venta de tecnología."
       },
       {
         "id": "dax",
         "label": "DAX",
         "region": "Alemania",
-        "value": 25749.26,
-        "change_pct": -0.3,
+        "value": 25917.05,
+        "change_pct": 0.4,
         "history": [
           26403.64,
           26074.04,
@@ -168,16 +167,17 @@
           25558.9,
           25578.0,
           25851.0,
-          25749.26
+          25749.26,
+          25917.05
         ],
-        "why": "Abre a la baja por las dudas sobre la inteligencia artificial tras el informe de que OpenAI no alcanza sus objetivos de ingresos."
+        "why": "Cierre del viernes: sube con el sector de defensa pese a la caída de la tecnología."
       },
       {
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8370.0,
-        "change_pct": 0.05,
+        "value": 8347.4,
+        "change_pct": -0.22,
         "history": [
           8313.71,
           8228.0,
@@ -194,16 +194,17 @@
           8206.45,
           8218.0,
           8360.0,
-          8370.0
+          8370.0,
+          8347.4
         ],
-        "why": "Prácticamente plano en la apertura, a la espera del empleo de EE. UU."
+        "why": "Cierre del viernes: cede ligeramente, aunque gana cerca de un 3 % en la semana."
       },
       {
         "id": "ftse",
         "label": "FTSE 100",
         "region": "Reino Unido",
-        "value": 10951.38,
-        "change_pct": 0.23,
+        "value": 10976.26,
+        "change_pct": 0.46,
         "history": [
           10811.77,
           10551.0,
@@ -217,9 +218,10 @@
           10766.1,
           10785.0,
           10933.0,
-          10951.38
+          10951.38,
+          10976.26
         ],
-        "why": "Abre al alza apoyado en valores defensivos y energéticos."
+        "why": "Cierre del viernes en máximo histórico: superó por primera vez los 11.000 puntos durante la sesión, apoyado en valores defensivos y energéticos."
       },
       {
         "id": "stoxx50",
@@ -244,7 +246,7 @@
           6222.0,
           6188.35
         ],
-        "why": "Cae en la apertura arrastrado por la tecnología (ASML, SAP) tras el desplome de Asia."
+        "why": "Dato de la apertura del viernes (6.188,35); cerró con una caída en torno al 0,3 %, sin nivel de cierre fiable."
       },
       {
         "id": "nikkei",
@@ -270,7 +272,7 @@
           61609.9,
           59944.73
         ],
-        "why": "Cae un 2,7 % y pierde los 60.000 puntos, poniendo fin a seis sesiones al alza: SoftBank se hunde por el informe sobre OpenAI y el Kospi cae un 5 %."
+        "why": "Cierre del viernes (−2,7 %): pierde los 60.000 puntos por la caída de SoftBank tras el informe sobre OpenAI. Tokio no cotiza el fin de semana."
       }
     ],
     "fx_commodities": [
@@ -300,10 +302,10 @@
         "id": "brent",
         "label": "Brent",
         "unit": "$",
-        "value": 94.77,
+        "value": 91.63,
         "decimals": 2,
-        "change_pct": -1.02,
-        "note": "Contrato de febrero",
+        "change_pct": -1.41,
+        "note": "Contrato de febrero; −4 % semanal",
         "history": [
           95.4,
           91.82,
@@ -318,9 +320,10 @@
           95.44,
           96.4,
           92.17,
-          94.77
+          94.77,
+          91.63
         ],
-        "why": "Cede un 1 % tras los repuntes por los ataques en Ormuz; la tensión entre EE. UU. e Irán lo mantiene cerca de 95 $."
+        "why": "Cierre del viernes: cae un 1,4 % y cierra la semana con pérdidas, presionado por el empleo débil de EE. UU. y las dudas sobre el crecimiento."
       },
       {
         "id": "gold",
@@ -404,9 +407,9 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 50040.41,
-        "chg_24h": -5.16,
-        "chg_7d": -18.7,
+        "usd": 42954,
+        "chg_24h": -14.0,
+        "chg_7d": -28.2,
         "history": [
           81004,
           75780,
@@ -431,17 +434,18 @@
           60563.77,
           59784,
           52876.85,
-          50040.41
+          50040.41,
+          42954
         ],
-        "why": "Toca los 50.000 $, mínimos de dos años: al miedo a la computación cuántica se suman salidas de 716 M$ de los ETF y el índice de miedo y codicia en 6, el nivel más bajo de la serie."
+        "why": "Se hunde hasta tocar 40.810 $, mínimo desde enero de 2024: el miedo a la computación cuántica provoca una capitulación con liquidaciones de unos 4.000 millones."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1534.3,
+        "usd": 1324,
         "chg_24h": null,
-        "chg_7d": -11.7,
+        "chg_7d": -20.2,
         "history": [
           2240,
           1930,
@@ -463,17 +467,18 @@
           1695.84,
           1667.66,
           1526.07,
-          1534.3
+          1534.3,
+          1324
         ],
-        "why": "Sigue cayendo junto con bitcoin, con volumen alto y señales de sobreventa."
+        "why": "Toca mínimos de un año (1.243 $) en la ola de ventas."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.85,
+        "usd": 0.7324,
         "chg_24h": null,
-        "chg_7d": -10.6,
+        "chg_7d": -23.7,
         "history": [
           1.0,
           0.9949,
@@ -494,9 +499,10 @@
           0.9498,
           0.9387,
           0.87,
-          0.85
+          0.85,
+          0.7324
         ],
-        "why": "Pierde los 0,85 $ por primera vez desde noviembre de 2024."
+        "why": "Cae por debajo de 0,80 $ y llegó a tocar 0,646 $, mínimo de un año."
       },
       {
         "id": "cardano",
@@ -784,13 +790,31 @@
   "news": {
     "politica": [
       {
+        "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora de Armengol",
+        "summary": "Dirigirá el partido hasta un congreso extraordinario; la Ejecutiva de Sánchez queda disuelta y la gestora se reúne el miércoles.",
+        "impact": "Alto",
+        "source": "Atlántico",
+        "url": "https://www.atlantico.net/espana/comite-federal-psoe-aprueba-unanimidad_1_20261205-4521400.html",
+        "time": "05/12",
+        "new": true
+      },
+      {
+        "title": "Armengol promete 'partirse la cara' y agradece a Sánchez su legado",
+        "summary": "La gestora decidirá si el congreso se celebra antes o después de las autonómicas de mayo de 2027.",
+        "impact": "Medio",
+        "source": "El Progreso",
+        "url": "https://www.elprogreso.es/espana/comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol/202612051159042018865.html",
+        "time": "05/12",
+        "new": true
+      },
+      {
         "title": "Ione Belarra deja el liderazgo de Podemos",
         "summary": "Anuncia una asamblea del partido para marzo tras el resultado del 29-N.",
         "impact": "Alto",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La Ejecutiva del PSOE eleva la propuesta de gestora",
@@ -799,7 +823,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/03/hoy-sera-noticia-viernes-4-de-diciembre/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La Fiscalía investiga si el PP ofreció pagos a Koldo García",
@@ -808,28 +832,19 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
         "time": "04/12",
-        "new": true
-      },
-      {
-        "title": "Feijóo y Abascal se reúnen en privado para avanzar en el acuerdo",
-        "summary": "Pactan negociar primero el programa y después la composición del Gobierno; PP y Vox lo comunican con un texto idéntico.",
-        "impact": "Alto",
-        "source": "France 24",
-        "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
-        "time": "03/12",
-        "new": false
-      },
-      {
-        "title": "El Gobierno espera la decisión de la Fiscalía sobre investigar a Sánchez",
-        "summary": "Siguen las reacciones al informe de la UCO sobre el caso Leire.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/",
-        "time": "03/12",
         "new": false
       }
     ],
     "economia": [
+      {
+        "title": "La OCDE eleva al 2,6 % el crecimiento de España en 2026",
+        "summary": "Advierte de una inflación del 3,8 % este año.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+        "time": "05/12",
+        "new": true
+      },
       {
         "title": "El Euríbor se mantiene en el 3,359 %",
         "summary": "La media provisional de diciembre sube al 3,341 %, por encima de la de noviembre.",
@@ -837,7 +852,7 @@
         "source": "Euribordiario",
         "url": "https://www.euribordiario.es/noticias/euribor-diario-4-diciembre-2026-no-cambia-media-3341",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El PMI de servicios cae a mínimos de seis meses (51,5)",
@@ -865,18 +880,18 @@
         "url": "https://www.elboletin.com/el-paro-cae-a-minimos-desde-2007-y-la-afiliacion-marca-record-en-noviembre/",
         "time": "02/12",
         "new": false
-      },
-      {
-        "title": "Inditex gana 4.982 millones hasta octubre, un 7,8 % más",
-        "summary": "Las acciones suben más de un 4 % y lideran el Ibex.",
-        "impact": "Alto",
-        "source": "Investing.com",
-        "url": "https://es.investing.com/news/stock-market-news/inditex-la-mejor-del-ibex-35-tras-presentar-resultados-que-hacemos-con-la-accion-3949652",
-        "time": "02/12",
-        "new": false
       }
     ],
     "sociedad": [
+      {
+        "title": "Arranca el puente de la Constitución: 7,5 millones de desplazamientos",
+        "summary": "Primeras retenciones en las salidas de Madrid.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+        "time": "05/12",
+        "new": true
+      },
       {
         "title": "Huelga en los controles de seguridad de El Prat",
         "summary": "Convocada por CSIF, podría prolongarse más allá de la Navidad.",
@@ -884,7 +899,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Med Emre amarra en Cartagena",
@@ -893,7 +908,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Día Internacional de las Personas con Discapacidad",
@@ -912,15 +927,6 @@
         "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
         "time": "02/12",
         "new": false
-      },
-      {
-        "title": "La UNESCO declara la jota Patrimonio Cultural Inmaterial",
-        "summary": "Reconocimiento a uno de los bailes populares más extendidos de España.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1330-horas/",
-        "time": "02/12",
-        "new": false
       }
     ],
     "mundo_geo": [
@@ -931,7 +937,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/04/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Zelenski ordena maximizar el uso de los F-16 ante los drones rusos",
@@ -978,7 +984,7 @@
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "OpenAI ingresa un 20 % menos de lo previsto y hunde a las tecnológicas",
@@ -987,7 +993,7 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Trump inaugura las obras de una nueva planta de TSMC en Arizona",
@@ -996,7 +1002,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/04/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Muere Warren Buffett a los 96 años",
@@ -1019,13 +1025,40 @@
     ],
     "mercados": [
       {
+        "title": "Wall Street cae por OpenAI y Nvidia: el Nasdaq pierde un 2,4 %",
+        "summary": "El S&P 500 baja un 1,5 % y cierra la semana plano.",
+        "impact": "Alto",
+        "source": "Yahoo Finanzas",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+        "time": "04/12",
+        "new": true
+      },
+      {
+        "title": "El Ibex cierra la semana con una subida del 0,4 %",
+        "summary": "Termina el viernes en 19.466 puntos (−0,63 %); Indra sube casi un 15 % en la semana y Grifols se hunde.",
+        "impact": "Medio",
+        "source": "Bolsamanía",
+        "url": "https://www.bolsamania.com/noticias/empresas/balance-semanal-ibex-35-indra-vuelve-brillar-puig-sigue-racha-grifols-se-desploma--24381296.html",
+        "time": "04/12",
+        "new": true
+      },
+      {
+        "title": "El Brent cierra la semana en 91,63 dólares",
+        "summary": "Cae un 1,41 % el viernes y un 4 % en la semana.",
+        "impact": "Medio",
+        "source": "Infobae (EFE)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/04/el-barril-de-brent-cae-un-141-y-cierra-la-semana-en-9163-dolares/",
+        "time": "04/12",
+        "new": true
+      },
+      {
         "title": "OpenAI ingresa un 20 % menos de lo previsto y hunde a las tecnológicas",
         "summary": "Sus ingresos anualizados se quedan en unos 50.000 millones; Nvidia cae un 8 % y SoftBank, hasta un 10 %.",
         "impact": "Alto",
         "source": "Infobae",
         "url": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las bolsas asiáticas se desploman por las dudas sobre OpenAI",
@@ -1034,37 +1067,19 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/las-bolsas-asiaticas-se-desploman-por-las-dudas-sobre-openai-y-el-kospi-surcoreano-pierde-un-5/",
         "time": "04/12",
-        "new": true
-      },
-      {
-        "title": "El Ibex cae y pone en riesgo los 19.500 puntos por la banca",
-        "summary": "Sabadell, CaixaBank, Bankinter, Unicaja y Santander, entre los peores.",
-        "impact": "Medio",
-        "source": "El Boletín",
-        "url": "https://www.elboletin.com/el-ibex-35-cae-un-075-a-media-sesion-y-pone-en-riesgo-los-19-500-puntos-por-el-desplome-de-la-banca/",
-        "time": "03/12",
-        "new": false
-      },
-      {
-        "title": "Bitcoin se desploma más de un 9 % por el temor a la computación cuántica",
-        "summary": "Cae a mínimos desde septiembre de 2024 tras un aviso de la NSA y grandes tecnológicas sobre la criptografía; el mercado pierde unos 100.000 millones.",
-        "impact": "Alto",
-        "source": "Bloomberg Línea",
-        "url": "https://www.bloomberglinea.com/cripto/bitcoin-cae-por-debajo-de-us56000-mientras-persiste-la-presion-sobre-las-criptomonedas/",
-        "time": "03/12",
-        "new": false
-      },
-      {
-        "title": "El Ibex recupera los 19.600 puntos",
-        "summary": "Sube un 0,88 % a media sesión impulsado por Inditex y Repsol; encadena cinco sesiones al alza.",
-        "impact": "Medio",
-        "source": "Capital",
-        "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-088-y-recupera-los-19-600-puntos-impulsado-por-inditex/240032",
-        "time": "02/12",
         "new": false
       }
     ],
     "cripto": [
+      {
+        "title": "Bitcoin se hunde hasta los 40.810 dólares, mínimo desde enero de 2024",
+        "summary": "La caída supera el 15 % en un día y provoca liquidaciones de unos 4.000 millones.",
+        "impact": "Alto",
+        "source": "CriptoNoticias",
+        "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
+        "time": "05/12",
+        "new": true
+      },
       {
         "title": "Bitcoin toca los 50.000 dólares, mínimos de dos años",
         "summary": "El índice de miedo y codicia cae a 6 y los ETF pierden 716 millones en un día.",
@@ -1072,7 +1087,7 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/tecno/2026/12/04/como-funciona-el-mercado-de-criptomonedas-y-cual-es-su-valor-este-viernes-4-de-diciembre/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Bitcoin se desploma más de un 9 % por el temor a la computación cuántica",
@@ -1100,15 +1115,6 @@
         "url": "https://www.infobae.com/tecno/2026/12/01/asi-cotizan-las-principales-criptomonedas-del-mundo-digital-este-martes-1-de-diciembre/",
         "time": "01/12",
         "new": false
-      },
-      {
-        "title": "Bitcoin no logra superar los 60.000 dólares",
-        "summary": "Cierra noviembre con salidas récord de los ETF y el ether, un 25 % por debajo de hace un mes.",
-        "impact": "Medio",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/tecno/2026/11/30/criptomonedas-valor-de-las-principales-divisas-digitales-hoy-lunes-30-de-noviembre/",
-        "time": "30/11",
-        "new": false
       }
     ],
     "inmo_espana": [
@@ -1119,7 +1125,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927808-los-registradores-confirman-el-cambio-de-tendencia-las-compraventas-y-las-hipotecas",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "BBVA prevé que los precios de la vivienda se desaceleren hasta el 3,9 % en 2028",
@@ -1128,7 +1134,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/finanzas/economia/2026/12/04/927607-bbva-preve-una-desaceleracion-del-precio-de-la-vivienda-y-apuesta-por-el-alquiler-con",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Banco de España descarta una burbuja inmobiliaria",
@@ -1193,7 +1199,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927779-barcelona-multa-con-mas-de-medio-millon-de-euros-a-vandor-por-incumplir-el-30-de",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 millones",
@@ -1267,7 +1273,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927779-barcelona-multa-con-mas-de-medio-millon-de-euros-a-vandor-por-incumplir-el-30-de",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
@@ -1341,7 +1347,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927808-los-registradores-confirman-el-cambio-de-tendencia-las-compraventas-y-las-hipotecas",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor sube al 3,359 %",
@@ -1512,13 +1518,22 @@
     ],
     "alquiler": [
       {
+        "title": "Sareb firma 1.800 nuevos alquileres sociales",
+        "summary": "Ya destina más de 13.100 viviendas a familias vulnerables.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927735-sareb-firma-1-800-nuevos-alquileres-sociales-y-ya-destina-13-100-viviendas-a",
+        "time": "04/12",
+        "new": true
+      },
+      {
         "title": "idealista lanza un servicio gratuito para reclamar impagos de alquiler",
         "summary": "Busca dar seguridad a los propietarios ante la morosidad.",
         "impact": "Medio",
         "source": "idealista/news",
         "url": "https://idealista.com/news/inmobiliario/blog-de-idealista/2026/12/04/927315-idealista-lanza-un-servicio-gratuito-para-reclamar-la-deuda-impagada-de",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las inmobiliarias piden al nuevo Gobierno sacar la vivienda de la confrontación política",
@@ -1544,15 +1559,6 @@
         "impact": "Alto",
         "source": "Metrópoli Abierta",
         "url": "https://metropoliabierta.elespanol.com/economia/20261201/barcelona-frena-escalada-alquiler-repunta-noviembre-frente-media-nacional/1003742816709_0.html",
-        "time": "01/12",
-        "new": false
-      },
-      {
-        "title": "El alquiler sube un 6 % en España en noviembre, hasta 15,2 €/m²",
-        "summary": "Según idealista; Barcelona es de las pocas grandes ciudades donde casi no sube (+0,2 %).",
-        "impact": "Alto",
-        "source": "Forbes España",
-        "url": "https://forbes.es/ultima-hora/1077966/el-alquiler-sube-un-6-en-noviembre-en-espana-hasta-los-152-euros-por-metro-cuadrado-segun-idealista/",
         "time": "01/12",
         "new": false
       }
@@ -1607,22 +1613,40 @@
     "hoy": {
       "politica": [
         {
+          "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora de Armengol",
+          "summary": "Dirigirá el partido hasta un congreso extraordinario; la Ejecutiva de Sánchez queda disuelta y la gestora se reúne el miércoles.",
+          "impact": "Alto",
+          "source": "Atlántico",
+          "url": "https://www.atlantico.net/espana/comite-federal-psoe-aprueba-unanimidad_1_20261205-4521400.html",
+          "time": "05/12",
+          "new": true
+        },
+        {
+          "title": "Armengol promete 'partirse la cara' y agradece a Sánchez su legado",
+          "summary": "La gestora decidirá si el congreso se celebra antes o después de las autonómicas de mayo de 2027.",
+          "impact": "Medio",
+          "source": "El Progreso",
+          "url": "https://www.elprogreso.es/espana/comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol/202612051159042018865.html",
+          "time": "05/12",
+          "new": true
+        },
+        {
+          "title": "Montero critica la filtración del informe de la UCO",
+          "summary": "Reacciones al documento del caso Leire.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+          "time": "05/12",
+          "new": true
+        },
+        {
           "title": "Ione Belarra deja el liderazgo de Podemos",
           "summary": "Anuncia una asamblea del partido para marzo tras el resultado del 29-N.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
           "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "La Ejecutiva del PSOE eleva la propuesta de gestora",
-          "summary": "Pasará por la Comisión de Ética y Garantías antes del Comité Federal del sábado.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/03/hoy-sera-noticia-viernes-4-de-diciembre/",
-          "time": "04/12",
-          "new": true
+          "new": false
         },
         {
           "title": "La Fiscalía investiga si el PP ofreció pagos a Koldo García",
@@ -1631,75 +1655,84 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
           "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "Feijóo y Abascal se reúnen en privado para avanzar en el acuerdo",
-          "summary": "Pactan negociar primero el programa y después la composición del Gobierno; PP y Vox lo comunican con un texto idéntico.",
-          "impact": "Alto",
-          "source": "France 24",
-          "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
-          "time": "03/12",
           "new": false
-        },
-        {
-          "title": "Actos institucionales por el Día de la Constitución",
-          "summary": "Madrid y Toledo adelantan las celebraciones del 6 de diciembre.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/03/hoy-sera-noticia-viernes-4-de-diciembre/",
-          "time": "04/12",
-          "new": true
         }
       ],
       "economia": [
         {
-          "title": "OpenAI ingresa un 20 % menos de lo previsto y hunde a las tecnológicas",
-          "summary": "Sus ingresos anualizados se quedan en unos 50.000 millones; Nvidia cae un 8 % y SoftBank, hasta un 10 %.",
+          "title": "Bitcoin se hunde hasta los 40.810 dólares, mínimo desde enero de 2024",
+          "summary": "La caída supera el 15 % en un día y provoca liquidaciones de unos 4.000 millones.",
           "impact": "Alto",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
+          "source": "CriptoNoticias",
+          "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
+          "time": "05/12",
+          "new": true
+        },
+        {
+          "title": "La OCDE eleva al 2,6 % el crecimiento de España en 2026",
+          "summary": "Advierte de una inflación del 3,8 % este año.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+          "time": "05/12",
+          "new": true
+        },
+        {
+          "title": "Wall Street cae por OpenAI y Nvidia: el Nasdaq pierde un 2,4 %",
+          "summary": "El S&P 500 baja un 1,5 % y cierra la semana plano.",
+          "impact": "Alto",
+          "source": "Yahoo Finanzas",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
           "time": "04/12",
           "new": true
         },
         {
-          "title": "EE. UU. destruye 6.000 empleos en noviembre",
-          "summary": "Se esperaban unos 80.000 nuevos puestos; el paro baja al 4,0 % porque se reduce la población activa.",
-          "impact": "Alto",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-          "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "Bitcoin toca los 50.000 dólares, mínimos de dos años",
-          "summary": "El índice de miedo y codicia cae a 6 y los ETF pierden 716 millones en un día.",
-          "impact": "Alto",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/04/como-funciona-el-mercado-de-criptomonedas-y-cual-es-su-valor-este-viernes-4-de-diciembre/",
-          "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "Las bolsas asiáticas se desploman por las dudas sobre OpenAI",
-          "summary": "El Kospi cae un 5 % y el Nikkei un 2,7 %, perdiendo los 60.000 puntos.",
+          "title": "El Ibex cierra la semana con una subida del 0,4 %",
+          "summary": "Termina el viernes en 19.466 puntos (−0,63 %); Indra sube casi un 15 % en la semana y Grifols se hunde.",
           "impact": "Medio",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/las-bolsas-asiaticas-se-desploman-por-las-dudas-sobre-openai-y-el-kospi-surcoreano-pierde-un-5/",
+          "source": "Bolsamanía",
+          "url": "https://www.bolsamania.com/noticias/empresas/balance-semanal-ibex-35-indra-vuelve-brillar-puig-sigue-racha-grifols-se-desploma--24381296.html",
           "time": "04/12",
           "new": true
         },
         {
-          "title": "El Euríbor se mantiene en el 3,359 %",
-          "summary": "La media provisional de diciembre sube al 3,341 %, por encima de la de noviembre.",
+          "title": "El Brent cierra la semana en 91,63 dólares",
+          "summary": "Cae un 1,41 % el viernes y un 4 % en la semana.",
           "impact": "Medio",
-          "source": "Euribordiario",
-          "url": "https://www.euribordiario.es/noticias/euribor-diario-4-diciembre-2026-no-cambia-media-3341",
+          "source": "Infobae (EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/04/el-barril-de-brent-cae-un-141-y-cierra-la-semana-en-9163-dolares/",
           "time": "04/12",
           "new": true
         }
       ],
       "sociedad": [
+        {
+          "title": "Arranca el puente de la Constitución: 7,5 millones de desplazamientos",
+          "summary": "Primeras retenciones en las salidas de Madrid.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+          "time": "05/12",
+          "new": true
+        },
+        {
+          "title": "Una pequeña dana trae lluvias al Mediterráneo y Baleares",
+          "summary": "Temperaturas frías durante el puente.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+          "time": "05/12",
+          "new": true
+        },
+        {
+          "title": "Detenido el presunto autor de un apuñalamiento mortal en San Juan (Sevilla)",
+          "summary": "La investigación sigue abierta.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+          "time": "05/12",
+          "new": true
+        },
         {
           "title": "Huelga en los controles de seguridad de El Prat",
           "summary": "Convocada por CSIF, podría prolongarse más allá de la Navidad.",
@@ -1707,42 +1740,15 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
           "time": "04/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "El Med Emre amarra en Cartagena",
-          "summary": "Más de 150 profesionales y quince embarcaciones participan en la operación.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "Madrid y Toledo celebran el Día de la Constitución",
-          "summary": "Madrid y Toledo adelantan las celebraciones del 6 de diciembre.",
+          "title": "La ONU celebra el Día Mundial del Suelo",
+          "summary": "Llamamiento a proteger los suelos fértiles.",
           "impact": "Bajo",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/03/hoy-sera-noticia-viernes-4-de-diciembre/",
-          "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "Fede Valverde renueva con el Real Madrid hasta 2031",
-          "summary": "Acuerdo para ampliar su contrato.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "'La bola negra' llega a Hollywood con una exposición inmersiva",
-          "summary": "La película española abre una muestra para el público.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
+          "time": "05/12",
           "new": true
         }
       ],
@@ -1754,7 +1760,7 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927808-los-registradores-confirman-el-cambio-de-tendencia-las-compraventas-y-las-hipotecas",
           "time": "04/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Barcelona multa con 580.000 € a Vandor por incumplir el 30 % de VPO",
@@ -1763,7 +1769,7 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927779-barcelona-multa-con-mas-de-medio-millon-de-euros-a-vandor-por-incumplir-el-30-de",
           "time": "04/12",
-          "new": true
+          "new": false
         },
         {
           "title": "BBVA prevé que los precios de la vivienda se desaceleren hasta el 3,9 % en 2028",
@@ -1772,30 +1778,39 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/finanzas/economia/2026/12/04/927607-bbva-preve-una-desaceleracion-del-precio-de-la-vivienda-y-apuesta-por-el-alquiler-con",
           "time": "04/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "idealista lanza un servicio gratuito para reclamar impagos de alquiler",
-          "summary": "Busca dar seguridad a los propietarios ante la morosidad.",
+          "title": "Sareb firma 1.800 nuevos alquileres sociales",
+          "summary": "Ya destina más de 13.100 viviendas a familias vulnerables.",
           "impact": "Medio",
           "source": "idealista/news",
-          "url": "https://idealista.com/news/inmobiliario/blog-de-idealista/2026/12/04/927315-idealista-lanza-un-servicio-gratuito-para-reclamar-la-deuda-impagada-de",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927735-sareb-firma-1-800-nuevos-alquileres-sociales-y-ya-destina-13-100-viviendas-a",
           "time": "04/12",
           "new": true
         },
         {
-          "title": "El Euríbor cierra la semana en el 3,359 %",
-          "summary": "La media provisional de diciembre sube al 3,341 %, por encima de la de noviembre.",
-          "impact": "Medio",
-          "source": "Euribordiario",
-          "url": "https://www.euribordiario.es/noticias/euribor-diario-4-diciembre-2026-no-cambia-media-3341",
-          "time": "04/12",
+          "title": "Un carmen de 390 m² se vende en Granada por 3,6 millones",
+          "summary": "El lujo sigue activo en ciudades fuera de Madrid y Barcelona.",
+          "impact": "Bajo",
+          "source": "El Confidencial Digital",
+          "url": "https://www.elconfidencialdigital.com/elconfidencialdigital/ecd-judicial/legal/carmen-390-m-vende-granada-36-millones/202612051337221508795.html",
+          "time": "05/12",
           "new": true
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora de Armengol",
+          "summary": "Dirigirá el partido hasta un congreso extraordinario; la Ejecutiva de Sánchez queda disuelta y la gestora se reúne el miércoles.",
+          "impact": "Alto",
+          "source": "Atlántico",
+          "url": "https://www.atlantico.net/espana/comite-federal-psoe-aprueba-unanimidad_1_20261205-4521400.html",
+          "time": "05/12",
+          "new": false
+        },
         {
           "title": "Ione Belarra deja el liderazgo de Podemos",
           "summary": "Anuncia una asamblea del partido para marzo tras el resultado del 29-N.",
@@ -1831,18 +1846,18 @@
           "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html",
           "time": "29/11",
           "new": false
-        },
-        {
-          "title": "Sánchez dimite como secretario general del PSOE",
-          "summary": "No recogerá su acta de diputado; una gestora dirigirá el partido hasta un nuevo congreso. Sigue como presidente en funciones.",
-          "impact": "Alto",
-          "source": "El Diario de Madrid",
-          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html",
-          "time": "30/11",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "Bitcoin se hunde hasta los 40.810 dólares, mínimo desde enero de 2024",
+          "summary": "La caída supera el 15 % en un día y provoca liquidaciones de unos 4.000 millones.",
+          "impact": "Alto",
+          "source": "CriptoNoticias",
+          "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
+          "time": "05/12",
+          "new": false
+        },
         {
           "title": "OpenAI ingresa un 20 % menos de lo previsto y hunde a las tecnológicas",
           "summary": "Sus ingresos anualizados se quedan en unos 50.000 millones; Nvidia cae un 8 % y SoftBank, hasta un 10 %.",
@@ -1877,15 +1892,6 @@
           "source": "Infobae (EFE)",
           "url": "https://www.infobae.com/america/agencias/2026/12/01/la-inflacion-bajo-tres-decimas-en-noviembre-en-la-eurozona-hasta-el-37/",
           "time": "01/12",
-          "new": false
-        },
-        {
-          "title": "La prima de riesgo baja a 54 puntos tras las elecciones",
-          "summary": "El bono a 10 años cae al 3,80 %; los analistas no esperan grandes movimientos porque el resultado estaba descontado.",
-          "impact": "Alto",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/",
-          "time": "30/11",
           "new": false
         }
       ],
@@ -2060,11 +2066,6 @@
   },
   "agenda": [
     {
-      "date": "Sáb 5 dic",
-      "event": "Comité Federal del PSOE",
-      "why": "Aprobará la gestora que dirigirá el partido tras la dimisión de Sánchez."
-    },
-    {
       "date": "Mar 8-9 dic",
       "event": "Reunión de la Fed",
       "why": "Decide si sube tipos tras el mal dato de empleo."
@@ -2135,9 +2136,9 @@
     }
   ],
   "number_of_day": {
-    "value": "−22,7 %",
-    "label": "Caída de las compraventas de vivienda en octubre (registradores)",
-    "context": "Es la mayor caída del año y confirma lo que adelantaron los notarios: se venden muchas menos casas porque las hipotecas son caras y los precios están en máximos. Cuando el volumen cae así, los precios suelen moderarse unos meses después, algo que ya empieza a verse en los datos de Tinsa."
+    "value": "40.810 $",
+    "label": "Mínimo de bitcoin, el más bajo desde enero de 2024",
+    "context": "En un mes ha perdido cerca de un tercio de su valor. La caída se aceleró por el temor a que los ordenadores cuánticos puedan romper su cifrado y por las liquidaciones forzosas de inversores endeudados: cuando el precio baja, se venden posiciones automáticamente, lo que empuja aún más el precio a la baja."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2288,6 +2289,13 @@
       "now": "+0,6 % trimestral (3T)",
       "items": [
         {
+          "source": "OCDE",
+          "date": "05/12/2026",
+          "horizon": "2026",
+          "value": "2,6 % (inflación del 3,8 %)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/"
+        },
+        {
           "source": "Goldman Sachs",
           "date": "11/2026",
           "horizon": "2027",
@@ -2314,13 +2322,6 @@
           "horizon": "2026",
           "value": "+2,6 %",
           "url": "https://www.infobae.com/espana/agencias/2026/11/17/economia-dice-que-las-previsiones-de-bruselas-confirman-la-trayectoria-singular-de-espana/"
-        },
-        {
-          "source": "Bankinter",
-          "date": "2026",
-          "horizon": "2026 / 2027",
-          "value": "+2,1 % / +1,7 %",
-          "url": "https://futurfinances.com/?p=51397"
         }
       ],
       "read": "Todas prevén que España frene en 2027 (entre el 1,8 % y el 2,2 %), aunque seguirá creciendo más que la eurozona. El motivo es el efecto retrasado de la energía cara de 2026."
@@ -2369,7 +2370,7 @@
     },
     {
       "topic": "Petróleo Brent",
-      "now": "≈ 95 $ (03/12/2026, contrato de febrero)",
+      "now": "91,6 $ (cierre 04/12/2026; −4 % semanal)",
       "items": [
         {
           "source": "Bankinter",
