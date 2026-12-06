@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-05T17:30:00+01:00",
-  "edition": "Sábado 5 de diciembre de 2026",
-  "headline": "Bitcoin se hunde hasta los 40.800 dólares, Wall Street cierra la semana con caídas por OpenAI y el PSOE aprueba por unanimidad la gestora de Armengol; la OCDE eleva el crecimiento de España al 2,6 %.",
+  "updated": "2026-12-06T17:30:00+01:00",
+  "edition": "Domingo 6 de diciembre de 2026",
+  "headline": "Feijóo apuesta por una coalición con Vox y espera acuerdo antes de Nochebuena en un Día de la Constitución con Gobierno en funciones; Irán denuncia explosiones en cinco petroleros en Ormuz.",
   "brief_60s": [
-    "Bitcoin toca los 40.810 $, mínimo desde enero de 2024, tras caer más de un 15 % en un día por el miedo a la computación cuántica; ether y XRP marcan mínimos de un año.",
-    "Wall Street cerró el viernes a la baja (S&P −1,5 %, Nasdaq −2,4 %) por OpenAI y Nvidia; el Ibex cayó un 0,63 %, pero gana un 0,4 % en la semana, y el FTSE marcó un récord.",
-    "La OCDE eleva al 2,6 % el crecimiento de España en 2026, aunque avisa de una inflación del 3,8 %.",
-    "El Comité Federal del PSOE aprueba por unanimidad la gestora de Francina Armengol, que decidirá la fecha del congreso.",
-    "Arranca el puente de la Constitución con 7,5 millones de desplazamientos y lluvias en el Mediterráneo por una dana."
+    "Feijóo quiere a Vox dentro del Gobierno: habría ofrecido una vicepresidencia y cuatro ministerios, y espera cerrar el acuerdo antes de Nochebuena, aunque la investidura irá a enero.",
+    "España celebra el 48.º aniversario de la Constitución con Sánchez en funciones; Armengol pronuncia su último discurso como presidenta del Congreso.",
+    "Irán afirma que cinco petroleros han explotado en Ormuz (sin confirmación independiente): riesgo de nuevo repunte del crudo el lunes.",
+    "Bitcoin rebota a unos 44.000 $ tras tocar 40.810 $, con el mercado en 'miedo extremo'.",
+    "Vivienda: la semana deja compraventas −22,7 % (registradores), la multa de 580.000 € a Vandor en Barcelona y la previsión de BBVA de precios más moderados."
   ],
   "ukio_takeaways": [
-    "Compradores: la caída de las compraventas y la desaceleración de precios prevista por BBVA dan margen para negociar en las operaciones de diciembre.",
-    "Vendedores: el crecimiento sólido (OCDE: 2,6 %) sostiene la demanda, pero con tipos altos los compradores son más selectivos; conviene ajustar precios en los activos con menos atractivo.",
-    "Inversores y fondos: el desplome de las criptomonedas y de la tecnología refuerza el atractivo del inmobiliario como activo real; atención a la Fed (8-9 de diciembre) y al BCE (17 de diciembre)."
+    "Compradores: si el pacto PP-Vox llega antes de Navidad, las rebajas fiscales a la compra podrían aprobarse en el primer trimestre de 2027; vigilar el Euríbor esta semana con la Fed (9 de diciembre).",
+    "Vendedores en Barcelona: los topes al alquiler siguen vigentes mientras no haya nuevo Gobierno; la reserva del 30 % de VPO se está aplicando con multas.",
+    "Inversores y fondos: la tensión en Ormuz puede volver a encarecer el petróleo y retrasar las bajadas de tipos; el inmobiliario mantiene su papel de refugio frente a la caída de cripto y tecnología."
   ],
   "today": [
     {
-      "time": "—",
-      "event": "Comité Federal del PSOE",
-      "why": "Aprueba la gestora de Armengol por unanimidad."
+      "time": "12:00",
+      "event": "Acto del 48.º aniversario de la Constitución en el Congreso",
+      "why": "Con un Gobierno en funciones y la negociación PP-Vox en marcha."
     },
     {
       "time": "—",
       "event": "Mercados cerrados (fin de semana)",
-      "why": "Solo cotizan las criptomonedas, en plena caída."
+      "why": "Solo cotizan las criptomonedas."
     },
     {
-      "time": "—",
-      "event": "Puente de la Constitución",
-      "why": "7,5 millones de desplazamientos de largo recorrido por carretera."
+      "time": "Martes-miércoles",
+      "event": "Reunión de la Fed (8-9 de diciembre)",
+      "why": "Decidirá si sube tipos tras el mal dato de empleo."
     }
   ],
   "markets": {
-    "asof": "Fin de semana: bolsas cerradas · Ibex, DAX, CAC, FTSE y Wall Street: cierre del viernes 04/12 · Euro Stoxx 50: apertura 04/12 · Nikkei: cierre 04/12 · Brent: cierre 04/12 · Bono EE. UU.: 04/12 · DXY: 03/12 · EUR/USD y oro: 01/12 (cifras contradictorias) · Bitcoin, Ethereum y XRP: 05/12 · Cardano: 03/12",
+    "asof": "Fin de semana: bolsas cerradas · Ibex, DAX, CAC, FTSE y Wall Street: cierre del viernes 04/12 · Euro Stoxx 50: apertura 04/12 · Nikkei y Brent: cierre 04/12 · Bono EE. UU.: 04/12 · DXY: 03/12 · EUR/USD y oro: 01/12 · Bitcoin y Ethereum: 06/12 · XRP: 05/12 · Cardano: 03/12",
     "indices": [
       {
         "id": "ibex",
@@ -407,9 +407,9 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 42954,
-        "chg_24h": -14.0,
-        "chg_7d": -28.2,
+        "usd": 43813.6,
+        "chg_24h": 1.85,
+        "chg_7d": -25.5,
         "history": [
           81004,
           75780,
@@ -435,17 +435,18 @@
           59784,
           52876.85,
           50040.41,
-          42954
+          42954,
+          43813.6
         ],
-        "why": "Se hunde hasta tocar 40.810 $, mínimo desde enero de 2024: el miedo a la computación cuántica provoca una capitulación con liquidaciones de unos 4.000 millones."
+        "why": "Rebota ligeramente hasta unos 44.000 $ tras tocar 40.810 $ el sábado, pero el índice de miedo sigue en 8 y las liquidaciones del 4 de diciembre (3.600 M$) están entre las mayores de la historia."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1324,
-        "chg_24h": null,
-        "chg_7d": -20.2,
+        "usd": 1398.26,
+        "chg_24h": 0.74,
+        "chg_7d": -14.2,
         "history": [
           2240,
           1930,
@@ -468,9 +469,10 @@
           1667.66,
           1526.07,
           1534.3,
-          1324
+          1324,
+          1398.26
         ],
-        "why": "Toca mínimos de un año (1.243 $) en la ola de ventas."
+        "why": "Se estabiliza en torno a 1.400 $, cerca de mínimos de un año."
       },
       {
         "id": "xrp",
@@ -790,13 +792,40 @@
   "news": {
     "politica": [
       {
+        "title": "Feijóo apuesta por una coalición con Vox y espera acuerdo antes de Nochebuena",
+        "summary": "Valora 'prioritariamente' que Vox entre en el Gobierno, aunque ve muy difícil la investidura antes del 6 de enero.",
+        "impact": "Alto",
+        "source": "El Español",
+        "url": "https://www.elespanol.com/espana/politica/20261206/feijoo-apuesta-tener-vox-gobierno-coalicion-bien-fundada-acordada-da-estabilidad-nacion/1003744485726_0.html",
+        "time": "06/12",
+        "new": true
+      },
+      {
+        "title": "Feijóo habría ofrecido a Vox una vicepresidencia y cuatro ministerios",
+        "summary": "Según El Debate; ninguno de los dos partidos lo ha confirmado.",
+        "impact": "Alto",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.es/economia/noticias/14034251/12/26/feijoo-habria-ofrecido-a-vox-una-vicepresidencia-y-cuatro-ministerios-en-el-futuro-gobierno.html",
+        "time": "06/12",
+        "new": true
+      },
+      {
+        "title": "48.º aniversario de la Constitución con un Gobierno en funciones",
+        "summary": "Acto en el Congreso con Sánchez; Feijóo llegó tarde por la cancelación de su vuelo por la niebla y Abascal no asistió.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/06/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026-1333-horas/",
+        "time": "06/12",
+        "new": true
+      },
+      {
         "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora de Armengol",
         "summary": "Dirigirá el partido hasta un congreso extraordinario; la Ejecutiva de Sánchez queda disuelta y la gestora se reúne el miércoles.",
         "impact": "Alto",
         "source": "Atlántico",
         "url": "https://www.atlantico.net/espana/comite-federal-psoe-aprueba-unanimidad_1_20261205-4521400.html",
         "time": "05/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Armengol promete 'partirse la cara' y agradece a Sánchez su legado",
@@ -805,33 +834,6 @@
         "source": "El Progreso",
         "url": "https://www.elprogreso.es/espana/comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol/202612051159042018865.html",
         "time": "05/12",
-        "new": true
-      },
-      {
-        "title": "Ione Belarra deja el liderazgo de Podemos",
-        "summary": "Anuncia una asamblea del partido para marzo tras el resultado del 29-N.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-        "time": "04/12",
-        "new": false
-      },
-      {
-        "title": "La Ejecutiva del PSOE eleva la propuesta de gestora",
-        "summary": "Pasará por la Comisión de Ética y Garantías antes del Comité Federal del sábado.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/03/hoy-sera-noticia-viernes-4-de-diciembre/",
-        "time": "04/12",
-        "new": false
-      },
-      {
-        "title": "La Fiscalía investiga si el PP ofreció pagos a Koldo García",
-        "summary": "Abre diligencias tras una denuncia del PSOE.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-        "time": "04/12",
         "new": false
       }
     ],
@@ -843,7 +845,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
         "time": "05/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor se mantiene en el 3,359 %",
@@ -890,7 +892,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
         "time": "05/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Huelga en los controles de seguridad de El Prat",
@@ -931,6 +933,15 @@
     ],
     "mundo_geo": [
       {
+        "title": "Irán dice que cinco petroleros han explotado en el estrecho de Ormuz",
+        "summary": "Ninguna fuente independiente lo confirma; EE. UU. investiga la caída de un caza F-16 en la zona.",
+        "impact": "Alto",
+        "source": "Noticias Argentinas (EFE)",
+        "url": "https://noticiasargentinas.com/internacionales/iran-reporto-cinco-petroleros-en-llamas-en-ormuz_a6b154a445586ca2e46f7a052",
+        "time": "06/12",
+        "new": true
+      },
+      {
         "title": "El Kremlin cuestiona la participación europea en las negociaciones de paz",
         "summary": "Tras una filtración desmentida por ambos gobiernos.",
         "impact": "Medio",
@@ -964,15 +975,6 @@
         "source": "El CEO",
         "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-2-de-diciembre-de-2026-apertura/",
         "time": "02/12",
-        "new": false
-      },
-      {
-        "title": "La UE aprueba 4,5 millones de ayuda humanitaria adicional para Haití",
-        "summary": "Nuevo paquete para la crisis en el país caribeño.",
-        "impact": "Bajo",
-        "source": "Yahoo Noticias (EFE)",
-        "url": "https://es-us.noticias.yahoo.com/noticias-01-diciembre-2026-mediod%C3%ADa-110025292.html",
-        "time": "01/12",
         "new": false
       }
     ],
@@ -1031,7 +1033,7 @@
         "source": "Yahoo Finanzas",
         "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex cierra la semana con una subida del 0,4 %",
@@ -1040,7 +1042,7 @@
         "source": "Bolsamanía",
         "url": "https://www.bolsamania.com/noticias/empresas/balance-semanal-ibex-35-indra-vuelve-brillar-puig-sigue-racha-grifols-se-desploma--24381296.html",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Brent cierra la semana en 91,63 dólares",
@@ -1049,7 +1051,7 @@
         "source": "Infobae (EFE)",
         "url": "https://www.infobae.com/america/agencias/2026/12/04/el-barril-de-brent-cae-un-141-y-cierra-la-semana-en-9163-dolares/",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "OpenAI ingresa un 20 % menos de lo previsto y hunde a las tecnológicas",
@@ -1072,13 +1074,22 @@
     ],
     "cripto": [
       {
+        "title": "Bitcoin rebota a 44.000 dólares tras tocar mínimos desde 2024",
+        "summary": "El mercado sigue en 'miedo extremo' tras la capitulación del fin de semana.",
+        "impact": "Medio",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/tecno/2026/12/06/criptomonedas-valor-de-las-principales-divisas-digitales-hoy-domingo-6-de-diciembre/",
+        "time": "06/12",
+        "new": true
+      },
+      {
         "title": "Bitcoin se hunde hasta los 40.810 dólares, mínimo desde enero de 2024",
         "summary": "La caída supera el 15 % en un día y provoca liquidaciones de unos 4.000 millones.",
         "impact": "Alto",
         "source": "CriptoNoticias",
         "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
         "time": "05/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Bitcoin toca los 50.000 dólares, mínimos de dos años",
@@ -1105,15 +1116,6 @@
         "source": "Forbes",
         "url": "https://www.forbes.com/digital-assets/crypto-prices/",
         "time": "02/12",
-        "new": false
-      },
-      {
-        "title": "Bitcoin recupera los 60.000 dólares",
-        "summary": "Sube un 1,7 % en 24 horas con el rebote de la tecnología.",
-        "impact": "Medio",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/tecno/2026/12/01/asi-cotizan-las-principales-criptomonedas-del-mundo-digital-este-martes-1-de-diciembre/",
-        "time": "01/12",
         "new": false
       }
     ],
@@ -1524,7 +1526,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927735-sareb-firma-1-800-nuevos-alquileres-sociales-y-ya-destina-13-100-viviendas-a",
         "time": "04/12",
-        "new": true
+        "new": false
       },
       {
         "title": "idealista lanza un servicio gratuito para reclamar impagos de alquiler",
@@ -1613,59 +1615,68 @@
     "hoy": {
       "politica": [
         {
+          "title": "Feijóo apuesta por una coalición con Vox y espera acuerdo antes de Nochebuena",
+          "summary": "Valora 'prioritariamente' que Vox entre en el Gobierno, aunque ve muy difícil la investidura antes del 6 de enero.",
+          "impact": "Alto",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261206/feijoo-apuesta-tener-vox-gobierno-coalicion-bien-fundada-acordada-da-estabilidad-nacion/1003744485726_0.html",
+          "time": "06/12",
+          "new": true
+        },
+        {
+          "title": "Feijóo habría ofrecido a Vox una vicepresidencia y cuatro ministerios",
+          "summary": "Según El Debate; ninguno de los dos partidos lo ha confirmado.",
+          "impact": "Alto",
+          "source": "El Economista",
+          "url": "https://www.eleconomista.es/economia/noticias/14034251/12/26/feijoo-habria-ofrecido-a-vox-una-vicepresidencia-y-cuatro-ministerios-en-el-futuro-gobierno.html",
+          "time": "06/12",
+          "new": true
+        },
+        {
+          "title": "48.º aniversario de la Constitución con un Gobierno en funciones",
+          "summary": "Acto en el Congreso con Sánchez; Feijóo llegó tarde por la cancelación de su vuelo por la niebla y Abascal no asistió.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026-1333-horas/",
+          "time": "06/12",
+          "new": true
+        },
+        {
+          "title": "Armengol se despide del Congreso pidiendo unidad para defender la Constitución",
+          "summary": "En su último discurso como presidenta de la Cámara felicitó a la nueva mayoría surgida del 29-N.",
+          "impact": "Medio",
+          "source": "Atlántico",
+          "url": "https://www.atlantico.net/espana/armengol-pide-unidad-defender-constitucion_1_20261206-4522279.html",
+          "time": "06/12",
+          "new": true
+        },
+        {
           "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora de Armengol",
           "summary": "Dirigirá el partido hasta un congreso extraordinario; la Ejecutiva de Sánchez queda disuelta y la gestora se reúne el miércoles.",
           "impact": "Alto",
           "source": "Atlántico",
           "url": "https://www.atlantico.net/espana/comite-federal-psoe-aprueba-unanimidad_1_20261205-4521400.html",
           "time": "05/12",
-          "new": true
-        },
-        {
-          "title": "Armengol promete 'partirse la cara' y agradece a Sánchez su legado",
-          "summary": "La gestora decidirá si el congreso se celebra antes o después de las autonómicas de mayo de 2027.",
-          "impact": "Medio",
-          "source": "El Progreso",
-          "url": "https://www.elprogreso.es/espana/comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol/202612051159042018865.html",
-          "time": "05/12",
-          "new": true
-        },
-        {
-          "title": "Montero critica la filtración del informe de la UCO",
-          "summary": "Reacciones al documento del caso Leire.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
-          "time": "05/12",
-          "new": true
-        },
-        {
-          "title": "Ione Belarra deja el liderazgo de Podemos",
-          "summary": "Anuncia una asamblea del partido para marzo tras el resultado del 29-N.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
-          "new": false
-        },
-        {
-          "title": "La Fiscalía investiga si el PP ofreció pagos a Koldo García",
-          "summary": "Abre diligencias tras una denuncia del PSOE.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
           "new": false
         }
       ],
       "economia": [
         {
-          "title": "Bitcoin se hunde hasta los 40.810 dólares, mínimo desde enero de 2024",
-          "summary": "La caída supera el 15 % en un día y provoca liquidaciones de unos 4.000 millones.",
+          "title": "Irán denuncia explosiones en cinco petroleros en Ormuz: riesgo para el crudo",
+          "summary": "Ninguna fuente independiente lo confirma; EE. UU. investiga la caída de un caza F-16 en la zona.",
           "impact": "Alto",
-          "source": "CriptoNoticias",
-          "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
-          "time": "05/12",
+          "source": "Noticias Argentinas (EFE)",
+          "url": "https://noticiasargentinas.com/internacionales/iran-reporto-cinco-petroleros-en-llamas-en-ormuz_a6b154a445586ca2e46f7a052",
+          "time": "06/12",
+          "new": true
+        },
+        {
+          "title": "Bitcoin rebota a 44.000 dólares tras tocar mínimos desde 2024",
+          "summary": "El mercado sigue en 'miedo extremo' tras la capitulación del fin de semana.",
+          "impact": "Medio",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/06/criptomonedas-valor-de-las-principales-divisas-digitales-hoy-domingo-6-de-diciembre/",
+          "time": "06/12",
           "new": true
         },
         {
@@ -1675,7 +1686,16 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
           "time": "05/12",
-          "new": true
+          "new": false
+        },
+        {
+          "title": "Bitcoin se hunde hasta los 40.810 dólares, mínimo desde enero de 2024",
+          "summary": "La caída supera el 15 % en un día y provoca liquidaciones de unos 4.000 millones.",
+          "impact": "Alto",
+          "source": "CriptoNoticias",
+          "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
+          "time": "05/12",
+          "new": false
         },
         {
           "title": "Wall Street cae por OpenAI y Nvidia: el Nasdaq pierde un 2,4 %",
@@ -1684,28 +1704,28 @@
           "source": "Yahoo Finanzas",
           "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
           "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "El Ibex cierra la semana con una subida del 0,4 %",
-          "summary": "Termina el viernes en 19.466 puntos (−0,63 %); Indra sube casi un 15 % en la semana y Grifols se hunde.",
-          "impact": "Medio",
-          "source": "Bolsamanía",
-          "url": "https://www.bolsamania.com/noticias/empresas/balance-semanal-ibex-35-indra-vuelve-brillar-puig-sigue-racha-grifols-se-desploma--24381296.html",
-          "time": "04/12",
-          "new": true
-        },
-        {
-          "title": "El Brent cierra la semana en 91,63 dólares",
-          "summary": "Cae un 1,41 % el viernes y un 4 % en la semana.",
-          "impact": "Medio",
-          "source": "Infobae (EFE)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/04/el-barril-de-brent-cae-un-141-y-cierra-la-semana-en-9163-dolares/",
-          "time": "04/12",
-          "new": true
+          "new": false
         }
       ],
       "sociedad": [
+        {
+          "title": "España celebra el 48.º aniversario de la Constitución",
+          "summary": "Acto en el Congreso con Sánchez; Feijóo llegó tarde por la cancelación de su vuelo por la niebla y Abascal no asistió.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026-1333-horas/",
+          "time": "06/12",
+          "new": true
+        },
+        {
+          "title": "La Casa Real felicita el Día de la Constitución 'con la mirada puesta en el futuro'",
+          "summary": "Mensaje institucional en el 48.º aniversario.",
+          "impact": "Bajo",
+          "source": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/la-casa-real-felicita-el-dia-de-la-constitucion-con-la-mirada-puesta-en-el-futuro/",
+          "time": "06/12",
+          "new": true
+        },
         {
           "title": "Arranca el puente de la Constitución: 7,5 millones de desplazamientos",
           "summary": "Primeras retenciones en las salidas de Madrid.",
@@ -1713,7 +1733,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
           "time": "05/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Una pequeña dana trae lluvias al Mediterráneo y Baleares",
@@ -1722,33 +1742,15 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
           "time": "05/12",
-          "new": true
-        },
-        {
-          "title": "Detenido el presunto autor de un apuñalamiento mortal en San Juan (Sevilla)",
-          "summary": "La investigación sigue abierta.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
-          "time": "05/12",
-          "new": true
-        },
-        {
-          "title": "Huelga en los controles de seguridad de El Prat",
-          "summary": "Convocada por CSIF, podría prolongarse más allá de la Navidad.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
           "new": false
         },
         {
-          "title": "La ONU celebra el Día Mundial del Suelo",
-          "summary": "Llamamiento a proteger los suelos fértiles.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/",
-          "time": "05/12",
+          "title": "Armengol pronuncia su último discurso como presidenta del Congreso",
+          "summary": "En su último discurso como presidenta de la Cámara felicitó a la nueva mayoría surgida del 29-N.",
+          "impact": "Medio",
+          "source": "Atlántico",
+          "url": "https://www.atlantico.net/espana/armengol-pide-unidad-defender-constitucion_1_20261206-4522279.html",
+          "time": "06/12",
           "new": true
         }
       ],
@@ -1787,21 +1789,30 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927735-sareb-firma-1-800-nuevos-alquileres-sociales-y-ya-destina-13-100-viviendas-a",
           "time": "04/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "Un carmen de 390 m² se vende en Granada por 3,6 millones",
-          "summary": "El lujo sigue activo en ciudades fuera de Madrid y Barcelona.",
-          "impact": "Bajo",
-          "source": "El Confidencial Digital",
-          "url": "https://www.elconfidencialdigital.com/elconfidencialdigital/ecd-judicial/legal/carmen-390-m-vende-granada-36-millones/202612051337221508795.html",
-          "time": "05/12",
-          "new": true
+          "title": "Barcelona, la gran ciudad donde menos sube el alquiler: +0,2 %",
+          "summary": "Frente al +6 % de España, con los topes en vigor y la regulación del alquiler de temporada ya aprobada.",
+          "impact": "Medio",
+          "source": "Metrópoli Abierta",
+          "url": "https://metropoliabierta.elespanol.com/economia/20261201/barcelona-frena-escalada-alquiler-repunta-noviembre-frente-media-nacional/1003742816709_0.html",
+          "time": "01/12",
+          "new": false
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "Feijóo apuesta por una coalición con Vox y espera acuerdo antes de Nochebuena",
+          "summary": "Valora 'prioritariamente' que Vox entre en el Gobierno, aunque ve muy difícil la investidura antes del 6 de enero.",
+          "impact": "Alto",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261206/feijoo-apuesta-tener-vox-gobierno-coalicion-bien-fundada-acordada-da-estabilidad-nacion/1003744485726_0.html",
+          "time": "06/12",
+          "new": false
+        },
         {
           "title": "El Comité Federal del PSOE aprueba por unanimidad la gestora de Armengol",
           "summary": "Dirigirá el partido hasta un congreso extraordinario; la Ejecutiva de Sánchez queda disuelta y la gestora se reúne el miércoles.",
@@ -1836,15 +1847,6 @@
           "source": "The Objective",
           "url": "https://theobjective.com/espana/politica/2026-12-01/feijoo-investidura-vox-negociacion/",
           "time": "01/12",
-          "new": false
-        },
-        {
-          "title": "El PP gana las elecciones con 134 escaños y suma mayoría absoluta con Vox",
-          "summary": "El PSOE obtiene 116, Vox sube a 52 (+19) y Frente Amplio 10; queda pendiente el voto exterior (CERA), que puede mover algún escaño.",
-          "impact": "Alto",
-          "source": "Público",
-          "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html",
-          "time": "29/11",
           "new": false
         }
       ],
@@ -2136,9 +2138,9 @@
     }
   ],
   "number_of_day": {
-    "value": "40.810 $",
-    "label": "Mínimo de bitcoin, el más bajo desde enero de 2024",
-    "context": "En un mes ha perdido cerca de un tercio de su valor. La caída se aceleró por el temor a que los ordenadores cuánticos puedan romper su cifrado y por las liquidaciones forzosas de inversores endeudados: cuando el precio baja, se venden posiciones automáticamente, lo que empuja aún más el precio a la baja."
+    "value": "48 años",
+    "label": "Aniversario de la Constitución de 1978, la más longeva de la historia de España",
+    "context": "Se celebra con un Gobierno en funciones y una nueva mayoría parlamentaria. La Constitución reconoce el derecho a una vivienda digna (artículo 47), un mandato que cada Gobierno interpreta de forma distinta y que marca la regulación del mercado."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
