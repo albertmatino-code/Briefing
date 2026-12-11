@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-10T17:15:00+01:00",
-  "edition": "Jueves 10 de diciembre de 2026",
-  "headline": "La Fed sube los tipos al 4-4,25 % y anuncia dos subidas más en 2027; el Euríbor baja al 3,281 % y Barcelona mantendrá los topes al alquiler hasta 2028.",
+  "updated": "2026-12-11T17:15:00+01:00",
+  "edition": "Viernes 11 de diciembre de 2026",
+  "headline": "Las bolsas mundiales se hunden por la Fed y las dudas sobre la IA: el Dow pierde 1.610 puntos, el Nikkei un 3,8 % y el Ibex cae por debajo de los 19.000; PP y Vox avanzan en el programa.",
   "brief_60s": [
-    "La Fed sube los tipos 25 pb, hasta el 4-4,25 %, por unanimidad y en contra de lo que pedía Trump, y prevé dos subidas más en 2027.",
-    "La inflación de EE. UU. se mantiene en el 3,7 % en noviembre (la subyacente, en el 2,9 %); Wall Street abre en rojo.",
-    "Las bolsas europeas notan la resaca de la Fed: el Ibex pierde los 19.400 puntos; el Euríbor baja por cuarto día, hasta el 3,281 %.",
-    "PP y Vox: Abascal fija el 23-D como límite para el programa y surge el primer roce en la Eurocámara; Sánchez pide aplazar la cumbre europea para que vaya Feijóo.",
-    "Vivienda: el BOE prorroga la zona tensionada en Barcelona hasta 2028, mientras Lleida, Reus y otros 20 municipios pierden los topes en marzo."
+    "Wall Street vivió el jueves uno de sus peores días del año (Dow −3,2 %, Nasdaq −3 %) por la Fed, la inflación persistente y las dudas sobre la financiación de la IA; hoy abre plano.",
+    "El contagio llega a Asia y Europa: el Nikkei cae un 3,8 % y el Ibex un 1,7 %, por debajo de los 19.000 puntos.",
+    "Los inversores buscan refugio: el bono de EE. UU. baja al 4,88 %, el español al 3,68 % y el dólar sube a máximos desde abril de 2025.",
+    "El Euríbor rebota al 3,298 % a la espera del BCE (17 de diciembre); la media de diciembre queda en el 3,317 %.",
+    "PP y Vox avanzan en el programa económico y migratorio, aunque Vox avisa de que el texto «no está ni cerca»; el lunes, Sánchez y Feijóo se reúnen para el traspaso de poderes."
   ],
   "ukio_takeaways": [
-    "Compradores: el Euríbor ya acumula cuatro bajadas y la media de diciembre se modera, aunque la Fed y, probablemente, el BCE siguen subiendo tipos.",
-    "Vendedores en Barcelona: los topes al alquiler se mantendrán hasta marzo de 2028 (salvo cambio del nuevo Gobierno), así que el piso vacío sigue valiendo bastante más que el alquilado.",
-    "Inversores y fondos: la entrada del ICO en una socimi de alquiler protegido y el ranking de inversión (Barcelona, octava en la UE) apuntan a más capital institucional en vivienda asequible."
+    "Compradores: la caída de las bolsas lleva a los inversores hacia la deuda y baja los tipos a largo plazo; las hipotecas fijas podrían abaratarse si se mantiene esta tendencia.",
+    "Vendedores en Barcelona: las turbulencias bursátiles suelen llevar al inversor particular hacia el ladrillo como valor refugio; es buen momento para presentar activos con rentas estables.",
+    "Inversores y fondos: con el S&P 500 al borde de la corrección, el inmobiliario residencial gana atractivo relativo, aunque la incertidumbre regulatoria sigue frenando las grandes operaciones hasta que haya Gobierno."
   ],
   "today": [
     {
-      "time": "10:45",
-      "event": "Subasta de bonos y obligaciones del Tesoro",
-      "why": "Última del año: el bono a 30 años sube al 4,297 %."
+      "time": "09:00",
+      "event": "Las bolsas europeas abren con caídas de casi un 2 %",
+      "why": "Contagio del desplome de Wall Street del jueves."
     },
     {
-      "time": "14:30",
-      "event": "IPC de EE. UU. (noviembre)",
-      "why": "Se mantiene en el 3,7 %; la subyacente está en el 2,9 %."
+      "time": "15:30",
+      "event": "Wall Street abre plano tras su peor día en semanas",
+      "why": "Los chips rebotan; Nvidia sigue cayendo."
     },
     {
-      "time": "Tarde",
-      "event": "Jensen Huang (Nvidia) comparece ante el Congreso de EE. UU.",
-      "why": "Las dudas sobre la exportación de chips pesan sobre la tecnología."
+      "time": "Lunes 14",
+      "event": "Reunión Sánchez–Feijóo para el traspaso de poderes",
+      "why": "Primer paso formal del cambio de Gobierno."
     }
   ],
   "markets": {
-    "asof": "Ibex: media sesión del 10/12 · DAX, CAC, FTSE y Euro Stoxx 50: nivel del 09/12 (no hay nivel fiable del 10/12; a media sesión caen entre un 0,4 % y un 0,6 %) · S&P 500, Dow y Nasdaq: cierre del 09/12 (el 10/12 abren a la baja) · Nikkei: cierre del 10/12 · Brent, EUR/USD y bono de EE. UU.: 10/12 · Oro: 09/12 (las fuentes del 10/12 difieren) · DXY: 09/12 · Fed: decisión del 09/12 · Cripto: 10/12 (Cardano: 09/12)",
+    "asof": "Ibex: 16:21 del 11/12 · DAX, CAC y Euro Stoxx 50: media sesión del 11/12 (nivel calculado con el % sobre el cierre del 10/12) · FTSE: dato del 09/12 (sin nivel fiable) · Wall Street: mediodía del 11/12 · Nikkei: cierre del 11/12 · EUR/USD y bono de EE. UU.: 11/12 · Brent, oro y DXY: dato anterior (las fuentes del 11/12 no coinciden) · Cripto: 11/12 (CoinDesk)",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 19377.0,
-        "change_pct": -0.46,
+        "value": 18910.4,
+        "change_pct": -1.73,
         "history": [
           19742.5,
           19965.5,
@@ -65,16 +65,17 @@
           19523.8,
           19583.6,
           19437.8,
-          19377.0
+          19377.0,
+          18910.4
         ],
-        "why": "Cae cerca de un 0,5 % a media sesión y pierde los 19.400 puntos: la Fed subió tipos y prevé dos subidas más en 2027."
+        "why": "Cae un 1,7 % y pierde los 19.000 puntos, en su nivel más bajo de diciembre, por la ola de ventas mundial tras la Fed y las dudas sobre la financiación de la IA."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7258.07,
-        "change_pct": 0.01,
+        "value": 7046.56,
+        "change_pct": 0.03,
         "history": [
           7416.59,
           7340.53,
@@ -96,16 +97,17 @@
           7236.5,
           7222.54,
           7257.08,
-          7258.07
+          7258.07,
+          7046.56
         ],
-        "why": "Cerró plano el miércoles tras llegar a caer un 1,4 %, porque la Fed prevé más subidas en 2027. El jueves abre en rojo tras el IPC."
+        "why": "Se estabiliza tras caer un 2,95 % el jueves y quedarse al borde de la corrección."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24063.38,
-        "change_pct": 0.16,
+        "value": 23375.44,
+        "change_pct": 0.18,
         "history": [
           24509.76,
           24328.38,
@@ -127,16 +129,17 @@
           23920.16,
           23826.04,
           24026.1,
-          24063.38
+          24063.38,
+          23375.44
         ],
-        "why": "Cerró con una ligera subida el miércoles; el jueves cae en la apertura con la comparecencia de Jensen Huang (Nvidia) ante el Congreso."
+        "why": "Rebota ligeramente con los chips (Broadcom +3 %, Micron +3 %) tras caer un 3 % el jueves; Nvidia sigue cayendo."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 50735.17,
-        "change_pct": -0.01,
+        "value": 49157.25,
+        "change_pct": 0.02,
         "history": [
           51608.17,
           50759.42,
@@ -157,16 +160,17 @@
           50791.25,
           50420.61,
           50738.8,
-          50735.17
+          50735.17,
+          49157.25
         ],
-        "why": "Cerró plano el miércoles tras perder casi 600 puntos durante la sesión; el jueves abre a la baja."
+        "why": "Plano tras hundirse el jueves 1.610 puntos (−3,2 %), su peor día desde noviembre, por la Fed y el miedo a la IA."
       },
       {
         "id": "dax",
         "label": "DAX",
         "region": "Alemania",
-        "value": 25894.6,
-        "change_pct": 0.55,
+        "value": 25066.0,
+        "change_pct": -2.08,
         "history": [
           26403.64,
           26074.04,
@@ -187,16 +191,17 @@
           25917.05,
           25797.66,
           25956.9,
-          25894.6
+          25894.6,
+          25066.0
         ],
-        "why": "Cede un 0,6 % a media sesión del 10/12 tras la subida de tipos de la Fed (nivel: dato anterior)."
+        "why": "Cae alrededor de un 2 % a media sesión: la subida de la Fed y las dudas sobre la IA castigan a la tecnología y la industria."
       },
       {
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8348.2,
-        "change_pct": 0.46,
+        "value": 8139.4,
+        "change_pct": -1.47,
         "history": [
           8313.71,
           8228.0,
@@ -216,9 +221,10 @@
           8370.0,
           8347.4,
           8401.53,
-          8348.2
+          8348.2,
+          8139.4
         ],
-        "why": "Cede un 0,5 % a media sesión del 10/12 por la resaca de la Fed (nivel: dato anterior)."
+        "why": "Cae un 1,5 % a media sesión, en la segunda jornada seguida de fuertes ventas en Europa."
       },
       {
         "id": "ftse",
@@ -243,14 +249,14 @@
           10976.26,
           10994.7
         ],
-        "why": "Cede un 0,4 % a media sesión del 10/12 tras la Fed (nivel: dato anterior)."
+        "why": "Abre con una caída de alrededor del 1,4 % el 11/12, con el resto de Europa (nivel: dato anterior)."
       },
       {
         "id": "stoxx50",
         "label": "Euro Stoxx 50",
         "region": "Eurozona",
-        "value": 6190.9,
-        "change_pct": 0.16,
+        "value": 5998.0,
+        "change_pct": -1.96,
         "history": [
           6295.0,
           6212.11,
@@ -268,16 +274,17 @@
           6222.0,
           6188.35,
           6238.27,
-          6190.9
+          6190.9,
+          5998.0
         ],
-        "why": "Cede alrededor de un 0,4 % el 10/12 tras la Fed (nivel: dato anterior)."
+        "why": "Cae cerca de un 2 % a media sesión; el Stoxx 600 va camino de perder más de un 3 % en la semana."
       },
       {
         "id": "nikkei",
         "label": "Nikkei 225",
         "region": "Japón",
-        "value": 59814.04,
-        "change_pct": 0.77,
+        "value": 57564.61,
+        "change_pct": -3.76,
         "history": [
           60459.58,
           61248.59,
@@ -298,19 +305,20 @@
           59623.36,
           60012.33,
           59354.99,
-          59814.04
+          59814.04,
+          57564.61
         ],
-        "why": "Sube un 0,8 %: los inversores pasan página a la subida de la Fed, y los chips y SoftBank tiran del índice."
+        "why": "Se hunde un 3,8 % tras el desplome de Wall Street y la caída de Nvidia por las dudas sobre la IA."
       }
     ],
     "fx_commodities": [
       {
         "id": "eurusd",
         "label": "EUR/USD",
-        "value": 1.0877,
+        "value": 1.076,
         "decimals": 4,
         "change_pct": null,
-        "note": "10/12",
+        "note": "11/12",
         "history": [
           1.1023,
           1.0997,
@@ -326,9 +334,10 @@
           1.0866,
           1.0822,
           1.086,
-          1.0877
+          1.0877,
+          1.076
         ],
-        "why": "El euro sube ligeramente: la Fed ya ha subido tipos y el mercado se fija en los próximos pasos."
+        "why": "El euro cae por debajo de 1,08 $: el dólar sube a máximos desde abril de 2025 como refugio, tras la Fed y el dato de inflación."
       },
       {
         "id": "brent",
@@ -409,10 +418,10 @@
         "id": "us10y",
         "label": "Bono EE. UU. 10a",
         "unit": "%",
-        "value": 4.94,
+        "value": 4.879,
         "decimals": 2,
         "change_pct": null,
-        "note": "10/12",
+        "note": "11/12",
         "history": [
           5.14,
           5.12,
@@ -429,9 +438,10 @@
           5.01,
           5.0,
           4.97,
-          4.94
+          4.94,
+          4.879
         ],
-        "why": "Baja al 4,94 % tras los comentarios de Warsh: el mercado ve cerca el final de las subidas."
+        "why": "Baja al 4,88 %: el bono americano vuelve a funcionar como refugio ante el desplome de las bolsas."
       },
       {
         "id": "fed",
@@ -453,11 +463,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 47728.54,
+        "usd": 46602,
         "chg_24h": null,
-        "chg_7d": -9.7,
+        "chg_7d": -6.9,
         "history": [
-          81004,
           75780,
           73600,
           68700,
@@ -486,17 +495,18 @@
           48040,
           47593.59,
           50216.8,
-          47728.54
+          47728.54,
+          46602
         ],
-        "why": "Retrocede por debajo de los 48.000 $ tras la subida de tipos de la Fed y antes del IPC de EE. UU."
+        "why": "Cae por debajo de los 47.000 $ con la huida del riesgo; los inversores institucionales venden."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1456.93,
+        "usd": 1423,
         "chg_24h": null,
-        "chg_7d": -4.5,
+        "chg_7d": -7.3,
         "history": [
           2240,
           1930,
@@ -524,17 +534,18 @@
           1514.66,
           1456.49,
           1512.18,
-          1456.93
+          1456.93,
+          1423
         ],
-        "why": "Pierde de nuevo los 1.500 $ con la cautela tras la Fed."
+        "why": "Cae hasta los 1.420 $ con el resto del mercado."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.7975,
+        "usd": 0.78,
         "chg_24h": null,
-        "chg_7d": -15.0,
+        "chg_7d": -10.3,
         "history": [
           1.0,
           0.9949,
@@ -560,17 +571,18 @@
           0.8038,
           0.8,
           0.8207,
-          0.7975
+          0.7975,
+          0.78
         ],
-        "why": "Cae por debajo de los 0,80 $ con el resto del mercado."
+        "why": "Cae hacia los 0,78 $ con la aversión al riesgo."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.1324,
+        "usd": 0.1237,
         "chg_24h": null,
-        "chg_7d": -9.1,
+        "chg_7d": -17.0,
         "history": [
           0.1643,
           0.1634,
@@ -584,9 +596,10 @@
           0.1436,
           0.1317,
           0.1296,
-          0.1324
+          0.1324,
+          0.1237
         ],
-        "why": "Sube ligeramente con el rebote del mercado."
+        "why": "Cae a mínimos recientes con la huida del riesgo."
       }
     ]
   },
@@ -594,15 +607,15 @@
     {
       "id": "euribor12m",
       "label": "Euríbor 12M",
-      "value": 3.281,
+      "value": 3.298,
       "unit": "%",
       "decimals": 3,
-      "change": -0.015,
+      "change": 0.017,
       "change_unit": "pp",
-      "date": "10/12/2026 (diario, estimación)",
-      "detail": "Media provisional de diciembre: 3,320 % (noviembre: 3,314 %)",
+      "date": "11/12/2026 (diario)",
+      "detail": "Media provisional de diciembre: 3,317 % (noviembre: 3,314 %)",
       "source": "Euribor.com.es",
-      "url": "https://www.euribor.com.es/dia/2026-12-10/",
+      "url": "https://www.euribor.com.es/2026/12/11/euribor-termina-semana-no-quejas/",
       "history": [
         3.247,
         3.239,
@@ -623,11 +636,12 @@
         3.315,
         3.303,
         3.296,
-        3.281
+        3.281,
+        3.298
       ],
-      "next_release": "2026-12-11",
+      "next_release": "2026-12-14",
       "good_when": "down",
-      "why": "Cuarta bajada seguida y mínimo en 30 días: el mercado cree que el BCE está cerca de terminar las subidas."
+      "why": "Rebota tras cuatro bajadas porque el mercado descuenta que el BCE suba tipos la próxima semana; aun así, la media de diciembre casi iguala la de noviembre."
     },
     {
       "id": "bce",
@@ -715,15 +729,15 @@
     {
       "id": "bono10",
       "label": "Bono España 10a",
-      "value": 3.699,
+      "value": 3.68,
       "unit": "%",
       "decimals": 2,
-      "change": -0.013,
+      "change": -0.019,
       "change_unit": "pp",
-      "date": "10/12/2026 (media sesión)",
+      "date": "11/12/2026 (intradía)",
       "detail": "Prima de riesgo: ≈54 pb",
-      "source": "Europa Press (vía Infobae)",
-      "url": "https://infobae.com/america/agencias/2026/12/10/el-ibex-35-cede-un-05-en-la-media-sesion-y-pierde-los-19400-puntos-con-el-crudo-en-90-dolares",
+      "source": "El Economista",
+      "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035670/12/26/el-tropiezo-de-la-ia-devuelve-al-bono-americano-su-papel-de-refugio-y-su-rentabilidad-baja-del-5.html",
       "history": [
         3.952,
         3.962,
@@ -742,11 +756,12 @@
         3.76,
         3.734,
         3.712,
-        3.699
+        3.699,
+        3.68
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Baja al 3,70 %: el mercado ve cerca el final de las subidas, aunque la Fed haya subido tipos."
+      "why": "Baja al 3,68 % porque los inversores huyen de la bolsa hacia la deuda pública."
     },
     {
       "id": "prima",
@@ -754,12 +769,12 @@
       "value": 54,
       "unit": " pb",
       "decimals": 0,
-      "change": 2,
+      "change": 0,
       "change_unit": "pb",
-      "date": "10/12/2026 (media sesión)",
+      "date": "11/12/2026 (intradía)",
       "detail": "Diferencial del bono español frente al alemán a 10 años (corrige el dato de 65 pb publicado ayer)",
-      "source": "Europa Press (vía Infobae)",
-      "url": "https://infobae.com/america/agencias/2026/12/10/el-ibex-35-cede-un-05-en-la-media-sesion-y-pierde-los-19400-puntos-con-el-crudo-en-90-dolares",
+      "source": "El Economista",
+      "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035670/12/26/el-tropiezo-de-la-ia-devuelve-al-bono-americano-su-papel-de-refugio-y-su-rentabilidad-baja-del-5.html",
       "history": [
         45,
         65,
@@ -777,11 +792,12 @@
         54,
         53,
         52,
+        54,
         54
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Sube ligeramente, a unos 54 pb, porque el bono alemán baja más que el español; sigue cerca de mínimos desde 2009."
+      "why": "Estable en unos 54 pb: el bono alemán (3,14 %) baja algo más que el español en la huida hacia la deuda."
     }
   ],
   "real_estate": {
@@ -865,13 +881,40 @@
   "news": {
     "politica": [
       {
+        "title": "PP y Vox avanzan en el acuerdo programático en economía e inmigración, pero no tratan el papel de Abascal",
+        "summary": "Ambos hablan de «entendimiento» y aplazan el reparto de cargos al final de la negociación.",
+        "impact": "Alto",
+        "source": "El Español",
+        "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html",
+        "time": "11/12",
+        "new": true
+      },
+      {
+        "title": "Vox afirma que el pacto con el PP «no está ni siquiera cerca» de estar redactado",
+        "summary": "Rebaja las expectativas de un cierre inmediato a doce días de que se constituyan las Cortes.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+        "time": "11/12",
+        "new": true
+      },
+      {
+        "title": "Sánchez y Feijóo se reunirán el lunes para el traspaso de poderes",
+        "summary": "Las negociaciones PP–Vox siguen a tres días del encuentro.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+        "time": "11/12",
+        "new": true
+      },
+      {
         "title": "Abascal fija el 23 de diciembre como límite para el acuerdo programático con el PP",
         "summary": "Vox evita comprometerse a entrar en el Gobierno; su fundación, Disenso, abre la puerta a la coalición.",
         "impact": "Alto",
         "source": "Moncloa.com",
         "url": "https://www.moncloa.com/2026/12/10/negociacion-vox-pp-gobierno-23d-3484483",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Sánchez pide a la UE aplazar a enero la cumbre de diciembre para que pueda ir Feijóo",
@@ -880,37 +923,19 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
         "time": "10/12",
-        "new": true
-      },
-      {
-        "title": "Primer roce entre Vox y el PP en la Eurocámara por el pacto del PPE con socialistas y liberales",
-        "summary": "Vox lo recibe con «perplejidad» en plena negociación con Génova.",
-        "impact": "Medio",
-        "source": "Moncloa.com",
-        "url": "https://www.moncloa.com/2026/12/10/roce-vox-pp-pacto-ppe-eurocamara-3484550",
-        "time": "10/12",
-        "new": true
-      },
-      {
-        "title": "Feijóo defiende una coalición y Vox ve «secundario» el reparto de carteras",
-        "summary": "Vox entrará en el Gobierno si lo ve necesario para garantizar que se cumpla el programa; el PP confía en cerrarlo el 23 de diciembre.",
-        "impact": "Alto",
-        "source": "El Debate",
-        "url": "https://www.eldebate.com/espana/20261209/cuenta-atras-pacto-mientras-feijoo-defiende-coalicion-vox-ve-secundario-elegir-carteras_489529.html",
-        "time": "09/12",
-        "new": false
-      },
-      {
-        "title": "Feijóo y Abascal pactan mantener en secreto sus equipos negociadores",
-        "summary": "Las conversaciones para un Gobierno conjunto se llevan con discreción y sin calendario público.",
-        "impact": "Alto",
-        "source": "elDiario.es",
-        "url": "https://www.eldiario.es/politica/feijoo-abascal-pactan-mantener-secreto-equipos-negociadores-conversaciones-gobierno-conjunto_1_13713368.html",
-        "time": "09/12",
         "new": false
       }
     ],
     "economia": [
+      {
+        "title": "El Euríbor rompe su racha bajista y rebota al 3,298 %",
+        "summary": "La media provisional de diciembre se sitúa en el 3,317 %, casi igual que la de noviembre.",
+        "impact": "Medio",
+        "source": "Euribor.com.es",
+        "url": "https://www.euribor.com.es/2026/12/11/euribor-termina-semana-no-quejas/",
+        "time": "11/12",
+        "new": true
+      },
       {
         "title": "El Tesoro cierra las subastas del año con 3.337 millones y encarece la deuda a 30 años",
         "summary": "El bono a 3 años baja al 3,147 % y el de 30 años sube al 4,297 %.",
@@ -918,7 +943,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/el-tesoro-publico-cierra-las-subastas-de-2026-con-3-337-millones-y-encarece-la-deuda-a-largo-plazo/",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor encadena cuatro bajadas y cae al 3,281 %, mínimo en 30 días",
@@ -927,7 +952,7 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/dia/2026-12-10/",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las letras del Tesoro marcan su rentabilidad más alta en más de dos años",
@@ -946,18 +971,18 @@
         "url": "https://www.euribor.com.es/2026/12/09/euribor-bajada-3-3/",
         "time": "09/12",
         "new": false
-      },
-      {
-        "title": "El coste laboral por hora sube un 2,8 % en el tercer trimestre, su menor alza en un año",
-        "summary": "Lo publica el INE en su índice armonizado.",
-        "impact": "Medio",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/",
-        "time": "09/12",
-        "new": false
       }
     ],
     "sociedad": [
+      {
+        "title": "La RAE tendrá por primera vez una directora: Inés Fernández-Ordóñez",
+        "summary": "Explica a EFE sus prioridades al frente de la institución.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+        "time": "11/12",
+        "new": true
+      },
       {
         "title": "La Policía detalla la operación Nemiña: 15 detenidos y la caída de Sito Miñanco",
         "summary": "Los investigadores explican el operativo contra el narcotráfico gallego.",
@@ -965,7 +990,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La Policía apunta a la participación de parte del Gobierno marroquí en el «asalto» a Ceuta",
@@ -974,7 +999,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Sanidad presenta la encuesta EDADES 2026 sobre alcohol y drogas",
@@ -992,15 +1017,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026-1530-horas/",
         "time": "09/12",
-        "new": false
-      },
-      {
-        "title": "Sito Miñanco, detenido a los 71 años en una operación antidroga en Galicia",
-        "summary": "El narcotraficante gallego vuelve a ser arrestado.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/",
-        "time": "08/12",
         "new": false
       }
     ],
@@ -1053,13 +1069,31 @@
     ],
     "mundo_eco": [
       {
+        "title": "Wall Street sufre uno de sus peores días del año: el Dow cae 1.610 puntos (−3,2 %)",
+        "summary": "La subida de la Fed, la inflación persistente y las dudas sobre la financiación de la IA (Nvidia −5,5 %) hunden al 94 % de las acciones del S&P 500.",
+        "impact": "Alto",
+        "source": "El Tiempo Latino",
+        "url": "https://eltiempolatino.com/2026/12/10/mercados/dow-jones-se-hunde-1-610-puntos-3-2-y-el-s-p-500-queda-al-borde-de-la-correccion-el-nasdaq-cae-3-por-la-fed-y-la-ia/",
+        "time": "10/12",
+        "new": true
+      },
+      {
+        "title": "El dólar sube a máximos desde abril de 2025 y el euro cae por debajo de 1,08 $",
+        "summary": "La moneda estadounidense actúa como refugio tras la Fed.",
+        "impact": "Medio",
+        "source": "CaixaBank Research",
+        "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/11-december-2026",
+        "time": "11/12",
+        "new": true
+      },
+      {
         "title": "La Fed sube los tipos al 4-4,25 % y prevé dos subidas más en 2027",
         "summary": "Decisión unánime de Warsh y la Fed, en contra de lo que pedía Trump; Wall Street cerró plano tras llegar a caer un 1,4 %.",
         "impact": "Alto",
         "source": "República",
         "url": "https://republica.com/internacional/la-fed-sube-tipos-y-desafia-a-trump-202612105140",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La inflación de EE. UU. se mantiene en el 3,7 % en noviembre",
@@ -1068,7 +1102,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/10/la-inflacion-interanual-en-eeuu-sube-hasta-el-37-en-noviembre/",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La Fed decide hoy con una subida de 25 pb casi asegurada pese a la presión de Trump",
@@ -1078,27 +1112,36 @@
         "url": "https://www.eleconomista.es/economia/noticias/14034353/12/26/trump-presiona-a-la-fedy-exige-una-bajada-enorme-de-los-tipos-a-las-puertas-de-su-reunion-clave-de-esta-semana.html",
         "time": "09/12",
         "new": false
-      },
-      {
-        "title": "La Fed empieza su reunión con una subida de 25 pb casi asegurada",
-        "summary": "El mercado da un 95 % de probabilidad a que suba tipos mañana al 4-4,25 %; Wall Street abre en verde.",
-        "impact": "Alto",
-        "source": "CP24",
-        "url": "https://www.cp24.com/",
-        "time": "08/12",
-        "new": false
-      },
-      {
-        "title": "El mercado da por hecha una subida de la Fed al 4-4,25 % este miércoles",
-        "summary": "La probabilidad supera el 90 % pese al mal dato de empleo; Citigroup espera otra subida en enero.",
-        "impact": "Alto",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/economia/noticias/14034218/12/26/el-mercado-da-por-hecha-una-subida-de-tipos-de-la-fed-al-425-por-la-inflacion-persistente.html",
-        "time": "07/12",
-        "new": false
       }
     ],
     "mercados": [
+      {
+        "title": "El Ibex pierde los 19.000 puntos con las bolsas mundiales hundidas por la IA y la Fed",
+        "summary": "El Nikkei cae un 3,8 % y Europa pierde alrededor de un 2 %.",
+        "impact": "Alto",
+        "source": "El Boletín",
+        "url": "https://www.elboletin.com/el-ibex-35-pierde-los-19-000-puntos-y-las-bolsas-mundiales-se-hunden-por-las-dudas-sobre-la-ia-y-la-fed/",
+        "time": "11/12",
+        "new": true
+      },
+      {
+        "title": "Wall Street sufre uno de sus peores días del año: el Dow cae 1.610 puntos (−3,2 %)",
+        "summary": "La subida de la Fed, la inflación persistente y las dudas sobre la financiación de la IA (Nvidia −5,5 %) hunden al 94 % de las acciones del S&P 500.",
+        "impact": "Alto",
+        "source": "El Tiempo Latino",
+        "url": "https://eltiempolatino.com/2026/12/10/mercados/dow-jones-se-hunde-1-610-puntos-3-2-y-el-s-p-500-queda-al-borde-de-la-correccion-el-nasdaq-cae-3-por-la-fed-y-la-ia/",
+        "time": "10/12",
+        "new": true
+      },
+      {
+        "title": "El tropiezo de la IA devuelve al bono americano su papel de refugio: baja del 5 %",
+        "summary": "El bono español cae al 3,68 % y el alemán, al 3,14 %.",
+        "impact": "Medio",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035670/12/26/el-tropiezo-de-la-ia-devuelve-al-bono-americano-su-papel-de-refugio-y-su-rentabilidad-baja-del-5.html",
+        "time": "11/12",
+        "new": true
+      },
       {
         "title": "La resaca de la Fed enfría a las bolsas europeas: el Ibex pierde los 19.400 puntos",
         "summary": "Europa cae entre un 0,4 % y un 0,7 % a media sesión.",
@@ -1106,7 +1149,7 @@
         "source": "El Economista",
         "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035006/12/26/la-resaca-de-la-fed-enfria-a-las-bolsas-europeas-y-pone-a-prueba-soportes-clave-en-el-ibex-35.html",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las letras del Tesoro marcan su rentabilidad más alta en más de dos años",
@@ -1115,33 +1158,6 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/las-letras-del-tesoro-disparan-su-rentabilidad-a-maximos-de-mas-de-dos-anos/",
         "time": "09/12",
-        "new": false
-      },
-      {
-        "title": "El Ibex roza los 19.600 puntos en un festivo con la Bolsa abierta",
-        "summary": "Europa rebota con banca y tecnología antes de la Fed; la prima de riesgo baja a unos 53 pb.",
-        "impact": "Medio",
-        "source": "El Boletín",
-        "url": "https://www.elboletin.com/",
-        "time": "08/12",
-        "new": false
-      },
-      {
-        "title": "El Brent cae por cuarta sesión seguida, hasta 89,5 $, por el temor a un exceso de oferta",
-        "summary": "Acumula una bajada de alrededor del 6 % en tres días pese a los riesgos en Ormuz.",
-        "impact": "Medio",
-        "source": "ADVFN",
-        "url": "https://mx.advfn.com/noticias-de-mercado/article/10745/petroleo-cae-por-cuarta-sesion-consecutiva-ante-temores-de-un-exceso-de-oferta-pese-a-los-riesgos-en-el-estrecho-de-ormuz",
-        "time": "08/12",
-        "new": false
-      },
-      {
-        "title": "Nvidia retrasa su informe trimestral por debilidades en sus controles internos",
-        "summary": "Es la primera vez desde 2006; la acción cayó un 7,8 % el viernes y el Nasdaq entra en corrección.",
-        "impact": "Alto",
-        "source": "Capital",
-        "url": "https://capital.es/empresas/nvidia-retrasa-su-informe-trimestral-y-reconoce-deficiencias-en-sus-controles-financieros/240901/",
-        "time": "07/12",
         "new": false
       }
     ],
@@ -1194,13 +1210,31 @@
     ],
     "inmo_espana": [
       {
+        "title": "Neinor empieza a entregar 459 viviendas en la Costa del Sol tras invertir 126 millones",
+        "summary": "Es una de las mayores entregas del año de una promotora cotizada.",
+        "impact": "Medio",
+        "source": "Brains Real Estate News",
+        "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+        "time": "10/12",
+        "new": true
+      },
+      {
+        "title": "Madrid saca a concurso 12 parcelas municipales para 240 viviendas",
+        "summary": "El Ayuntamiento sigue movilizando suelo público para vivienda.",
+        "impact": "Medio",
+        "source": "Brains Real Estate News",
+        "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+        "time": "10/12",
+        "new": true
+      },
+      {
         "title": "El 11 % de los anuncios de viviendas en venta rebajan su precio",
         "summary": "Es el dato del tercer trimestre: los vendedores empiezan a ajustar.",
         "impact": "Medio",
         "source": "Expansión",
         "url": "https://www.expansion.com/inmobiliario.html",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Madrid, la ciudad más atractiva de la UE para invertir en inmobiliario; Barcelona, octava",
@@ -1209,7 +1243,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El ICO prevé entrar en el capital de una socimi de alquiler protegido",
@@ -1218,7 +1252,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Los 'barrios fantasma' de la burbuja resucitan y cuelgan el cartel de completo",
@@ -1246,24 +1280,6 @@
         "url": "https://www.idealista.com/news/finanzas/economia/2026/12/04/927607-bbva-preve-una-desaceleracion-del-precio-de-la-vivienda-y-apuesta-por-el-alquiler-con",
         "time": "04/12",
         "new": false
-      },
-      {
-        "title": "Moody's alerta de que las rebajas fiscales de PP y Vox pueden encarecer la vivienda",
-        "summary": "Sin más oferta, bajar impuestos y dar avales del 100 % empujaría los precios; los avales reducen el colchón ante caídas.",
-        "impact": "Alto",
-        "source": "El Economista",
-        "url": "https://eleconomista.es/vivienda-inmobiliario/noticias/14034111/12/26/moodys-alerta-del-riesgo-de-que-las-rebajas-fiscales-de-pp-y-vox-encarezcan-la-vivienda.html",
-        "time": "07/12",
-        "new": false
-      },
-      {
-        "title": "El precio de la vivienda modera su alza al 11,9 % en el tercer trimestre (INE)",
-        "summary": "Las ejecuciones hipotecarias suben a 2.386, la cifra más alta para un tercer trimestre desde 2016.",
-        "impact": "Alto",
-        "source": "EjePrime",
-        "url": "https://www.ejeprime.com/",
-        "time": "04/12",
-        "new": false
       }
     ],
     "inmo_bcn": [
@@ -1274,7 +1290,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Barcelona facilitará legalizar como viviendas antiguos trasteros y lavaderos",
@@ -1348,7 +1364,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Barcelona facilitará legalizar como viviendas antiguos trasteros y lavaderos",
@@ -1469,7 +1485,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Madrid, la ciudad más atractiva de la UE para invertir en inmobiliario; Barcelona, octava",
@@ -1478,7 +1494,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La inversión en 'living' crecerá un 18 % en 2026, hasta 7.300 millones (EY)",
@@ -1593,13 +1609,22 @@
     ],
     "alquiler": [
       {
+        "title": "El Sindicato de Inquilinas vandaliza una lona de idealista en Madrid",
+        "summary": "Protesta por la caída de la oferta de alquiler: casi 400.000 anuncios menos desde 2018 (−44 %), según el portal.",
+        "impact": "Medio",
+        "source": "El Debate",
+        "url": "https://www.eldebate.com/economia/20261211/sindicato-inquilinas-vandaliza-lona-idealista-madrid_490617.html",
+        "time": "11/12",
+        "new": true
+      },
+      {
         "title": "Lleida, Reus y otros 20 municipios catalanes perderán los topes al alquiler en marzo",
         "summary": "El BOE publica la prórroga: Barcelona, Girona y Tarragona mantienen la zona tensionada hasta marzo de 2028.",
         "impact": "Alto",
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Sareb firma 1.800 nuevos alquileres sociales",
@@ -1627,18 +1652,27 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/03/927091-las-inmobiliarias-piden-al-nuevo-gobierno-que-la-vivienda-deje-de-ser-terreno-de",
         "time": "03/12",
         "new": false
-      },
-      {
-        "title": "Ofrecen 500 euros a quien encuentre un piso de alquiler anual en Ibiza",
-        "summary": "Refleja la escasez extrema de alquiler residencial en la isla.",
-        "impact": "Bajo",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/03/927638-ofrecen-500-euros-a-quien-les-encuentre-un-piso-de-alquiler-para-todo-el-ano-en",
-        "time": "03/12",
-        "new": false
       }
     ],
     "obra_nueva": [
+      {
+        "title": "Neinor empieza a entregar 459 viviendas en la Costa del Sol tras invertir 126 millones",
+        "summary": "Es una de las mayores entregas del año de una promotora cotizada.",
+        "impact": "Medio",
+        "source": "Brains Real Estate News",
+        "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+        "time": "10/12",
+        "new": true
+      },
+      {
+        "title": "Madrid saca a concurso 12 parcelas municipales para 240 viviendas",
+        "summary": "El Ayuntamiento sigue movilizando suelo público para vivienda.",
+        "impact": "Medio",
+        "source": "Brains Real Estate News",
+        "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+        "time": "10/12",
+        "new": true
+      },
       {
         "title": "Los 'barrios fantasma' de la burbuja resucitan y cuelgan el cartel de completo",
         "summary": "El déficit de vivienda, que podría llegar al millón de inmuebles en 2028, reactiva promociones abandonadas como las de Seseña (1.583 €/m²).",
@@ -1665,122 +1699,122 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927354-los-promotores-elevan-a-15-000-las-viviendas-protegidas-bloqueadas-por-los",
         "time": "02/12",
         "new": false
-      },
-      {
-        "title": "Bogaris levantará un centro comercial de 50.000 m² en Los Berrocales",
-        "summary": "El nuevo barrio madrileño tendrá más de 22.000 viviendas, la mitad protegidas.",
-        "impact": "Medio",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/retail/2026/12/02/927324-bogaris-levantara-un-centro-comercial-con-50-000-m2-en-el-barrio-de-los-berrocales",
-        "time": "02/12",
-        "new": false
-      },
-      {
-        "title": "Hyatt pone a la venta sus primeras 'branded residences' en Marbella",
-        "summary": "Villas de más de 4 millones de euros en el segmento de lujo de la Costa del Sol.",
-        "impact": "Bajo",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/deco/casas-de-ensueno/2026/11/27/926675-ya-estan-a-la-venta-las-primeras-branded-residences-de-hyatt-en-marbella-villas-que",
-        "time": "27/11",
-        "new": false
       }
     ],
     "hoy": {
       "politica": [
         {
-          "title": "Abascal fija el 23 de diciembre como límite para el acuerdo programático con el PP",
-          "summary": "Vox evita comprometerse a entrar en el Gobierno; su fundación, Disenso, abre la puerta a la coalición.",
+          "title": "PP y Vox avanzan en el acuerdo programático en economía e inmigración, pero no tratan el papel de Abascal",
+          "summary": "Ambos hablan de «entendimiento» y aplazan el reparto de cargos al final de la negociación.",
           "impact": "Alto",
-          "source": "Moncloa.com",
-          "url": "https://www.moncloa.com/2026/12/10/negociacion-vox-pp-gobierno-23d-3484483",
-          "time": "10/12",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html",
+          "time": "11/12",
           "new": true
         },
         {
-          "title": "Sánchez pide a la UE aplazar a enero la cumbre de diciembre para que pueda ir Feijóo",
-          "summary": "El presidente en funciones busca que acuda quien vaya a gobernar.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "Primer roce entre Vox y el PP en la Eurocámara por el pacto del PPE con socialistas y liberales",
-          "summary": "Vox lo recibe con «perplejidad» en plena negociación con Génova.",
-          "impact": "Medio",
-          "source": "Moncloa.com",
-          "url": "https://www.moncloa.com/2026/12/10/roce-vox-pp-pacto-ppe-eurocamara-3484550",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "La Policía apunta a la participación de parte del Gobierno marroquí en el «asalto» a Ceuta",
-          "summary": "Las investigaciones vinculan a sectores oficiales con lo ocurrido.",
+          "title": "Vox afirma que el pacto con el PP «no está ni siquiera cerca» de estar redactado",
+          "summary": "Rebaja las expectativas de un cierre inmediato a doce días de que se constituyan las Cortes.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
-          "time": "10/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
           "new": true
         },
         {
-          "title": "Último debate sobre el estado de Castilla-La Mancha con García-Page",
-          "summary": "Arranca el tercer y último debate de la legislatura.",
-          "impact": "Bajo",
+          "title": "Sánchez y Feijóo se reunirán el lunes para el traspaso de poderes",
+          "summary": "Las negociaciones PP–Vox siguen a tres días del encuentro.",
+          "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
-          "time": "10/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "El PSOE pide a Feijóo que aclare hasta dónde cederá ante Vox",
+          "summary": "Los socialistas reclaman conocer el contenido del pacto.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "Un juzgado pide información sobre la compra del ático de la Comunidad de Madrid",
+          "summary": "El Gobierno regional responde que esos datos «ya han sido ofrecidos».",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
           "new": true
         }
       ],
       "economia": [
         {
-          "title": "La Fed sube los tipos al 4-4,25 % y prevé dos subidas más en 2027",
-          "summary": "Decisión unánime de Warsh y la Fed, en contra de lo que pedía Trump; Wall Street cerró plano tras llegar a caer un 1,4 %.",
+          "title": "El Ibex pierde los 19.000 puntos con las bolsas mundiales hundidas por la IA y la Fed",
+          "summary": "El Nikkei cae un 3,8 % y Europa pierde alrededor de un 2 %.",
           "impact": "Alto",
-          "source": "República",
-          "url": "https://republica.com/internacional/la-fed-sube-tipos-y-desafia-a-trump-202612105140",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "La inflación de EE. UU. se mantiene en el 3,7 % en noviembre",
-          "summary": "En el mes, los precios bajan un 0,1 % por la gasolina; la subyacente está en el 2,9 %.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/10/la-inflacion-interanual-en-eeuu-sube-hasta-el-37-en-noviembre/",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "El Tesoro cierra las subastas del año con 3.337 millones y encarece la deuda a 30 años",
-          "summary": "El bono a 3 años baja al 3,147 % y el de 30 años sube al 4,297 %.",
-          "impact": "Medio",
           "source": "El Boletín",
-          "url": "https://www.elboletin.com/el-tesoro-publico-cierra-las-subastas-de-2026-con-3-337-millones-y-encarece-la-deuda-a-largo-plazo/",
+          "url": "https://www.elboletin.com/el-ibex-35-pierde-los-19-000-puntos-y-las-bolsas-mundiales-se-hunden-por-las-dudas-sobre-la-ia-y-la-fed/",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "Wall Street sufre uno de sus peores días del año: el Dow cae 1.610 puntos (−3,2 %)",
+          "summary": "La subida de la Fed, la inflación persistente y las dudas sobre la financiación de la IA (Nvidia −5,5 %) hunden al 94 % de las acciones del S&P 500.",
+          "impact": "Alto",
+          "source": "El Tiempo Latino",
+          "url": "https://eltiempolatino.com/2026/12/10/mercados/dow-jones-se-hunde-1-610-puntos-3-2-y-el-s-p-500-queda-al-borde-de-la-correccion-el-nasdaq-cae-3-por-la-fed-y-la-ia/",
           "time": "10/12",
           "new": true
         },
         {
-          "title": "La resaca de la Fed enfría a las bolsas europeas: el Ibex pierde los 19.400 puntos",
-          "summary": "Europa cae entre un 0,4 % y un 0,7 % a media sesión.",
-          "impact": "Medio",
-          "source": "El Economista",
-          "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035006/12/26/la-resaca-de-la-fed-enfria-a-las-bolsas-europeas-y-pone-a-prueba-soportes-clave-en-el-ibex-35.html",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "El Euríbor encadena cuatro bajadas y cae al 3,281 %, mínimo en 30 días",
-          "summary": "La media provisional de diciembre baja al 3,320 %.",
+          "title": "El Euríbor rompe su racha bajista y rebota al 3,298 %",
+          "summary": "La media provisional de diciembre se sitúa en el 3,317 %, casi igual que la de noviembre.",
           "impact": "Medio",
           "source": "Euribor.com.es",
-          "url": "https://www.euribor.com.es/dia/2026-12-10/",
-          "time": "10/12",
+          "url": "https://www.euribor.com.es/2026/12/11/euribor-termina-semana-no-quejas/",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "El tropiezo de la IA devuelve al bono americano su papel de refugio: baja del 5 %",
+          "summary": "El bono español cae al 3,68 % y el alemán, al 3,14 %.",
+          "impact": "Medio",
+          "source": "El Economista",
+          "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035670/12/26/el-tropiezo-de-la-ia-devuelve-al-bono-americano-su-papel-de-refugio-y-su-rentabilidad-baja-del-5.html",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "El dólar sube a máximos desde abril de 2025 y el euro cae por debajo de 1,08 $",
+          "summary": "La moneda estadounidense actúa como refugio tras la Fed.",
+          "impact": "Medio",
+          "source": "CaixaBank Research",
+          "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/11-december-2026",
+          "time": "11/12",
           "new": true
         }
       ],
       "sociedad": [
+        {
+          "title": "La RAE tendrá por primera vez una directora: Inés Fernández-Ordóñez",
+          "summary": "Explica a EFE sus prioridades al frente de la institución.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "Empieza la fase de nivelación del mercante Med Emre en Cartagena",
+          "summary": "El buque fue trasladado tras naufragar cerca de Ibiza.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
+          "new": true
+        },
         {
           "title": "La Policía detalla la operación Nemiña: 15 detenidos y la caída de Sito Miñanco",
           "summary": "Los investigadores explican el operativo contra el narcotráfico gallego.",
@@ -1788,7 +1822,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
           "time": "10/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Se presenta el informe de pobreza energética en España",
@@ -1797,33 +1831,15 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
           "time": "10/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "Los fabricantes de juguetes presentan sus previsiones para la campaña de Navidad",
-          "summary": "La AEFJ hace balance del año.",
+          "title": "Lluvias en el norte y nieblas densas en la meseta y Galicia",
+          "summary": "La Aemet avisa de visibilidad reducida en carreteras.",
           "impact": "Bajo",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "El Juan Sebastián de Elcano presenta su centenario",
-          "summary": "San Fernando acoge la presentación de los actos.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "Estocolmo entrega los Premios Nobel 2026",
-          "summary": "Culmina la Semana de los Nobel.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
-          "time": "10/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
+          "time": "11/12",
           "new": true
         }
       ],
@@ -1835,7 +1851,7 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda",
           "time": "10/12",
-          "new": true
+          "new": false
         },
         {
           "title": "El ICO prevé entrar en el capital de una socimi de alquiler protegido",
@@ -1844,39 +1860,48 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda",
           "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "El 11 % de los anuncios de viviendas en venta rebajan su precio",
-          "summary": "Es el dato del tercer trimestre: los vendedores empiezan a ajustar.",
-          "impact": "Medio",
-          "source": "Expansión",
-          "url": "https://www.expansion.com/inmobiliario.html",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "Madrid, la ciudad más atractiva de la UE para invertir en inmobiliario; Barcelona, octava",
-          "summary": "Lo dice un estudio de inversión en ciudades europeas.",
-          "impact": "Medio",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda",
-          "time": "10/12",
-          "new": true
-        },
-        {
-          "title": "Barcelona facilitará legalizar como viviendas antiguos trasteros y lavaderos",
-          "summary": "Los propietarios deberán demostrar que la reconversión se hizo antes del 8 de marzo de 2003.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://idealista.com/news/inmobiliario/vivienda/2026/12/09/927778-barcelona-facilitara-la-legalizacion-de-viviendas-que-antes-eran-trasteros-o",
-          "time": "09/12",
           "new": false
+        },
+        {
+          "title": "El Sindicato de Inquilinas vandaliza una lona de idealista en Madrid",
+          "summary": "Protesta por la caída de la oferta de alquiler: casi 400.000 anuncios menos desde 2018 (−44 %), según el portal.",
+          "impact": "Medio",
+          "source": "El Debate",
+          "url": "https://www.eldebate.com/economia/20261211/sindicato-inquilinas-vandaliza-lona-idealista-madrid_490617.html",
+          "time": "11/12",
+          "new": true
+        },
+        {
+          "title": "Neinor empieza a entregar 459 viviendas en la Costa del Sol tras invertir 126 millones",
+          "summary": "Es una de las mayores entregas del año de una promotora cotizada.",
+          "impact": "Medio",
+          "source": "Brains Real Estate News",
+          "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+          "time": "10/12",
+          "new": true
+        },
+        {
+          "title": "Madrid saca a concurso 12 parcelas municipales para 240 viviendas",
+          "summary": "El Ayuntamiento sigue movilizando suelo público para vivienda.",
+          "impact": "Medio",
+          "source": "Brains Real Estate News",
+          "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+          "time": "10/12",
+          "new": true
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "PP y Vox avanzan en el acuerdo programático en economía e inmigración, pero no tratan el papel de Abascal",
+          "summary": "Ambos hablan de «entendimiento» y aplazan el reparto de cargos al final de la negociación.",
+          "impact": "Alto",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html",
+          "time": "11/12",
+          "new": false
+        },
         {
           "title": "PP y Vox sellan su primer pacto: impugnar las elecciones en Melilla y crear una comisión sobre el voto exterior",
           "summary": "Irán a los tribunales de forma coordinada si la Junta Electoral no anula los resultados de Melilla; la comisión revisará el censo, el voto exterior y la llamada ley de nietos.",
@@ -1912,18 +1937,18 @@
           "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
           "time": "04/12",
           "new": false
-        },
-        {
-          "title": "Feijóo y Abascal se reúnen en privado para avanzar en el acuerdo",
-          "summary": "Pactan negociar primero el programa y después la composición del Gobierno; PP y Vox lo comunican con un texto idéntico.",
-          "impact": "Alto",
-          "source": "France 24",
-          "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
-          "time": "03/12",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "Wall Street sufre uno de sus peores días del año: el Dow cae 1.610 puntos (−3,2 %)",
+          "summary": "La subida de la Fed, la inflación persistente y las dudas sobre la financiación de la IA (Nvidia −5,5 %) hunden al 94 % de las acciones del S&P 500.",
+          "impact": "Alto",
+          "source": "El Tiempo Latino",
+          "url": "https://eltiempolatino.com/2026/12/10/mercados/dow-jones-se-hunde-1-610-puntos-3-2-y-el-s-p-500-queda-al-borde-de-la-correccion-el-nasdaq-cae-3-por-la-fed-y-la-ia/",
+          "time": "10/12",
+          "new": false
+        },
         {
           "title": "La Fed sube los tipos al 4-4,25 % y prevé dos subidas más en 2027",
           "summary": "Decisión unánime de Warsh y la Fed, en contra de lo que pedía Trump; Wall Street cerró plano tras llegar a caer un 1,4 %.",
@@ -1958,15 +1983,6 @@
           "source": "CriptoNoticias",
           "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
           "time": "05/12",
-          "new": false
-        },
-        {
-          "title": "OpenAI ingresa un 20 % menos de lo previsto y hunde a las tecnológicas",
-          "summary": "Sus ingresos anualizados se quedan en unos 50.000 millones; Nvidia cae un 8 % y SoftBank, hasta un 10 %.",
-          "impact": "Alto",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
-          "time": "04/12",
           "new": false
         }
       ],
@@ -2141,6 +2157,16 @@
   },
   "agenda": [
     {
+      "date": "Lun 14 dic",
+      "event": "Reunión Sánchez–Feijóo para el traspaso de poderes",
+      "why": "Arranca formalmente el relevo en el Gobierno."
+    },
+    {
+      "date": "Mar 15 dic",
+      "event": "IPC definitivo de noviembre (INE)",
+      "why": "Confirmará el 4,1 % adelantado."
+    },
+    {
       "date": "Jue 17 dic",
       "event": "Reunión del BCE",
       "why": "El mercado espera una subida de 25 pb."
@@ -2206,9 +2232,9 @@
     }
   ],
   "number_of_day": {
-    "value": "2028",
-    "label": "Año hasta el que Barcelona mantendrá los topes al alquiler",
-    "context": "El BOE prorroga la declaración de zona tensionada de Barcelona, Girona y Tarragona hasta marzo de 2028, mientras que Lleida, Reus y otros 20 municipios la pierden en marzo. Mientras haya topes, el alquiler de un piso con contrato nuevo no puede superar el índice de referencia, y eso hace que un piso vacío valga más que uno alquilado."
+    "value": "−1.610",
+    "label": "Puntos que perdió el Dow Jones el jueves",
+    "context": "Fue una caída del 3,2 %, una de las peores del año. La Fed subió tipos y anunció más subidas, y además hay dudas sobre cómo se financiarán las enormes inversiones en inteligencia artificial. Cuando las bolsas caen así, parte del dinero se va a la deuda pública, lo que baja los tipos a largo plazo y puede abaratar las hipotecas a tipo fijo."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2249,7 +2275,7 @@
       "label": "Financiación",
       "status": "bad",
       "value": "Tensionada",
-      "text": "El Euríbor encadena cuatro bajadas (3,281 %; media de diciembre: 3,320 %). La Fed subió al 4-4,25 % y prevé dos subidas más; el BCE decide el 17."
+      "text": "El Euríbor rebota al 3,298 % (media de diciembre: 3,317 %) a la espera del BCE del día 17; la Fed ya subió al 4-4,25 % y prevé dos subidas más."
     },
     {
       "label": "Actividad",
@@ -2273,13 +2299,13 @@
       "label": "Inversión institucional",
       "status": "warn",
       "value": "Cautela",
-      "text": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 M€ a DWS: el capital internacional vuelve a los grandes activos de Barcelona tras el 29-N."
+      "text": "El desplome de las bolsas por la IA y la Fed refuerza el atractivo de los activos reales, pero los fondos siguen esperando el nuevo marco de vivienda antes de comprar carteras."
     }
   ],
   "forecasts": [
     {
       "topic": "Euríbor a 12 meses",
-      "now": "3,281 % (10/12/2026); media provisional de diciembre 3,320 %",
+      "now": "3,298 % (11/12/2026); media provisional de diciembre 3,317 %",
       "items": [
         {
           "source": "Funcas (panel)",
@@ -3185,7 +3211,7 @@
   "macro": {
     "updated": "2026-11-15",
     "curve": {
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "points": [
         {
           "plazo": "6 m",
@@ -3205,7 +3231,7 @@
         {
           "plazo": "10 a",
           "years": 10,
-          "value": 3.699
+          "value": 3.68
         },
         {
           "plazo": "15 a",
@@ -3293,17 +3319,16 @@
           {
             "id": "bono10",
             "label": "Bono a 10 años",
-            "value": 3.699,
+            "value": 3.68,
             "unit": "%",
             "decimals": 3,
-            "change": -0.013,
+            "change": -0.019,
             "change_unit": null,
-            "date": "10/12/2026",
+            "date": "11/12/2026",
             "detail": "",
             "source": "Mercado",
             "url": "https://www.idealista.com/news/taxonomy/term/17056",
             "history": [
-              3.868,
               3.843,
               3.86,
               3.802,
@@ -3314,7 +3339,8 @@
               3.76,
               3.734,
               3.712,
-              3.699
+              3.699,
+              3.68
             ],
             "good_when": null,
             "why": "Estable tras el resultado electoral.",
@@ -3361,12 +3387,12 @@
           {
             "id": "pendiente",
             "label": "Pendiente 10 a − 12 m",
-            "value": 0.603,
+            "value": 0.584,
             "unit": " pp",
             "decimals": 2,
             "change": null,
             "change_unit": null,
-            "date": "10/12/2026",
+            "date": "11/12/2026",
             "detail": "",
             "source": "Cálculo propio",
             "url": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-12-meses-x-al-x",
