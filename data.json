@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-12T17:15:00+01:00",
-  "edition": "Sábado 12 de diciembre de 2026",
-  "headline": "El petróleo se hunde a mínimos desde agosto por las señales de paz con Irán, mientras las bolsas cierran una semana negra por la Fed y la IA; el lunes, Sánchez y Feijóo se reúnen para el traspaso de poderes.",
+  "updated": "2026-12-13T17:15:00+01:00",
+  "edition": "Domingo 13 de diciembre de 2026",
+  "headline": "PP y Vox aceleran para cerrar acuerdos esta semana y Feijóo confía en tener el pacto antes de Nochebuena; mañana, traspaso de poderes en la Moncloa.",
   "brief_60s": [
-    "El Brent cae un 4,7 % el viernes, hasta 84 $, su nivel más bajo desde agosto: el Congreso de EE. UU. limita las operaciones militares contra Irán y el mercado descuenta el fin del conflicto.",
-    "Semana negra en bolsa: el Ibex pierde un 2,2 % (aunque salva los 19.000), el S&P 500 un 3,2 % y el Dow un 3,5 %, por la subida de la Fed y las dudas sobre la IA.",
-    "Bitcoin rebota ligeramente, hasta los 47.600 $, pero el sentimiento sigue en «miedo extremo».",
-    "El lunes, Sánchez y Feijóo se reúnen para el traspaso de poderes; Feijóo promete desde Roma un Gobierno de centroderecha.",
-    "Vivienda: idealista cierra 2026 con la compraventa en retirada y el alquiler sin oferta; los alquileres suben un 9,5 % en un año."
+    "PP y Vox aceleran las negociaciones para cerrar acuerdos concretos esta semana; Feijóo confía en tener el pacto antes de Nochebuena.",
+    "Mañana, Sánchez y Feijóo se reúnen en la Moncloa para el traspaso de poderes, con criterios distintos sobre lo que puede decidir el Gobierno en funciones.",
+    "Los Presupuestos serán la prioridad del nuevo Gobierno, pero dependerán de la revisión de Bruselas; Israel devolverá a su embajadora a Madrid.",
+    "Mercados: semana negra en bolsa (Ibex −2,2 %, S&P 500 −3,2 %) y Brent en mínimos desde agosto (84 $); bitcoin, estable en 47.700 $.",
+    "Vivienda: la zona tensionada baja el alquiler un 10,4 % en Santiago, mientras en España el alquiler sube un 9,5 % en un año y la oferta escasea."
   ],
   "ukio_takeaways": [
-    "Compradores: un petróleo más barato reduce la inflación esperada y podría frenar las subidas del BCE en 2027, lo que aliviaría al Euríbor.",
-    "Vendedores en Barcelona: la falta de oferta de alquiler (−19 %) sostiene las rentas y el interés de los inversores particulares por comprar para alquilar.",
-    "Inversores y fondos: la rentabilidad bruta del alquiler baja al 6,2 % mientras la deuda pública ronda el 3-3,7 %; el diferencial se estrecha y obliga a afinar los precios de compra."
+    "Compradores: la semana arranca con el BCE (jueves) como gran cita; un petróleo más barato reduce la presión para nuevas subidas en 2027.",
+    "Vendedores en Barcelona: el caso de Santiago (−10,4 %) muestra el efecto de la zona tensionada en los contratos nuevos; en Barcelona, el tope sigue vigente hasta 2028 si el nuevo Gobierno no lo cambia.",
+    "Inversores y fondos: el pacto PP–Vox podría cerrarse antes de Navidad, lo que daría visibilidad sobre la Ley de Vivienda y podría desbloquear las ventas de carteras paralizadas."
   ],
   "today": [
     {
-      "time": "Fin de semana",
+      "time": "Domingo",
       "event": "Mercados cerrados (solo cotizan las criptomonedas)",
       "why": "Los datos de bolsa son los cierres del viernes."
     },
     {
-      "time": "Lunes 14",
-      "event": "Reunión Sánchez–Feijóo y resultados de Oracle",
-      "why": "Traspaso de poderes y termómetro del negocio de la IA."
+      "time": "Mañana",
+      "event": "Reunión Sánchez–Feijóo en la Moncloa",
+      "why": "Traspaso de poderes antes de la investidura."
     },
     {
-      "time": "Jueves 17",
-      "event": "Reunión del BCE",
-      "why": "Se espera una subida de 25 pb."
+      "time": "Mañana",
+      "event": "Resultados de Oracle",
+      "why": "Nueva prueba para el negocio de la IA tras la semana negra en bolsa."
     }
   ],
   "markets": {
-    "asof": "Bolsas europeas y Wall Street: cierre del viernes 11/12 (Euro Stoxx 50: nivel calculado con el % sobre el cierre del 10/12; FTSE: nivel del 09/12) · Nikkei: cierre del 11/12 · Brent, oro y EUR/USD: cierre del 11/12 · Bono de EE. UU. y DXY: 11/12 · Cripto: sábado 12/12 (Cardano: 11/12) · Euríbor, bono español y prima: 11/12 (no se publican en fin de semana)",
+    "asof": "Bolsas, Brent, oro y EUR/USD: cierre del viernes 11/12 (Euro Stoxx 50: nivel calculado; FTSE: nivel del 09/12) · Nikkei: cierre del 11/12 · Bono de EE. UU. y DXY: 11/12 · Cripto: domingo 13/12 por la mañana · Euríbor, bono español y prima: 11/12 (no se publican en fin de semana)",
     "indices": [
       {
         "id": "ibex",
@@ -473,11 +473,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 47626,
-        "chg_24h": 1.87,
-        "chg_7d": 10.9,
+        "usd": 47709,
+        "chg_24h": null,
+        "chg_7d": 8.9,
         "history": [
-          73600,
           68700,
           63528,
           64637,
@@ -506,17 +505,18 @@
           50216.8,
           47728.54,
           46602,
-          47626
+          47626,
+          47709
         ],
-        "why": "Rebota ligeramente el sábado, pero sigue con un miedo extremo (índice en 7) y encadena cerca de diez semanas de caídas."
+        "why": "Estable en torno a 47.700 $ el domingo; los ETF de bitcoin captaron 571 millones de dólares en la semana pese al miedo extremo."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1459,
-        "chg_24h": 0.59,
-        "chg_7d": 10.2,
+        "usd": 1473,
+        "chg_24h": 0.4,
+        "chg_7d": 5.3,
         "history": [
           2240,
           1930,
@@ -546,17 +546,18 @@
           1512.18,
           1456.93,
           1423,
-          1459
+          1459,
+          1473
         ],
-        "why": "Sube ligeramente y se mantiene cerca de 1.460 $."
+        "why": "Sube ligeramente (+0,4 %), hasta 1.473 $, en un fin de semana tranquilo."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.78,
+        "usd": 0.7831,
         "chg_24h": null,
-        "chg_7d": -8.2,
+        "chg_7d": 6.9,
         "history": [
           1.0,
           0.9949,
@@ -584,17 +585,18 @@
           0.8207,
           0.7975,
           0.78,
-          0.78
+          0.78,
+          0.7831
         ],
-        "why": "Casi sin cambios, con presión bajista (RSI en 32)."
+        "why": "Se mueve en torno a 0,78 $ con poco volumen y señales técnicas mixtas."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.1237,
-        "chg_24h": null,
-        "chg_7d": -17.0,
+        "usd": 0.1235,
+        "chg_24h": -1.3,
+        "chg_7d": -18.3,
         "history": [
           0.1643,
           0.1634,
@@ -609,9 +611,10 @@
           0.1317,
           0.1296,
           0.1324,
-          0.1237
+          0.1237,
+          0.1235
         ],
-        "why": "Cae a mínimos recientes con la huida del riesgo."
+        "why": "Cae un 1,3 % en 24 horas y sigue cerca de sus mínimos."
       }
     ]
   },
@@ -893,13 +896,40 @@
   "news": {
     "politica": [
       {
+        "title": "PP y Vox aceleran las negociaciones para cerrar acuerdos concretos esta semana",
+        "summary": "Feijóo quiere el pacto antes del 23 de diciembre para la investidura de mediados de enero; la entrada de Vox en el Gobierno sigue sin decidir.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/13/pp-y-vox-aceleran-las-negociaciones-para-intentar-cerrar-acuerdos-concretos-esta-semana/",
+        "time": "13/12",
+        "new": true
+      },
+      {
+        "title": "Feijóo confía en cerrar el acuerdo programático con Vox antes de Nochebuena",
+        "summary": "«Espero que sí», responde; Vox dice que la negociación avanza «de forma positiva».",
+        "impact": "Alto",
+        "source": "elDiario.es",
+        "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
+        "time": "13/12",
+        "new": true
+      },
+      {
+        "title": "Sánchez y Feijóo llegan al traspaso de poderes con criterios distintos sobre el Gobierno en funciones",
+        "summary": "Se reúnen el lunes en la Moncloa; discrepan sobre qué decisiones puede tomar todavía el Ejecutivo saliente.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+        "time": "13/12",
+        "new": true
+      },
+      {
         "title": "El lunes, reunión Sánchez–Feijóo para el traspaso de poderes",
         "summary": "Se recupera una práctica habitual desde la Transición que se interrumpió en 2018.",
         "impact": "Medio",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
         "time": "12/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Feijóo asegura desde Roma que España tendrá un Gobierno de centroderecha",
@@ -908,37 +938,19 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
         "time": "12/12",
-        "new": true
-      },
-      {
-        "title": "PP y Vox avanzan en el acuerdo programático en economía e inmigración, pero no tratan el papel de Abascal",
-        "summary": "Ambos hablan de «entendimiento» y aplazan el reparto de cargos al final de la negociación.",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html",
-        "time": "11/12",
-        "new": false
-      },
-      {
-        "title": "Vox afirma que el pacto con el PP «no está ni siquiera cerca» de estar redactado",
-        "summary": "Rebaja las expectativas de un cierre inmediato a doce días de que se constituyan las Cortes.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
-        "time": "11/12",
-        "new": false
-      },
-      {
-        "title": "Sánchez y Feijóo se reunirán el lunes para el traspaso de poderes",
-        "summary": "Las negociaciones PP–Vox siguen a tres días del encuentro.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
-        "time": "11/12",
         "new": false
       }
     ],
     "economia": [
+      {
+        "title": "Los Presupuestos, prioridad del nuevo Gobierno, condicionados por la revisión de Bruselas",
+        "summary": "El Ejecutivo de Feijóo deberá cuadrar las cuentas con las reglas fiscales europeas.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+        "time": "13/12",
+        "new": true
+      },
       {
         "title": "El nuevo Gobierno tendrá que abordar los planes de pensiones",
         "summary": "Es uno de los grandes retos económicos de la legislatura.",
@@ -946,7 +958,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
         "time": "12/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor rompe su racha bajista y rebota al 3,298 %",
@@ -974,18 +986,18 @@
         "url": "https://www.euribor.com.es/dia/2026-12-10/",
         "time": "10/12",
         "new": false
-      },
-      {
-        "title": "Las letras del Tesoro marcan su rentabilidad más alta en más de dos años",
-        "summary": "El 9 meses se adjudica al 2,987 % y el 3 meses al 2,732 %; el Tesoro coloca 2.316 millones.",
-        "impact": "Medio",
-        "source": "El Boletín",
-        "url": "https://www.elboletin.com/las-letras-del-tesoro-disparan-su-rentabilidad-a-maximos-de-mas-de-dos-anos/",
-        "time": "09/12",
-        "new": false
       }
     ],
     "sociedad": [
+      {
+        "title": "Manifestación del sector educativo en Madrid por los servicios públicos y el derecho a huelga",
+        "summary": "Convocada por los sindicatos de enseñanza.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+        "time": "13/12",
+        "new": true
+      },
       {
         "title": "El Med Emre llega a Cartagena para extraer 7.000 toneladas de gasóleo",
         "summary": "El mercante naufragó cerca de Ibiza.",
@@ -993,7 +1005,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
         "time": "12/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La RAE tendrá por primera vez una directora: Inés Fernández-Ordóñez",
@@ -1021,18 +1033,27 @@
         "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/",
         "time": "10/12",
         "new": false
-      },
-      {
-        "title": "Sanidad presenta la encuesta EDADES 2026 sobre alcohol y drogas",
-        "summary": "Es el gran estudio periódico sobre consumo en España.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026-1530-horas/",
-        "time": "09/12",
-        "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "Israel devolverá a su embajadora a Madrid tras dos años de tensión diplomática",
+        "summary": "Primer gesto de normalización ante el cambio de Gobierno.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+        "time": "13/12",
+        "new": true
+      },
+      {
+        "title": "Von der Leyen y Costa se reúnen con Xi Jinping en el G20 de Miami",
+        "summary": "La UE busca reducir las tensiones comerciales con China.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/",
+        "time": "13/12",
+        "new": true
+      },
       {
         "title": "El Brent se hunde un 4,7 %, a mínimos desde agosto, por las señales de paz con Irán",
         "summary": "El Congreso de EE. UU. limita las operaciones militares; el mercado retira la prima de riesgo geopolítico.",
@@ -1040,7 +1061,7 @@
         "source": "Reuters (vía El Periódico de la Energía)",
         "url": "https://elperiodicodelaenergia.com/el-petroleo-se-desploma-ante-un-mas-que-evidente-fin-de-la-guerra",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "EE. UU. asegura que Irán perderá «todos» sus ingresos por petróleo antes de fin de año",
@@ -1059,24 +1080,6 @@
         "url": "https://noticiasargentinas.com/internacionales/iran-reporto-cinco-petroleros-en-llamas-en-ormuz_a6b154a445586ca2e46f7a052",
         "time": "06/12",
         "new": false
-      },
-      {
-        "title": "El Kremlin cuestiona la participación europea en las negociaciones de paz",
-        "summary": "Tras una filtración desmentida por ambos gobiernos.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/04/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt/",
-        "time": "04/12",
-        "new": false
-      },
-      {
-        "title": "Zelenski ordena maximizar el uso de los F-16 ante los drones rusos",
-        "summary": "Ucrania refuerza su defensa aérea.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/03/temas-del-dia-de-efe-news-latino-del-jueves-3-de-diciembre/",
-        "time": "03/12",
-        "new": false
       }
     ],
     "mundo_eco": [
@@ -1087,7 +1090,7 @@
         "source": "Reuters (vía El Periódico de la Energía)",
         "url": "https://elperiodicodelaenergia.com/el-petroleo-se-desploma-ante-un-mas-que-evidente-fin-de-la-guerra",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El oro rebota, pero cierra la semana con una pérdida de cerca del 2 %",
@@ -1096,7 +1099,7 @@
         "source": "La República",
         "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-11-de-diciembre-4544666",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Wall Street sufre uno de sus peores días del año: el Dow cae 1.610 puntos (−3,2 %)",
@@ -1134,7 +1137,7 @@
         "source": "Estrategias de Inversión",
         "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-de-la-bolsa-espanola-11-diciembre-n-978167",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Wall Street frena las ventas con el rebote de los chips, pero pierde más de un 2 % en la semana",
@@ -1143,7 +1146,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/wall-street-frena-las-ventas-con-el-rebote-de-los-chips-pero-pierde-mas-de-un-2-en-la-semana/",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Brent se hunde un 4,7 %, a mínimos desde agosto, por las señales de paz con Irán",
@@ -1152,7 +1155,7 @@
         "source": "Reuters (vía El Periódico de la Energía)",
         "url": "https://elperiodicodelaenergia.com/el-petroleo-se-desploma-ante-un-mas-que-evidente-fin-de-la-guerra",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex pierde los 19.000 puntos con las bolsas mundiales hundidas por la IA y la Fed",
@@ -1174,6 +1177,15 @@
       }
     ],
     "cripto": [
+      {
+        "title": "Los ETF de bitcoin captan 571 millones de dólares en la semana pese al desplome",
+        "summary": "Bitcoin se mantiene cerca de 47.700 $, con el sentimiento en «miedo extremo».",
+        "impact": "Medio",
+        "source": "The Company Chronicle",
+        "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-13-2026",
+        "time": "13/12",
+        "new": true
+      },
       {
         "title": "El bitcoin rebota cerca de un 15 % tras tocar mínimos de 2024",
         "summary": "Vuelve a los 48.000 $ al calmarse el miedo al cifrado, pero la volatilidad sigue alta.",
@@ -1209,18 +1221,18 @@
         "url": "https://www.infobae.com/tecno/2026/12/04/como-funciona-el-mercado-de-criptomonedas-y-cual-es-su-valor-este-viernes-4-de-diciembre/",
         "time": "04/12",
         "new": false
-      },
-      {
-        "title": "Bitcoin se desploma más de un 9 % por el temor a la computación cuántica",
-        "summary": "Cae a mínimos desde septiembre de 2024 tras un aviso de la NSA y grandes tecnológicas sobre la criptografía; el mercado pierde unos 100.000 millones.",
-        "impact": "Alto",
-        "source": "Bloomberg Línea",
-        "url": "https://www.bloomberglinea.com/cripto/bitcoin-cae-por-debajo-de-us56000-mientras-persiste-la-presion-sobre-las-criptomonedas/",
-        "time": "03/12",
-        "new": false
       }
     ],
     "inmo_espana": [
+      {
+        "title": "El alquiler cae un 10,4 % en Santiago tras sus primeros meses como zona tensionada",
+        "summary": "Según el Observatorio Galego de Vivenda, en los contratos nuevos firmados entre agosto y octubre.",
+        "impact": "Alto",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035696/12/26/el-precio-del-alquiler-cae-un-104-en-santiago-tras-sus-primeros-meses-como-zona-tensionada.html",
+        "time": "11/12",
+        "new": true
+      },
       {
         "title": "2026 cierra con la compraventa en retirada y el alquiler sin oferta (idealista)",
         "summary": "La rentabilidad bruta del alquiler baja al 6,2 % y la oferta de alquiler cayó un 19 % tras los decretos de septiembre.",
@@ -1228,7 +1240,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/11/928534-2026-cierra-con-la-compraventa-en-retirada-y-el-alquiler-sin-oferta-analisis-del",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Neinor empieza a entregar 459 viviendas en la Costa del Sol tras invertir 126 millones",
@@ -1281,15 +1293,6 @@
         "impact": "Medio",
         "source": "El Debate",
         "url": "https://www.eldebate.com/economia/20261208/barrios-fantasma-burbuja-inmobiliaria-resucitan-cuelgan-cartel-completo_486031.html",
-        "time": "08/12",
-        "new": false
-      },
-      {
-        "title": "Ceuta, la ciudad de España donde más sube el precio de la vivienda",
-        "summary": "El encarecimiento se extiende fuera de los grandes mercados.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026-1330-horas/",
         "time": "08/12",
         "new": false
       }
@@ -1370,13 +1373,22 @@
     ],
     "regulacion": [
       {
+        "title": "El alquiler cae un 10,4 % en Santiago tras sus primeros meses como zona tensionada",
+        "summary": "Según el Observatorio Galego de Vivenda, en los contratos nuevos firmados entre agosto y octubre.",
+        "impact": "Alto",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035696/12/26/el-precio-del-alquiler-cae-un-104-en-santiago-tras-sus-primeros-meses-como-zona-tensionada.html",
+        "time": "11/12",
+        "new": true
+      },
+      {
         "title": "Desde el 1 de diciembre, el alquiler turístico y de corta estancia paga un 10 % de IVA",
         "summary": "Hay excepciones; Hacienda refuerza el control de los ingresos por alquiler no declarados.",
         "impact": "Medio",
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/12/925714-me-han-multado-por-no-declarar-el-alquiler-consecuencias-y-sanciones",
         "time": "12/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Lleida, Reus y otros 20 municipios catalanes perderán los topes al alquiler en marzo",
@@ -1429,15 +1441,6 @@
         "impact": "Alto",
         "source": "El Economista",
         "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14032299/11/26/las-diez-propuestas-de-vox-en-vivienda-eliminar-el-iva-de-la-primera-casa-gravar-a-los-fondos-y-desalojar-a-los-okupas-en-24-horas.html",
-        "time": "30/11",
-        "new": false
-      },
-      {
-        "title": "Alquiler Seguro pide al nuevo Gobierno derogar la Ley de Vivienda y las zonas tensionadas",
-        "summary": "El sector del alquiler reclama acabar con los topes para recuperar la oferta.",
-        "impact": "Medio",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926910-alquiler-seguro-pide-al-nuevo-gobierno-derogar-la-ley-de-vivienda-y-las-zonas",
         "time": "30/11",
         "new": false
       }
@@ -1621,13 +1624,22 @@
     ],
     "alquiler": [
       {
+        "title": "El alquiler cae un 10,4 % en Santiago tras sus primeros meses como zona tensionada",
+        "summary": "Según el Observatorio Galego de Vivenda, en los contratos nuevos firmados entre agosto y octubre.",
+        "impact": "Alto",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035696/12/26/el-precio-del-alquiler-cae-un-104-en-santiago-tras-sus-primeros-meses-como-zona-tensionada.html",
+        "time": "11/12",
+        "new": true
+      },
+      {
         "title": "El alquiler sube un 9,5 % en un año, hasta 14,94 €/m² al mes",
         "summary": "Es el dato del tercer trimestre que recoge el resumen semanal de Brains.",
         "impact": "Alto",
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
         "time": "11/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Desde el 1 de diciembre, el alquiler turístico y de corta estancia paga un 10 % de IVA",
@@ -1636,7 +1648,7 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/12/925714-me-han-multado-por-no-declarar-el-alquiler-consecuencias-y-sanciones",
         "time": "12/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Sindicato de Inquilinas vandaliza una lona de idealista en Madrid",
@@ -1654,15 +1666,6 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda",
         "time": "10/12",
-        "new": false
-      },
-      {
-        "title": "Sareb firma 1.800 nuevos alquileres sociales",
-        "summary": "Ya destina más de 13.100 viviendas a familias vulnerables.",
-        "impact": "Medio",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927735-sareb-firma-1-800-nuevos-alquileres-sociales-y-ya-destina-13-100-viviendas-a",
-        "time": "04/12",
         "new": false
       }
     ],
@@ -1716,52 +1719,61 @@
     "hoy": {
       "politica": [
         {
-          "title": "El lunes, reunión Sánchez–Feijóo para el traspaso de poderes",
-          "summary": "Se recupera una práctica habitual desde la Transición que se interrumpió en 2018.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
-          "time": "12/12",
-          "new": true
-        },
-        {
-          "title": "Feijóo asegura desde Roma que España tendrá un Gobierno de centroderecha",
-          "summary": "Lo dice en un vídeo para el Consejo Nacional de Forza Italia.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
-          "time": "12/12",
-          "new": true
-        },
-        {
-          "title": "PP y Vox avanzan en el acuerdo programático en economía e inmigración, pero no tratan el papel de Abascal",
-          "summary": "Ambos hablan de «entendimiento» y aplazan el reparto de cargos al final de la negociación.",
+          "title": "PP y Vox aceleran las negociaciones para cerrar acuerdos concretos esta semana",
+          "summary": "Feijóo quiere el pacto antes del 23 de diciembre para la investidura de mediados de enero; la entrada de Vox en el Gobierno sigue sin decidir.",
           "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html",
-          "time": "11/12",
-          "new": false
-        },
-        {
-          "title": "La dirección de Izquierda Unida se reúne con malestar interno tras el 29-N",
-          "summary": "Analiza los malos resultados de las elecciones generales.",
-          "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
-          "time": "12/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/pp-y-vox-aceleran-las-negociaciones-para-intentar-cerrar-acuerdos-concretos-esta-semana/",
+          "time": "13/12",
           "new": true
         },
         {
-          "title": "Puigdemont, en el Parlament y en Amer en su regreso a Cataluña",
-          "summary": "Acto institucional por la mañana y visita a su localidad natal por la tarde.",
+          "title": "Feijóo confía en cerrar el acuerdo programático con Vox antes de Nochebuena",
+          "summary": "«Espero que sí», responde; Vox dice que la negociación avanza «de forma positiva».",
+          "impact": "Alto",
+          "source": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
+          "time": "13/12",
+          "new": true
+        },
+        {
+          "title": "Sánchez y Feijóo llegan al traspaso de poderes con criterios distintos sobre el Gobierno en funciones",
+          "summary": "Se reúnen el lunes en la Moncloa; discrepan sobre qué decisiones puede tomar todavía el Ejecutivo saliente.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+          "time": "13/12",
+          "new": true
+        },
+        {
+          "title": "Israel devolverá a su embajadora a Madrid tras dos años de tensión diplomática",
+          "summary": "Primer gesto de normalización ante el cambio de Gobierno.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
-          "time": "12/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+          "time": "13/12",
+          "new": true
+        },
+        {
+          "title": "Abascal reivindica ante Meloni su «responsabilidad» tras el 29-N",
+          "summary": "El líder de Vox interviene en un acto de Forza Italia y Fratelli d'Italia.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+          "time": "13/12",
           "new": true
         }
       ],
       "economia": [
+        {
+          "title": "Los Presupuestos, prioridad del nuevo Gobierno, condicionados por la revisión de Bruselas",
+          "summary": "El Ejecutivo de Feijóo deberá cuadrar las cuentas con las reglas fiscales europeas.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+          "time": "13/12",
+          "new": true
+        },
         {
           "title": "El Brent se hunde un 4,7 %, a mínimos desde agosto, por las señales de paz con Irán",
           "summary": "El Congreso de EE. UU. limita las operaciones militares; el mercado retira la prima de riesgo geopolítico.",
@@ -1769,7 +1781,7 @@
           "source": "Reuters (vía El Periódico de la Energía)",
           "url": "https://elperiodicodelaenergia.com/el-petroleo-se-desploma-ante-un-mas-que-evidente-fin-de-la-guerra",
           "time": "11/12",
-          "new": true
+          "new": false
         },
         {
           "title": "El Ibex salva los 19.000 puntos, pero pierde un 2,2 % en la semana",
@@ -1778,7 +1790,7 @@
           "source": "Estrategias de Inversión",
           "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-de-la-bolsa-espanola-11-diciembre-n-978167",
           "time": "11/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Wall Street frena las ventas con el rebote de los chips, pero pierde más de un 2 % en la semana",
@@ -1787,28 +1799,46 @@
           "source": "El Boletín",
           "url": "https://www.elboletin.com/wall-street-frena-las-ventas-con-el-rebote-de-los-chips-pero-pierde-mas-de-un-2-en-la-semana/",
           "time": "11/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "El nuevo Gobierno tendrá que abordar los planes de pensiones",
-          "summary": "Es uno de los grandes retos económicos de la legislatura.",
+          "title": "Los ETF de bitcoin captan 571 millones de dólares en la semana pese al desplome",
+          "summary": "Bitcoin se mantiene cerca de 47.700 $, con el sentimiento en «miedo extremo».",
           "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
-          "time": "12/12",
-          "new": true
-        },
-        {
-          "title": "El oro rebota, pero cierra la semana con una pérdida de cerca del 2 %",
-          "summary": "El dólar cede desde máximos de 21 meses.",
-          "impact": "Medio",
-          "source": "La República",
-          "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-11-de-diciembre-4544666",
-          "time": "11/12",
+          "source": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-13-2026",
+          "time": "13/12",
           "new": true
         }
       ],
       "sociedad": [
+        {
+          "title": "Manifestación del sector educativo en Madrid por los servicios públicos y el derecho a huelga",
+          "summary": "Convocada por los sindicatos de enseñanza.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+          "time": "13/12",
+          "new": true
+        },
+        {
+          "title": "Tellado y Junqueras protagonizan los actos de partido del domingo",
+          "summary": "El PP interviene en Toledo y ERC en Mataró, con sus juventudes.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
+          "time": "13/12",
+          "new": true
+        },
+        {
+          "title": "Von der Leyen y Costa se reúnen con Xi Jinping en el G20 de Miami",
+          "summary": "La UE busca reducir las tensiones comerciales con China.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/",
+          "time": "13/12",
+          "new": true
+        },
         {
           "title": "El Med Emre llega a Cartagena para extraer 7.000 toneladas de gasóleo",
           "summary": "El mercante naufragó cerca de Ibiza.",
@@ -1816,25 +1846,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
           "time": "12/12",
-          "new": true
-        },
-        {
-          "title": "La RAE tendrá por primera vez una directora: Inés Fernández-Ordóñez",
-          "summary": "Explica a EFE sus prioridades al frente de la institución.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
-          "time": "11/12",
           "new": false
-        },
-        {
-          "title": "Cuenca acoge la asamblea de las Ciudades Patrimonio de la Humanidad",
-          "summary": "Reunión anual del grupo.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
-          "time": "12/12",
-          "new": true
         },
         {
           "title": "Nieblas densas en la meseta norte, Galicia y Extremadura, y calima en Canarias",
@@ -1843,15 +1855,6 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/",
           "time": "12/12",
-          "new": true
-        },
-        {
-          "title": "Lluvias en el norte y nieblas densas en la meseta y Galicia",
-          "summary": "La Aemet avisa de visibilidad reducida en carreteras.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026-1330-horas/",
-          "time": "11/12",
           "new": false
         }
       ],
@@ -1863,7 +1866,7 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/11/928534-2026-cierra-con-la-compraventa-en-retirada-y-el-alquiler-sin-oferta-analisis-del",
           "time": "11/12",
-          "new": true
+          "new": false
         },
         {
           "title": "El alquiler sube un 9,5 % en un año, hasta 14,94 €/m² al mes",
@@ -1871,6 +1874,15 @@
           "impact": "Alto",
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
+          "time": "11/12",
+          "new": false
+        },
+        {
+          "title": "El alquiler cae un 10,4 % en Santiago tras sus primeros meses como zona tensionada",
+          "summary": "Según el Observatorio Galego de Vivenda, en los contratos nuevos firmados entre agosto y octubre.",
+          "impact": "Alto",
+          "source": "El Economista",
+          "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035696/12/26/el-precio-del-alquiler-cae-un-104-en-santiago-tras-sus-primeros-meses-como-zona-tensionada.html",
           "time": "11/12",
           "new": true
         },
@@ -1881,7 +1893,7 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/12/925714-me-han-multado-por-no-declarar-el-alquiler-consecuencias-y-sanciones",
           "time": "12/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Lleida, Reus y otros 20 municipios catalanes perderán los topes al alquiler en marzo",
@@ -1891,20 +1903,20 @@
           "url": "https://www.idealista.com/news/inmobiliario/vivienda",
           "time": "10/12",
           "new": false
-        },
-        {
-          "title": "El Sindicato de Inquilinas vandaliza una lona de idealista en Madrid",
-          "summary": "Protesta por la caída de la oferta de alquiler: casi 400.000 anuncios menos desde 2018 (−44 %), según el portal.",
-          "impact": "Medio",
-          "source": "El Debate",
-          "url": "https://www.eldebate.com/economia/20261211/sindicato-inquilinas-vandaliza-lona-idealista-madrid_490617.html",
-          "time": "11/12",
-          "new": false
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "PP y Vox aceleran las negociaciones para cerrar acuerdos concretos esta semana",
+          "summary": "Feijóo quiere el pacto antes del 23 de diciembre para la investidura de mediados de enero; la entrada de Vox en el Gobierno sigue sin decidir.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/pp-y-vox-aceleran-las-negociaciones-para-intentar-cerrar-acuerdos-concretos-esta-semana/",
+          "time": "13/12",
+          "new": false
+        },
         {
           "title": "PP y Vox avanzan en el acuerdo programático en economía e inmigración, pero no tratan el papel de Abascal",
           "summary": "Ambos hablan de «entendimiento» y aplazan el reparto de cargos al final de la negociación.",
@@ -1939,15 +1951,6 @@
           "source": "Atlántico",
           "url": "https://www.atlantico.net/espana/comite-federal-psoe-aprueba-unanimidad_1_20261205-4521400.html",
           "time": "05/12",
-          "new": false
-        },
-        {
-          "title": "Ione Belarra deja el liderazgo de Podemos",
-          "summary": "Anuncia una asamblea del partido para marzo tras el resultado del 29-N.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/",
-          "time": "04/12",
           "new": false
         }
       ],
@@ -2244,9 +2247,9 @@
     }
   ],
   "number_of_day": {
-    "value": "84,2 $",
-    "label": "Precio del barril de Brent al cierre del viernes",
-    "context": "Es el nivel más bajo desde agosto, tras caer un 4,7 % en un día por las señales de paz con Irán. Un petróleo más barato reduce la inflación y, con ello, la presión para que el BCE siga subiendo tipos, lo que acaba notándose en el Euríbor y en el coste de las hipotecas."
+    "value": "−10,4 %",
+    "label": "Bajada del alquiler en Santiago tras declararse zona tensionada",
+    "context": "Es la caída de los contratos nuevos firmados entre agosto y octubre, según el Observatorio Galego de Vivenda. Una zona tensionada permite limitar la renta de los nuevos contratos al índice de referencia. Barcelona tiene la misma figura hasta marzo de 2028, por lo que el precio de un piso alquilado depende en buena parte de esa renta limitada."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
