@@ -1,47 +1,46 @@
 {
-  "updated": "2026-12-18T17:15:00+01:00",
-  "edition": "Viernes 18 de diciembre de 2026",
-  "headline": "El Banco de España mantiene el crecimiento en el 2,6 % y rebaja la inflación; Japón sube tipos a máximos de 31 años y la firma de hipotecas cae casi un 20 % en octubre.",
+  "updated": "2026-12-19T17:15:00+01:00",
+  "edition": "Sábado 19 de diciembre de 2026",
+  "headline": "CriteriaCaixa compra las Torres Sarrià por 120 millones y Barcelona aprueba el primer hotel en Ciutat Vella desde 2017; PP y Vox ultiman el reparto de las Mesas de las Cortes.",
   "brief_60s": [
-    "El Banco de España mantiene la previsión de crecimiento de 2026 en el 2,6 %, rebaja la inflación al 3,6 % y prevé un freno suave en 2027.",
-    "El Banco de Japón sube los tipos al 1,5 %, máximo en 31 años; aun así, el Nikkei sube un 1,2 % y gana un 5 % en la semana.",
-    "El Ibex vuelve a los 18.900 puntos en la cuádruple hora bruja; Micron cae cerca de un 8 % y frena el rebote del Nasdaq.",
-    "PP y Vox se muestran optimistas, con la constitución de las Cortes del 23 de diciembre como primer acuerdo; la secretaria de Estado de Seguridad declara como imputada por Ceuta.",
-    "Vivienda: la firma de hipotecas cae casi un 20 % en octubre y el Euríbor sube al 3,348 %, mientras la inversión inmobiliaria crece un 16,8 % en 2026 (ACI)."
+    "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona.",
+    "Barcelona da luz verde al primer hotel nuevo en Ciutat Vella desde el veto de 2017; el pleno lo aprobará definitivamente el 23 de diciembre.",
+    "PP y Vox ultiman el reparto de las Mesas del Congreso y el Senado, sin ceder las presidencias, antes de la constitución de las Cortes del miércoles.",
+    "Wall Street cierra una semana de fuerte rebote (Nasdaq +5,5 %) con Anthropic disparada antes de entrar en el Nasdaq-100; el Ibex recupera los 19.000 puntos.",
+    "UGT alerta de que el alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio; en Barcelona supera el 100 %."
   ],
   "ukio_takeaways": [
-    "Compradores: las hipotecas firmadas caen casi un 20 % y el Euríbor sube por cuarto día; quien no necesita financiación tiene hoy más poder de negociación.",
-    "Vendedores en Barcelona: menos compradores con hipoteca significa más peso del comprador inversor o con ahorros; conviene ajustar expectativas de plazo, no tanto de precio.",
-    "Inversores y fondos: la inversión inmobiliaria crece un 16,8 % en 2026 y las consultoras calculan un déficit de 800.000 viviendas; el residencial espera la seguridad jurídica del nuevo Gobierno."
+    "Compradores: el alquiler en Barcelona supera el sueldo medio de muchos trabajadores, lo que mantiene la presión para comprar entre quienes pueden financiarse.",
+    "Vendedores en Barcelona: el regreso de los hoteles a Ciutat Vella y la compra de las Torres Sarrià confirman el interés institucional por la ciudad; los activos céntricos ganan atractivo.",
+    "Inversores y fondos: CriteriaCaixa ya supera los 500 millones en oficinas en Barcelona; el capital local de gran tamaño compra mientras los fondos internacionales esperan al nuevo Gobierno."
   ],
   "today": [
     {
-      "time": "04:00",
-      "event": "El Banco de Japón sube los tipos al 1,5 %",
-      "why": "Máximo en 31 años."
+      "time": "Fin de semana",
+      "event": "Mercados cerrados (solo cotizan las criptomonedas)",
+      "why": "Los datos de bolsa son los cierres del viernes."
     },
     {
-      "time": "10:00",
-      "event": "El Banco de España actualiza sus previsiones",
-      "why": "PIB del 2,6 % en 2026 e inflación del 3,6 %."
+      "time": "Lunes 21",
+      "event": "Posible anuncio del reparto de las Mesas del Congreso y el Senado",
+      "why": "PP y Vox lo cierran antes del 23 de diciembre."
     },
     {
-      "time": "Todo el día",
-      "event": "Cuádruple hora bruja (vencimiento de derivados)",
-      "why": "Último gran vencimiento del año; más volatilidad."
+      "time": "Miércoles 23",
+      "event": "Constitución de las Cortes y pleno de Barcelona sobre el hotel en Ciutat Vella",
+      "why": "Arranca la legislatura."
     }
   ],
   "markets": {
-    "asof": "Ibex: 13:15 del 18/12 · DAX y Euro Stoxx 50: media sesión del 18/12 (nivel calculado con el % sobre el cierre del 17/12) · CAC: apertura del 18/12 · FTSE: cierre del 17/12 · Wall Street: mediodía del 18/12 · Nikkei: cierre del 18/12 · Brent, oro, EUR/USD y bono de EE. UU.: media sesión del 18/12 · DXY: 11/12 · Cripto: 18/12 (las fuentes difieren)",
+    "asof": "Bolsas europeas y Wall Street: cierre del viernes 18/12 · Nikkei: cierre del 18/12 · Brent y oro: cierre del 18/12 · EUR/USD: media sesión del 18/12 (las fuentes del cierre no coinciden) · Bono de EE. UU.: 18/12 · DXY: 11/12 · Cripto: sábado 19/12 por la mañana · Euríbor: 18/12; bono español y prima: 18/12 intradía (no se publican en fin de semana)",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 18945.7,
-        "change_pct": 0.57,
+        "value": 19003.5,
+        "change_pct": 0.88,
         "history": [
-          20020.1,
           19946.6,
           19849.7,
           19475.1,
@@ -70,16 +69,17 @@
           18911.2,
           18614.9,
           18850,
-          18945.7
+          18945.7,
+          19003.5
         ],
-        "why": "Sube un 0,6 % y vuelve a los 18.900 puntos con Grifols, Acerinox y Aena, en una sesión de vencimiento de derivados (cuádruple hora bruja), y lidera las subidas en Europa."
+        "why": "Cerró el viernes con una subida del 0,9 % y recuperó los 19.000 puntos, pero perdió un 0,2 % en la semana; gana un 9,8 % en el año."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7221.59,
-        "change_pct": 0.35,
+        "value": 7301.33,
+        "change_pct": 1.46,
         "history": [
           7416.59,
           7340.53,
@@ -108,16 +108,17 @@
           7011,
           6922,
           7055.47,
-          7221.59
+          7221.59,
+          7301.33
         ],
-        "why": "Sube ligeramente tras disparar un 3,2 % el jueves; está a un 2 % de cerrar el mes en positivo."
+        "why": "Sube un 1,5 % el viernes y un 3,3 % en la semana; queda a un 6,6 % de su máximo tras haber caído casi un 12 %."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24455.84,
-        "change_pct": 0.15,
+        "value": 24888.18,
+        "change_pct": 1.92,
         "history": [
           24509.76,
           24328.38,
@@ -146,16 +147,17 @@
           23513,
           23309,
           23881.12,
-          24455.84
+          24455.84,
+          24888.18
         ],
-        "why": "Casi plano: Micron cae cerca de un 6-8 % pese a ingresos récord, porque su previsión decepciona, y frena el rebote tecnológico tras el +4,1 % del jueves."
+        "why": "Sube un 1,9 % el viernes y un 5,5 % en la semana, impulsado por Nvidia y por Anthropic, que se dispara un 12,8 % antes de entrar en el Nasdaq-100."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 49342.82,
-        "change_pct": 0.75,
+        "value": 49574.63,
+        "change_pct": 1.23,
         "history": [
           51608.17,
           50759.42,
@@ -183,16 +185,17 @@
           48498,
           47661,
           48230.27,
-          49342.82
+          49342.82,
+          49574.63
         ],
-        "why": "Sube un 0,8 % tras ganar más de 1.000 puntos el jueves (+2,2 %), su mejor día en semanas."
+        "why": "Gana 600 puntos el viernes y cierra la semana con una subida de alrededor del 1 %."
       },
       {
         "id": "dax",
         "label": "DAX",
         "region": "Alemania",
-        "value": 25269.2,
-        "change_pct": 0.39,
+        "value": 25479,
+        "change_pct": 1.21,
         "history": [
           26403.64,
           26074.04,
@@ -219,16 +222,17 @@
           25388.25,
           25299.88,
           24954.67,
-          25269.2
+          25269.2,
+          25479
         ],
-        "why": "Sube un 0,4 % a media sesión tras el rebote del jueves (+1,4 %) por la tecnología y la banca."
+        "why": "Cerró el viernes con una subida del 1,2 % y encadenó dos días de rebote tras el BCE."
       },
       {
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8071,
-        "change_pct": null,
+        "value": 8154,
+        "change_pct": 0.99,
         "history": [
           8313.71,
           8228.0,
@@ -255,16 +259,17 @@
           8202.38,
           8124,
           8048.44,
-          8071
+          8071,
+          8154
         ],
-        "why": "Abre plano, tras subir el jueves con la banca después de las decisiones del BCE y del Banco de Inglaterra."
+        "why": "Cerró el viernes con una subida del 1 %."
       },
       {
         "id": "ftse",
         "label": "FTSE 100",
         "region": "Reino Unido",
-        "value": 10596,
-        "change_pct": 0.95,
+        "value": 10685,
+        "change_pct": 0.84,
         "history": [
           10811.77,
           10551.0,
@@ -282,16 +287,17 @@
           10976.26,
           10994.7,
           10744.62,
-          10596
+          10596,
+          10685
         ],
-        "why": "Cerró el jueves con una subida del 0,95 % después de que el Banco de Inglaterra mantuviera los tipos en el 4 %."
+        "why": "Cerró el viernes con una subida del 0,8 % después de que el Banco de Inglaterra mantuviera los tipos."
       },
       {
         "id": "stoxx50",
         "label": "Euro Stoxx 50",
         "region": "Eurozona",
-        "value": 6073.6,
-        "change_pct": 0.39,
+        "value": 6119,
+        "change_pct": 1.12,
         "history": [
           6295.0,
           6212.11,
@@ -315,9 +321,10 @@
           6089.45,
           6058.2,
           6008.3,
-          6073.6
+          6073.6,
+          6119
         ],
-        "why": "Sube un 0,4 % a media sesión y se mantiene por encima de los 6.000 puntos tras el rebote del jueves (+1,7 %)."
+        "why": "Cerró el viernes con una subida del 1,1 %, en máximos de diez días."
       },
       {
         "id": "nikkei",
@@ -353,7 +360,7 @@
           59765.96,
           60482.35
         ],
-        "why": "Sube un 1,2 % y recupera los 60.000 puntos pese a que el Banco de Japón sube los tipos al 1,5 %, máximo en 31 años; gana un 5 % en la semana."
+        "why": "Cerró el viernes con una subida del 1,2 % pese a la subida de tipos del Banco de Japón; ganó un 5 % en la semana."
       }
     ],
     "fx_commodities": [
@@ -393,10 +400,10 @@
         "id": "brent",
         "label": "Brent",
         "unit": "$",
-        "value": 88.86,
+        "value": 89.35,
         "decimals": 2,
-        "change_pct": null,
-        "note": "Contrato de febrero",
+        "change_pct": -0.36,
+        "note": "Contrato de febrero · cierre 18/12",
         "history": [
           95.4,
           91.82,
@@ -422,18 +429,19 @@
           83.77,
           83.8,
           87.79,
-          88.86
+          88.86,
+          89.35
         ],
-        "why": "Sigue subiendo, cerca de los 89 $, por los ataques a petroleros en Irak."
+        "why": "Se mantiene cerca de los 90 $ por los ataques a petroleros y las restricciones de paso en Ormuz."
       },
       {
         "id": "gold",
         "label": "Oro",
         "unit": "$/oz",
-        "value": 3659,
+        "value": 3673.85,
         "decimals": 0,
-        "change_pct": -2.01,
-        "note": "18/12",
+        "change_pct": -0.57,
+        "note": "Cierre 18/12",
         "history": [
           3874,
           3888.1,
@@ -451,9 +459,10 @@
           3722.36,
           3706.23,
           3700,
-          3659
+          3659,
+          3673.85
         ],
-        "why": "Cae un 2 % por la subida de los rendimientos de los bonos y del dólar; encadena su segunda semana de pérdidas."
+        "why": "Cede un 0,6 % y cierra la segunda semana seguida con pérdidas, por la fortaleza del dólar y los rendimientos de los bonos."
       },
       {
         "id": "dxy",
@@ -527,11 +536,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 44467,
-        "chg_24h": null,
-        "chg_7d": -4.6,
+        "usd": 47264.6,
+        "chg_24h": 7.0,
+        "chg_7d": -0.8,
         "history": [
-          63519,
           61497,
           57460,
           60898,
@@ -560,19 +568,19 @@
           45861,
           43037,
           45174,
-          44467
+          44467,
+          47264.6
         ],
-        "why": "Vuelve a caer por debajo de los 45.000 $ con la subida de los rendimientos de los bonos."
+        "why": "Rebota un 7 %, por encima de los 47.000 $, tras caer el viernes hacia los 44.000 $; el sentimiento sigue en «miedo extremo»."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1420.33,
-        "chg_24h": null,
-        "chg_7d": -0.2,
+        "usd": 1562.35,
+        "chg_24h": 10.2,
+        "chg_7d": 7.1,
         "history": [
-          1805.2,
           1803.44,
           1730.91,
           1619.88,
@@ -601,19 +609,19 @@
           1397.12,
           1320.31,
           1427.96,
-          1420.33
+          1420.33,
+          1562.35
         ],
-        "why": "Estable en torno a 1.420 $."
+        "why": "Se dispara un 10 %, hasta los 1.560 $, liderando el rebote del fin de semana."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.7616,
+        "usd": 0.7967,
         "chg_24h": null,
-        "chg_7d": -2.4,
+        "chg_7d": 2.1,
         "history": [
-          0.8952,
           0.96,
           0.9555,
           0.98,
@@ -642,17 +650,18 @@
           0.7547,
           0.7257,
           0.76,
-          0.7616
+          0.7616,
+          0.7967
         ],
-        "why": "Se mantiene en torno a 0,76 $."
+        "why": "Sube hasta cerca de los 0,80 $ con el rebote del mercado."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.1252,
+        "usd": 0.1346,
         "chg_24h": null,
-        "chg_7d": -4.9,
+        "chg_7d": 3.9,
         "history": [
           0.1643,
           0.1634,
@@ -671,9 +680,10 @@
           0.1235,
           0.1222,
           0.1263,
-          0.1252
+          0.1252,
+          0.1346
         ],
-        "why": "Cede ligeramente tras su rebote del jueves."
+        "why": "Rebota hasta los 0,135 $."
       }
     ]
   },
@@ -968,13 +978,31 @@
   "news": {
     "politica": [
       {
+        "title": "PP y Vox ultiman el reparto de las Mesas del Congreso y el Senado sin ceder las presidencias",
+        "summary": "El anuncio podría llegar el lunes; el pacto programático (95 % cerrado, según el PP) podría ir más allá del 23 de diciembre.",
+        "impact": "Alto",
+        "source": "El Debate",
+        "url": "https://www.eldebate.com/espana/20261219/pp-vox-apuran-ultimos-dias-pactar-primeros-nombres-quienes-presidiran-congreso-senado_493241.html",
+        "time": "19/12",
+        "new": true
+      },
+      {
+        "title": "Abascal no decidirá si Vox entra en el Gobierno hasta que el pacto recoja sus mínimos",
+        "summary": "Vox insiste en que el contenido prevalece sobre el calendario.",
+        "impact": "Alto",
+        "source": "The Objective",
+        "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/",
+        "time": "19/12",
+        "new": true
+      },
+      {
         "title": "PP y Vox se muestran optimistas y apuntan a la constitución de las Cortes como primer acuerdo",
         "summary": "Vox supedita su entrada en el Gobierno a que el pacto recoja todos sus mínimos.",
         "impact": "Alto",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La secretaria de Estado de Seguridad, Aina Calvo, declara como imputada por la entrada de migrantes en Ceuta",
@@ -983,7 +1011,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Puigdemont asiste al pleno del Parlament por primera vez en nueve años",
@@ -992,24 +1020,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
-      },
-      {
-        "title": "Primera reunión presencial del traspaso de poderes entre el Gobierno en funciones, el PP y Vox",
-        "summary": "Se celebra en paralelo a las negociaciones entre Feijóo y Abascal para el acuerdo programático.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026-1330-horas/",
-        "time": "17/12",
-        "new": false
-      },
-      {
-        "title": "La UDEF entra en la sede de Vox por una investigación de la Fiscalía Europea",
-        "summary": "Investiga tres contratos de asesores; Vox habla de «persecución» y el PSOE de algo «desolador».",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026-1330-horas/",
-        "time": "17/12",
         "new": false
       }
     ],
@@ -1021,7 +1031,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La firma de hipotecas cae casi un 20 % en octubre, su mayor descenso desde mayo de 2024",
@@ -1030,7 +1040,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Gobierno aprueba subir las pensiones un 3,5 % en 2027 y hasta un 14,2 % las mínimas",
@@ -1062,13 +1072,31 @@
     ],
     "sociedad": [
       {
+        "title": "La Fiscalía se querella contra el FC Barcelona por un presunto fraude fiscal de 2,7 millones",
+        "summary": "Es la última polémica judicial del club.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+        "time": "19/12",
+        "new": true
+      },
+      {
+        "title": "2026, año de incendios récord: más de 300.000 hectáreas quemadas",
+        "summary": "Destacan el fuego de Niebla (Huelva), el mayor registrado en España, y la tragedia de Los Gallardos (Almería).",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+        "time": "19/12",
+        "new": true
+      },
+      {
         "title": "La DGT prevé 23,9 millones de desplazamientos por carretera en Navidad",
         "summary": "El operativo especial se extiende hasta el 6 de enero.",
         "impact": "Medio",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Hacienda se quedará 72.000 euros de cada décimo del Gordo",
@@ -1077,7 +1105,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Incautados 51 kilos de heroína en Barcelona, la mayor aprehensión del año en España",
@@ -1086,24 +1114,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
-      },
-      {
-        "title": "Renfe, Ouigo e iryo vuelven a circular entre Madrid y Andalucía 50 días después del accidente de Urda",
-        "summary": "El accidente de Toledo causó 69 muertos.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026-1330-horas/",
-        "time": "17/12",
-        "new": false
-      },
-      {
-        "title": "La jueza del caso de la muerte de Isak Andic interroga como testigo a José Creuheras",
-        "summary": "El presidente de Planeta es albacea del fundador de Mango.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026-1330-horas/",
-        "time": "17/12",
         "new": false
       }
     ],
@@ -1115,7 +1125,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/18/temas-del-dia-de-efe-internacional-del-viernes-18-de-diciembre-de-2026-1200-gmt/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El petróleo sube por segundo día tras los ataques con drones a petroleros en Irak",
@@ -1162,7 +1172,7 @@
         "source": "EFE (vía Yahoo Noticias)",
         "url": "https://es-us.noticias.yahoo.com/banco-jap%C3%B3n-sube-tipos-inter%C3%A9s-101427222.html",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El BCE sube los tipos al 2,75 % y retrasa a 2029 el objetivo de inflación",
@@ -1203,13 +1213,31 @@
     ],
     "mercados": [
       {
+        "title": "Anthropic se dispara un 12,8 % antes de entrar en el Nasdaq-100 y supera los dos billones de capitalización",
+        "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 5,5 % y el S&P 500 un 3,3 %.",
+        "impact": "Alto",
+        "source": "EFE (vía El Informador)",
+        "url": "https://www.informador.mx/economia/wall-street-cierra-en-verde-anthropic-y-nvidia-impulsan-avance-semanal-del-nasdaq-20261218-0175.html",
+        "time": "18/12",
+        "new": true
+      },
+      {
+        "title": "El Ibex recupera los 19.000 puntos, pero cierra la semana con una caída del 0,2 %",
+        "summary": "Gana un 9,8 % en el año, aunque sigue lejos de los máximos de agosto.",
+        "impact": "Medio",
+        "source": "Europa Press (vía Diario Siglo XXI)",
+        "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261218180539/ibex-35-cierra-semana-plano-19000-puntos-02-crudo-90-dolares-barril",
+        "time": "18/12",
+        "new": true
+      },
+      {
         "title": "Micron cae cerca de un 8 % pese a ingresos récord y frena el rebote del Nasdaq",
         "summary": "Su previsión decepciona a los más optimistas tras un jueves de fuertes subidas en Wall Street.",
         "impact": "Medio",
         "source": "Bolsamanía",
         "url": "https://www.bolsamania.com/noticias/mercados/wall-street-viernes-18-diciembre-nasdaq-sufrir-presionado-micron--24481117.html",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex vuelve a los 18.900 puntos y lidera Europa en la cuádruple hora bruja",
@@ -1218,7 +1246,7 @@
         "source": "Capital",
         "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-recupera-los-18-900-puntos-y-sube-un-0-41-a-media-sesion/243365",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex rebota y recupera los 18.800 puntos tras el BCE",
@@ -1228,27 +1256,18 @@
         "url": "https://www.bolsamania.com/noticias/cronica-ibex/17-diciembre-2026-subida-bce-sorpresa-boe--24474483.html",
         "time": "17/12",
         "new": false
-      },
-      {
-        "title": "Wall Street sube con fuerza por el rebote de los chips antes de los resultados de Micron",
-        "summary": "El Nasdaq gana cerca de un 2 % y el S&P 500 un 1,2 %, su mejor sesión en casi tres semanas.",
-        "impact": "Medio",
-        "source": "El Tiempo Latino",
-        "url": "https://eltiempolatino.com/2026/12/17/mercados/dow-jones-abre-con-mas-de-300-puntos-de-alza-por-el-rally-de-los-chips-s-p-500-gana-mas-de-1-y-nasdaq-sube-cerca-de-2/",
-        "time": "17/12",
-        "new": false
-      },
-      {
-        "title": "El petróleo sube por segundo día tras los ataques con drones a petroleros en Irak",
-        "summary": "El Brent ronda los 88 $; uno de los buques se incendió cerca de Basora.",
-        "impact": "Alto",
-        "source": "Euronews",
-        "url": "https://es.euronews.com/2026/12/17/los-precios-del-petroleo-suben-por-segundo-dia-por-ataques-a-petroleros",
-        "time": "17/12",
-        "new": false
       }
     ],
     "cripto": [
+      {
+        "title": "Las criptomonedas rebotan el sábado: ether sube un 10 % y bitcoin un 7 %",
+        "summary": "Bitcoin vuelve a los 47.000 $, aunque el sentimiento sigue en «miedo extremo».",
+        "impact": "Medio",
+        "source": "CoinDesk (vía The Company Chronicle)",
+        "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-19-2026",
+        "time": "19/12",
+        "new": true
+      },
       {
         "title": "Los ETF de bitcoin captan 571 millones de dólares en la semana pese al desplome",
         "summary": "Bitcoin se mantiene cerca de 47.700 $, con el sentimiento en «miedo extremo».",
@@ -1284,15 +1303,6 @@
         "url": "https://criptonoticias.com/mercados/bitcoin-cae-a-usd-41-000-desata-liquidaciones",
         "time": "05/12",
         "new": false
-      },
-      {
-        "title": "Bitcoin toca los 50.000 dólares, mínimos de dos años",
-        "summary": "El índice de miedo y codicia cae a 6 y los ETF pierden 716 millones en un día.",
-        "impact": "Alto",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/tecno/2026/12/04/como-funciona-el-mercado-de-criptomonedas-y-cual-es-su-valor-este-viernes-4-de-diciembre/",
-        "time": "04/12",
-        "new": false
       }
     ],
     "inmo_espana": [
@@ -1303,7 +1313,7 @@
         "source": "idealista/news",
         "url": "https://idealista.com/news/inmobiliario/vivienda/2026/12/18/929644-la-inversion-inmobiliaria-en-espana-aumenta-un-16-8-en-2026-hasta-los-19-118",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La vivienda usada marca un nuevo máximo: 2.981 €/m² tras subir un 10,4 % en un año",
@@ -1371,6 +1381,33 @@
     ],
     "inmo_bcn": [
       {
+        "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
+        "summary": "Se las compra a la gestora alemana Deka; es una de las mayores operaciones de oficinas del año en la ciudad.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/oficinas/2026/12/19/929898-criteriacaixa-compra-las-torres-sarria-por-120-millones-y-supera-los-500-millones",
+        "time": "19/12",
+        "new": true
+      },
+      {
+        "title": "Barcelona aprueba el primer hotel nuevo en Ciutat Vella desde el veto de 2017",
+        "summary": "El pleno municipal debe dar el visto bueno definitivo el 23 de diciembre.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/19/929899-barcelona-da-luz-verde-al-primer-nuevo-hotel-en-ciutat-vella-desde-el-veto-de-colau",
+        "time": "19/12",
+        "new": true
+      },
+      {
+        "title": "El alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio",
+        "summary": "En Barcelona, un piso de 60 m² equivale al 106 % del salario neto de un trabajador medio del comercio, según UGT.",
+        "impact": "Alto",
+        "source": "El País (vía Que.es)",
+        "url": "https://www.que.es/2026/12/19/precio-alquiler-40-sueldo-convenio/",
+        "time": "19/12",
+        "new": true
+      },
+      {
         "title": "La vivienda usada marca un nuevo máximo: 2.981 €/m² tras subir un 10,4 % en un año",
         "summary": "Barcelona (1.150 €/mes) y Madrid (1.200 €/mes) lideran las rentas medias del alquiler.",
         "impact": "Alto",
@@ -1414,36 +1451,27 @@
         "url": "https://brainsre.news/inversion-sector-living-espana-crecera-18-2026/",
         "time": "02/12",
         "new": false
-      },
-      {
-        "title": "Barcelona multa con 580.000 € a Vandor por incumplir el 30 % de VPO",
-        "summary": "Es la sanción por no reservar vivienda protegida en un edificio rehabilitado.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927779-barcelona-multa-con-mas-de-medio-millon-de-euros-a-vandor-por-incumplir-el-30-de",
-        "time": "04/12",
-        "new": false
-      },
-      {
-        "title": "NEPI Rockcastle negocia comprar Diagonal Mar por 490 millones",
-        "summary": "DWS elige su oferta en exclusiva; el precio es 5 millones menor que el que pagó en 2016 y la operación podría cerrarse en el primer semestre de 2027.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927355-nepi-negocia-la-compra-de-diagonal-mar-por-490-millones-cinco-menos-de-lo-que-pago",
-        "time": "02/12",
-        "new": false
-      },
-      {
-        "title": "Sant Boi: doce personas en un piso de alquiler, cuatro muertos",
-        "summary": "El incendio mortal vuelve a poner el foco en la sobreocupación por la falta de vivienda asequible en el área de Barcelona.",
-        "impact": "Alto",
-        "source": "Metrópoli Abierta",
-        "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/doce-personas-vivian-piso-incendio-mortal-sant-boi-vivienda-alquiler-sobreocupada/1003742816991_0.html",
-        "time": "02/12",
-        "new": false
       }
     ],
     "regulacion": [
+      {
+        "title": "Barcelona aprueba el primer hotel nuevo en Ciutat Vella desde el veto de 2017",
+        "summary": "El pleno municipal debe dar el visto bueno definitivo el 23 de diciembre.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/19/929899-barcelona-da-luz-verde-al-primer-nuevo-hotel-en-ciutat-vella-desde-el-veto-de-colau",
+        "time": "19/12",
+        "new": true
+      },
+      {
+        "title": "Stop Desahucios pide al futuro Gobierno de PP y Vox que no derogue el 'Decreto Maricarmen'",
+        "summary": "La plataforma reclama mantener la protección a inquilinos vulnerables.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+        "time": "19/12",
+        "new": true
+      },
       {
         "title": "El alquiler cae un 10,4 % en Santiago tras sus primeros meses como zona tensionada",
         "summary": "Según el Observatorio Galego de Vivenda, en los contratos nuevos firmados entre agosto y octubre.",
@@ -1497,24 +1525,6 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927779-barcelona-multa-con-mas-de-medio-millon-de-euros-a-vandor-por-incumplir-el-30-de",
         "time": "04/12",
         "new": false
-      },
-      {
-        "title": "Qué hará en vivienda el nuevo Gobierno de PP y Vox",
-        "summary": "Derogación de la Ley de Vivienda, nueva Ley del Suelo, IVA del 4 % para jóvenes, avales del 100 % y una ley contra la okupación en los primeros 100 días.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/30/926819-las-medidas-en-vivienda-del-nuevo-gobierno-de-pp-y-vox-para-los-proximos-cuatro",
-        "time": "30/11",
-        "new": false
-      },
-      {
-        "title": "Las diez propuestas de Vox en vivienda",
-        "summary": "IVA del 0 % en la primera casa, más impuestos a los fondos y desalojo de okupas en 24 horas; serán parte de la negociación con el PP.",
-        "impact": "Alto",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14032299/11/26/las-diez-propuestas-de-vox-en-vivienda-eliminar-el-iva-de-la-primera-casa-gravar-a-los-fondos-y-desalojar-a-los-okupas-en-24-horas.html",
-        "time": "30/11",
-        "new": false
       }
     ],
     "hipotecas": [
@@ -1525,7 +1535,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La subida del BCE encarece las hipotecas y presiona la demanda de vivienda",
@@ -1566,13 +1576,22 @@
     ],
     "inversion": [
       {
+        "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
+        "summary": "Se las compra a la gestora alemana Deka; es una de las mayores operaciones de oficinas del año en la ciudad.",
+        "impact": "Alto",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/oficinas/2026/12/19/929898-criteriacaixa-compra-las-torres-sarria-por-120-millones-y-supera-los-500-millones",
+        "time": "19/12",
+        "new": true
+      },
+      {
         "title": "La inversión inmobiliaria en España crece un 16,8 % en 2026, hasta 19.118 millones (ACI)",
         "summary": "Las consultoras estiman un déficit de 800.000 viviendas y piden seguridad jurídica tras los decretos y las elecciones.",
         "impact": "Alto",
         "source": "idealista/news",
         "url": "https://idealista.com/news/inmobiliario/vivienda/2026/12/18/929644-la-inversion-inmobiliaria-en-espana-aumenta-un-16-8-en-2026-hasta-los-19-118",
         "time": "18/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Gobierno vasco compra 510 viviendas a Testa Residencial (Blackstone)",
@@ -1626,15 +1645,6 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/inversion-sector-living-espana-crecera-18-2026/",
         "time": "02/12",
-        "new": false
-      },
-      {
-        "title": "Grupo Ibosa se adjudica las dos primeras parcelas de vivienda libre de Madrid Nuevo Norte",
-        "summary": "Paga 92,2 millones para unas 200 viviendas en Las Tablas.",
-        "impact": "Medio",
-        "source": "Brains Real Estate News",
-        "url": "https://brainsre.news/grupo-ibosa-dos-parcelas-vivienda-madrid-nuevo-norte/",
-        "time": "04/12",
         "new": false
       }
     ],
@@ -1696,6 +1706,24 @@
     ],
     "alquiler": [
       {
+        "title": "El alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio",
+        "summary": "En Barcelona, un piso de 60 m² equivale al 106 % del salario neto de un trabajador medio del comercio, según UGT.",
+        "impact": "Alto",
+        "source": "El País (vía Que.es)",
+        "url": "https://www.que.es/2026/12/19/precio-alquiler-40-sueldo-convenio/",
+        "time": "19/12",
+        "new": true
+      },
+      {
+        "title": "Stop Desahucios pide al futuro Gobierno de PP y Vox que no derogue el 'Decreto Maricarmen'",
+        "summary": "La plataforma reclama mantener la protección a inquilinos vulnerables.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+        "time": "19/12",
+        "new": true
+      },
+      {
         "title": "La vivienda usada marca un nuevo máximo: 2.981 €/m² tras subir un 10,4 % en un año",
         "summary": "Barcelona (1.150 €/mes) y Madrid (1.200 €/mes) lideran las rentas medias del alquiler.",
         "impact": "Alto",
@@ -1720,24 +1748,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/14/temas-del-dia-de-efe-espana-del-lunes-14-de-diciembre-de-2026-1350-horas/",
         "time": "14/12",
-        "new": false
-      },
-      {
-        "title": "El alquiler cae un 10,4 % en Santiago tras sus primeros meses como zona tensionada",
-        "summary": "Según el Observatorio Galego de Vivenda, en los contratos nuevos firmados entre agosto y octubre.",
-        "impact": "Alto",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035696/12/26/el-precio-del-alquiler-cae-un-104-en-santiago-tras-sus-primeros-meses-como-zona-tensionada.html",
-        "time": "11/12",
-        "new": false
-      },
-      {
-        "title": "El alquiler sube un 9,5 % en un año, hasta 14,94 €/m² al mes",
-        "summary": "Es el dato del tercer trimestre que recoge el resumen semanal de Brains.",
-        "impact": "Alto",
-        "source": "Brains Real Estate News",
-        "url": "https://brainsre.news/resumen-semanal-inmobiliario-real-estate-espana/",
-        "time": "11/12",
         "new": false
       }
     ],
@@ -1791,13 +1801,31 @@
     "hoy": {
       "politica": [
         {
+          "title": "PP y Vox ultiman el reparto de las Mesas del Congreso y el Senado sin ceder las presidencias",
+          "summary": "El anuncio podría llegar el lunes; el pacto programático (95 % cerrado, según el PP) podría ir más allá del 23 de diciembre.",
+          "impact": "Alto",
+          "source": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261219/pp-vox-apuran-ultimos-dias-pactar-primeros-nombres-quienes-presidiran-congreso-senado_493241.html",
+          "time": "19/12",
+          "new": true
+        },
+        {
+          "title": "Abascal no decidirá si Vox entra en el Gobierno hasta que el pacto recoja sus mínimos",
+          "summary": "Vox insiste en que el contenido prevalece sobre el calendario.",
+          "impact": "Alto",
+          "source": "The Objective",
+          "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/",
+          "time": "19/12",
+          "new": true
+        },
+        {
           "title": "PP y Vox se muestran optimistas y apuntan a la constitución de las Cortes como primer acuerdo",
           "summary": "Vox supedita su entrada en el Gobierno a que el pacto recoja todos sus mínimos.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
           "time": "18/12",
-          "new": true
+          "new": false
         },
         {
           "title": "La secretaria de Estado de Seguridad, Aina Calvo, declara como imputada por la entrada de migrantes en Ceuta",
@@ -1806,37 +1834,46 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
           "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "La UDEF entra en la sede de Vox por una investigación de la Fiscalía Europea",
-          "summary": "Investiga tres contratos de asesores; Vox habla de «persecución» y el PSOE de algo «desolador».",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026-1330-horas/",
-          "time": "17/12",
           "new": false
         },
         {
-          "title": "Puigdemont asiste al pleno del Parlament por primera vez en nueve años",
-          "summary": "Su regreso marca la agenda política catalana.",
+          "title": "El secretario de Estado de Memoria Democrática entrega en Bilbao los restos de dos víctimas exhumadas de Cuelgamuros",
+          "summary": "Las familias reciben los restos de víctimas de la Guerra Civil.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "Feijóo guarda silencio sobre la investigación a Vox en plena negociación de la investidura",
-          "summary": "El PP sostiene que la investigación debe seguir su curso.",
-          "impact": "Medio",
-          "source": "Público",
-          "url": "https://publico.es/politica/feijoo-calla-investigacion-corrupcion-vox-plenas-negociaciones-investidura.html",
-          "time": "18/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+          "time": "19/12",
           "new": true
         }
       ],
       "economia": [
+        {
+          "title": "Anthropic se dispara un 12,8 % antes de entrar en el Nasdaq-100 y supera los dos billones de capitalización",
+          "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 5,5 % y el S&P 500 un 3,3 %.",
+          "impact": "Alto",
+          "source": "EFE (vía El Informador)",
+          "url": "https://www.informador.mx/economia/wall-street-cierra-en-verde-anthropic-y-nvidia-impulsan-avance-semanal-del-nasdaq-20261218-0175.html",
+          "time": "18/12",
+          "new": true
+        },
+        {
+          "title": "El Ibex recupera los 19.000 puntos, pero cierra la semana con una caída del 0,2 %",
+          "summary": "Gana un 9,8 % en el año, aunque sigue lejos de los máximos de agosto.",
+          "impact": "Medio",
+          "source": "Europa Press (vía Diario Siglo XXI)",
+          "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261218180539/ibex-35-cierra-semana-plano-19000-puntos-02-crudo-90-dolares-barril",
+          "time": "18/12",
+          "new": true
+        },
+        {
+          "title": "Las criptomonedas rebotan el sábado: ether sube un 10 % y bitcoin un 7 %",
+          "summary": "Bitcoin vuelve a los 47.000 $, aunque el sentimiento sigue en «miedo extremo».",
+          "impact": "Medio",
+          "source": "CoinDesk (vía The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-19-2026",
+          "time": "19/12",
+          "new": true
+        },
         {
           "title": "El Banco de España mantiene el crecimiento de 2026 en el 2,6 % y rebaja la inflación al 3,6 %",
           "summary": "Prevé un freno suave en 2027; la deuda pública baja al 98,9 % del PIB en octubre.",
@@ -1844,7 +1881,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
           "time": "18/12",
-          "new": true
+          "new": false
         },
         {
           "title": "La firma de hipotecas cae casi un 20 % en octubre, su mayor descenso desde mayo de 2024",
@@ -1853,37 +1890,37 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
           "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "El Banco de Japón sube los tipos al 1,5 %, máximo en 31 años",
-          "summary": "Es su tercera subida en menos de un año; el Nikkei sube igualmente un 1,2 %.",
-          "impact": "Alto",
-          "source": "EFE (vía Yahoo Noticias)",
-          "url": "https://es-us.noticias.yahoo.com/banco-jap%C3%B3n-sube-tipos-inter%C3%A9s-101427222.html",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "Micron cae cerca de un 8 % pese a ingresos récord y frena el rebote del Nasdaq",
-          "summary": "Su previsión decepciona a los más optimistas tras un jueves de fuertes subidas en Wall Street.",
-          "impact": "Medio",
-          "source": "Bolsamanía",
-          "url": "https://www.bolsamania.com/noticias/mercados/wall-street-viernes-18-diciembre-nasdaq-sufrir-presionado-micron--24481117.html",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "El Ibex vuelve a los 18.900 puntos y lidera Europa en la cuádruple hora bruja",
-          "summary": "Grifols, Acerinox y Aena tiran del índice.",
-          "impact": "Medio",
-          "source": "Capital",
-          "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-recupera-los-18-900-puntos-y-sube-un-0-41-a-media-sesion/243365",
-          "time": "18/12",
-          "new": true
+          "new": false
         }
       ],
       "sociedad": [
+        {
+          "title": "La Fiscalía se querella contra el FC Barcelona por un presunto fraude fiscal de 2,7 millones",
+          "summary": "Es la última polémica judicial del club.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+          "time": "19/12",
+          "new": true
+        },
+        {
+          "title": "2026, año de incendios récord: más de 300.000 hectáreas quemadas",
+          "summary": "Destacan el fuego de Niebla (Huelva), el mayor registrado en España, y la tragedia de Los Gallardos (Almería).",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+          "time": "19/12",
+          "new": true
+        },
+        {
+          "title": "Dos jóvenes mueren en un accidente de tráfico en Mallorca",
+          "summary": "Otras tres personas resultaron heridas.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+          "time": "19/12",
+          "new": true
+        },
         {
           "title": "La DGT prevé 23,9 millones de desplazamientos por carretera en Navidad",
           "summary": "El operativo especial se extiende hasta el 6 de enero.",
@@ -1891,46 +1928,55 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
           "time": "18/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "Hacienda se quedará 72.000 euros de cada décimo del Gordo",
-          "summary": "Los premios por encima de 40.000 euros tributan al 20 %.",
-          "impact": "Medio",
+          "title": "Rosana intenta reunir a más de 25.000 personas cantando su villancico en varias ciudades",
+          "summary": "La iniciativa se lanza desde Lanzarote.",
+          "impact": "Bajo",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "Incautados 51 kilos de heroína en Barcelona, la mayor aprehensión del año en España",
-          "summary": "Operación policial en la capital catalana.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "La Sagrada Familia acoge un concierto por el centenario de la muerte de Gaudí",
-          "summary": "Arranca el año del centenario.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "Al menos 14 migrantes mueren al encallar una barcaza en Lampedusa",
-          "summary": "Coincide con el Día Internacional del Migrante.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/18/temas-del-dia-de-efe-internacional-del-viernes-18-de-diciembre-de-2026-1200-gmt/",
-          "time": "18/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+          "time": "19/12",
           "new": true
         }
       ],
       "inmobiliario": [
+        {
+          "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
+          "summary": "Se las compra a la gestora alemana Deka; es una de las mayores operaciones de oficinas del año en la ciudad.",
+          "impact": "Alto",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/oficinas/2026/12/19/929898-criteriacaixa-compra-las-torres-sarria-por-120-millones-y-supera-los-500-millones",
+          "time": "19/12",
+          "new": true
+        },
+        {
+          "title": "Barcelona aprueba el primer hotel nuevo en Ciutat Vella desde el veto de 2017",
+          "summary": "El pleno municipal debe dar el visto bueno definitivo el 23 de diciembre.",
+          "impact": "Alto",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/19/929899-barcelona-da-luz-verde-al-primer-nuevo-hotel-en-ciutat-vella-desde-el-veto-de-colau",
+          "time": "19/12",
+          "new": true
+        },
+        {
+          "title": "El alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio",
+          "summary": "En Barcelona, un piso de 60 m² equivale al 106 % del salario neto de un trabajador medio del comercio, según UGT.",
+          "impact": "Alto",
+          "source": "El País (vía Que.es)",
+          "url": "https://www.que.es/2026/12/19/precio-alquiler-40-sueldo-convenio/",
+          "time": "19/12",
+          "new": true
+        },
+        {
+          "title": "Stop Desahucios pide al futuro Gobierno de PP y Vox que no derogue el 'Decreto Maricarmen'",
+          "summary": "La plataforma reclama mantener la protección a inquilinos vulnerables.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
+          "time": "19/12",
+          "new": true
+        },
         {
           "title": "La inversión inmobiliaria en España crece un 16,8 % en 2026, hasta 19.118 millones (ACI)",
           "summary": "Las consultoras estiman un déficit de 800.000 viviendas y piden seguridad jurídica tras los decretos y las elecciones.",
@@ -1938,42 +1984,6 @@
           "source": "idealista/news",
           "url": "https://idealista.com/news/inmobiliario/vivienda/2026/12/18/929644-la-inversion-inmobiliaria-en-espana-aumenta-un-16-8-en-2026-hasta-los-19-118",
           "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "La firma de hipotecas cae casi un 20 % en octubre, su mayor descenso desde mayo de 2024",
-          "summary": "Las inmobiliarias temen que la subida del BCE agrave la caída.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
-          "time": "18/12",
-          "new": true
-        },
-        {
-          "title": "La subida del BCE encarece las hipotecas y presiona la demanda de vivienda",
-          "summary": "Los expertos prevén que el Euríbor se mantenga por encima del 3 % y que se firmen menos hipotecas.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/17/929589-el-bce-sube-los-tipos-al-2-75-y-anade-presion-a-la-vivienda-menos-demanda-e",
-          "time": "17/12",
-          "new": false
-        },
-        {
-          "title": "La vivienda usada marca un nuevo máximo: 2.981 €/m² tras subir un 10,4 % en un año",
-          "summary": "Barcelona (1.150 €/mes) y Madrid (1.200 €/mes) lideran las rentas medias del alquiler.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda",
-          "time": "17/12",
-          "new": false
-        },
-        {
-          "title": "El suelo ya supone más del 50 % del coste de una vivienda, según Asprima",
-          "summary": "Hace unos años suponía el 20 %; es el principal freno a la vivienda asequible.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda",
-          "time": "17/12",
           "new": false
         }
       ]
@@ -2028,6 +2038,15 @@
       ],
       "economia": [
         {
+          "title": "Anthropic se dispara un 12,8 % antes de entrar en el Nasdaq-100 y supera los dos billones de capitalización",
+          "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 5,5 % y el S&P 500 un 3,3 %.",
+          "impact": "Alto",
+          "source": "EFE (vía El Informador)",
+          "url": "https://www.informador.mx/economia/wall-street-cierra-en-verde-anthropic-y-nvidia-impulsan-avance-semanal-del-nasdaq-20261218-0175.html",
+          "time": "18/12",
+          "new": false
+        },
+        {
           "title": "El Banco de España mantiene el crecimiento de 2026 en el 2,6 % y rebaja la inflación al 3,6 %",
           "summary": "Prevé un freno suave en 2027; la deuda pública baja al 98,9 % del PIB en octubre.",
           "impact": "Alto",
@@ -2061,15 +2080,6 @@
           "source": "elDiario.es",
           "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
           "time": "15/12",
-          "new": false
-        },
-        {
-          "title": "El Brent se hunde un 4,7 %, a mínimos desde agosto, por las señales de paz con Irán",
-          "summary": "El Congreso de EE. UU. limita las operaciones militares; el mercado retira la prima de riesgo geopolítico.",
-          "impact": "Alto",
-          "source": "Reuters (vía El Periódico de la Energía)",
-          "url": "https://elperiodicodelaenergia.com/el-petroleo-se-desploma-ante-un-mas-que-evidente-fin-de-la-guerra",
-          "time": "11/12",
           "new": false
         }
       ],
@@ -2122,6 +2132,15 @@
       ],
       "inmobiliario": [
         {
+          "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
+          "summary": "Se las compra a la gestora alemana Deka; es una de las mayores operaciones de oficinas del año en la ciudad.",
+          "impact": "Alto",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/oficinas/2026/12/19/929898-criteriacaixa-compra-las-torres-sarria-por-120-millones-y-supera-los-500-millones",
+          "time": "19/12",
+          "new": false
+        },
+        {
           "title": "La inversión inmobiliaria en España crece un 16,8 % en 2026, hasta 19.118 millones (ACI)",
           "summary": "Las consultoras estiman un déficit de 800.000 viviendas y piden seguridad jurídica tras los decretos y las elecciones.",
           "impact": "Alto",
@@ -2155,15 +2174,6 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/15/929184-las-ventas-de-viviendas-se-estabilizaran-en-2027-y-creceran-de-nuevo-en-2028-segun",
           "time": "15/12",
-          "new": false
-        },
-        {
-          "title": "Essendi (antigua filial de Accor) prepara la venta de 32 hoteles Ibis y Novotel en España por unos 550 millones",
-          "summary": "Doce son en propiedad y veinte en alquiler; la operación saldría a principios de 2027, tras la entrada de Blackstone.",
-          "impact": "Alto",
-          "source": "Cinco Días (vía El Cierre Digital)",
-          "url": "https://elcierredigital.com/economia/negocio-hotelero-ibis-novotel-espana-venta-32-establecimientos-operacion-millones",
-          "time": "14/12",
           "new": false
         }
       ]
@@ -2244,6 +2254,11 @@
   },
   "agenda": [
     {
+      "date": "Lun 21 dic",
+      "event": "Anuncio previsto del reparto de las Mesas de las Cortes",
+      "why": "PP y Vox negocian sin ceder las presidencias."
+    },
+    {
       "date": "Mar 22 dic",
       "event": "Diputación Permanente: convalidación de la subida de las pensiones",
       "why": "Debe aprobarse antes de que se constituyan las nuevas Cortes."
@@ -2314,9 +2329,9 @@
     }
   ],
   "number_of_day": {
-    "value": "−20 %",
-    "label": "Caída de la firma de hipotecas en octubre",
-    "context": "Es el mayor descenso desde mayo de 2024. Las hipotecas más caras (Euríbor por encima del 3,3 %) y la falta de oferta reducen las operaciones financiadas. Con menos compradores hipotecarios, los que compran con ahorros o los inversores ganan capacidad de negociación."
+    "value": "120 M€",
+    "label": "Precio de las Torres Sarrià (Barcelona)",
+    "context": "CriteriaCaixa compra estas oficinas a la gestora alemana Deka y supera los 500 millones invertidos en oficinas en Barcelona. Cuando un gran inversor local compra activos de calidad mientras los fondos extranjeros esperan, suele indicar que ve los precios atractivos y confía en el mercado a largo plazo."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2556,7 +2571,7 @@
     },
     {
       "topic": "Petróleo Brent",
-      "now": "≈ 89 $ (18/12/2026), al alza por los ataques en Irak",
+      "now": "≈ 89 $ (cierre del 18/12/2026)",
       "items": [
         {
           "source": "Bankinter",
