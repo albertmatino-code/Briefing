@@ -1,47 +1,46 @@
 {
-  "updated": "2026-12-21T17:15:00+01:00",
-  "edition": "Lunes 21 de diciembre de 2026",
-  "headline": "PP y Vox cierran su primer pacto: el PP presidirá el Congreso y el Senado; último Consejo de Ministros de Sánchez y el tope al alquiler en Cataluña se incumple en el 54 % de los contratos.",
+  "updated": "2026-12-22T17:15:00+01:00",
+  "edition": "Martes 22 de diciembre de 2026",
+  "headline": "Víspera de las nuevas Cortes: la última Diputación Permanente vota las pensiones y el impuesto a la banca, Sánchez indulta a García Ortiz y la ley de chips de EE. UU. hunde al Nasdaq.",
   "brief_60s": [
-    "PP y Vox cierran su primer pacto: el PP presidirá el Congreso y el Senado y Vox entra en las dos Mesas; el acuerdo de Gobierno sigue abierto.",
-    "Último Consejo de Ministros de Sánchez: prórroga del escudo social, de la moratoria contable y del escudo antiopas; se prevé el indulto a García Ortiz.",
-    "El Ibex sube a máximos de diez días pese al desplome de Enagás (−7 %) por el recorte que propone la CNMC; Wall Street apunta a su cuarta subida seguida.",
-    "El Euríbor encadena cinco subidas y se acerca al 3,4 % (3,368 %); el Nikkei recupera los 61.000 puntos.",
-    "Vivienda: el tope al alquiler en Cataluña frena los precios, pero el 54 % de los contratos lo supera; Madrid bajará el ITP al 4 % para los menores de 40 años."
+    "Mañana se constituyen las Cortes: el PP presidirá el Congreso y el Senado, con Vox en ambas Mesas; el PSOE cede puestos a ERC y a Frente Amplio.",
+    "El último Consejo de Ministros de Sánchez indultó parcialmente al ex fiscal general García Ortiz y prorrogó el escudo social hasta el 31 de enero; PP y Vox rechazan el indulto.",
+    "La última Diputación Permanente vota la subida de las pensiones y la prórroga del impuesto a la banca, con el apoyo de Junts y PNV.",
+    "El Senado de EE. UU. endurece la exportación de chips a China: el Nasdaq cae un 1 % y el Nikkei un 0,7 %, mientras el Ibex sube por cuarta sesión.",
+    "Vivienda: el Euríbor baja al 3,352 %, pero la hipoteca variable media se encarecerá unos 86 euros al mes en la revisión anual."
   ],
   "ukio_takeaways": [
-    "Compradores: el Euríbor ya supera en diciembre la media de noviembre; quien tenga revisión en enero pagará algo más, pero la diferencia es pequeña.",
-    "Vendedores en Barcelona: el 54 % de los contratos supera el tope, sobre todo en los grandes tenedores; esto puede traer más inspecciones y sanciones, y conviene revisar los contratos antes de vender un piso alquilado.",
-    "Inversores y fondos: la salida a bolsa de Culmia y Munich Re y las compras de flex living muestran que el capital apuesta por el alquiler asequible, el segmento con más respaldo político."
+    "Compradores: la media del Euríbor de diciembre (3,32 %) supera en más de un punto la de hace un año; las revisiones anuales encarecen la cuota media en unos 86 euros al mes.",
+    "Vendedores en Barcelona: con la constitución de las Cortes empieza la cuenta atrás para la nueva política de vivienda; hasta entonces sigue vigente la zona tensionada.",
+    "Inversores y fondos: la prórroga del impuesto a la banca y la volatilidad tecnológica refuerzan el interés por los activos reales con renta estable."
   ],
   "today": [
     {
-      "time": "Hoy",
-      "event": "Último Consejo de Ministros de Sánchez",
-      "why": "Escudo social, moratoria contable y escudo antiopas."
+      "time": "09:00",
+      "event": "Sorteo Extraordinario de la Lotería de Navidad",
+      "why": "Tradición del 22 de diciembre en el Teatro Real."
     },
     {
       "time": "Hoy",
-      "event": "Acuerdo PP–Vox para las Mesas de las Cortes",
-      "why": "El PP presidirá ambas cámaras."
+      "event": "Última Diputación Permanente",
+      "why": "Pensiones (+3,5 %) e impuesto a la banca."
     },
     {
-      "time": "Miércoles 23",
+      "time": "Mañana",
       "event": "Constitución de las Cortes",
-      "why": "Arranca la XVI legislatura."
+      "why": "El PP presidirá el Congreso y el Senado."
     }
   ],
   "markets": {
-    "asof": "Ibex: media sesión del 21/12 · DAX, CAC y Euro Stoxx 50: apertura del 21/12 (nivel calculado con el % sobre el cierre del 18/12) · FTSE: cierre del 18/12 · Wall Street: apertura del 21/12 · Nikkei: cierre del 21/12 · Brent y EUR/USD: 21/12 · Oro y bono de EE. UU.: 18/12 · DXY: 11/12 · Cripto: 21/12 (Cardano: 20/12)",
+    "asof": "Ibex: tarde del 22/12 · Euro Stoxx 50: apertura del 22/12 · DAX y CAC: nivel anterior (a media sesión del 22/12 suben un 0,8 %) · FTSE: cierre del 18/12 · Wall Street: apertura del 22/12 · Nikkei: cierre del 22/12 · EUR/USD: 22/12 · Bono de EE. UU.: cierre del 21/12 · Brent y oro: dato anterior (las fuentes del 22/12 no coinciden) · DXY: 11/12 · Cripto: mañana del 22/12",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 19121,
-        "change_pct": 0.62,
+        "value": 19282.4,
+        "change_pct": 0.75,
         "history": [
-          19849.7,
           19475.1,
           19291.8,
           19018.6,
@@ -70,18 +69,18 @@
           18850,
           18945.7,
           19003.5,
-          19121
+          19121,
+          19282.4
         ],
-        "why": "Sube un 0,6 % a media sesión, hasta máximos de diez días, con Indra, ArcelorMittal y Técnicas Reunidas, pese al desplome de Enagás (−7 %) por el recorte de ingresos que propone la CNMC y de Logista."
+        "why": "Sube un 0,8 % por cuarta sesión seguida, impulsado por la banca, y esquiva la caída de los fabricantes de chips; llegó a tocar los 19.376 puntos."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7363.28,
-        "change_pct": 0.84,
+        "value": 7311.05,
+        "change_pct": -0.54,
         "history": [
-          7416.59,
           7340.53,
           7323.63,
           7175.83,
@@ -110,18 +109,18 @@
           7055.47,
           7221.59,
           7301.33,
-          7363.28
+          7363.28,
+          7311.05
         ],
-        "why": "Sube un 0,8 % en la apertura y apunta a su cuarta sesión seguida al alza, con Alphabet a la cabeza."
+        "why": "Cae un 0,5 % por la tecnología, después de que el Senado de EE. UU. aprobara por unanimidad una ley que endurece la exportación de chips a China."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 25144.09,
-        "change_pct": 1.02,
+        "value": 24758.88,
+        "change_pct": -1.03,
         "history": [
-          24509.76,
           24328.38,
           24429.88,
           23879.2,
@@ -150,16 +149,17 @@
           23881.12,
           24455.84,
           24888.18,
-          25144.09
+          25144.09,
+          24758.88
         ],
-        "why": "Sube un 1 % y supera los 25.000 puntos con las grandes tecnológicas."
+        "why": "Cae un 1 % y pierde los 25.000 puntos: Nvidia, AMD y Micron caen por la nueva ley de exportación de chips; China amenaza con contramedidas."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 49871.93,
-        "change_pct": 0.6,
+        "value": 49805.48,
+        "change_pct": 0.01,
         "history": [
           51608.17,
           50759.42,
@@ -189,9 +189,10 @@
           48230.27,
           49342.82,
           49574.63,
-          49871.93
+          49871.93,
+          49805.48
         ],
-        "why": "Sube un 0,6 % y se acerca de nuevo a los 50.000 puntos."
+        "why": "Plano: los valores industriales y financieros compensan la caída de la tecnología."
       },
       {
         "id": "dax",
@@ -229,7 +230,7 @@
           25479,
           25580.9
         ],
-        "why": "Abre la semana de Navidad con subidas (+0,4 %), liderando Europa."
+        "why": "Sube un 0,8 % a media sesión del 22/12, con BMW y Volkswagen al frente tras los datos de matriculaciones (nivel: dato anterior)."
       },
       {
         "id": "cac",
@@ -267,7 +268,7 @@
           8154,
           8170.3
         ],
-        "why": "Sube ligeramente en la apertura."
+        "why": "Sube un 0,8 % a media sesión del 22/12 (nivel: dato anterior)."
       },
       {
         "id": "ftse",
@@ -295,14 +296,14 @@
           10596,
           10685
         ],
-        "why": "Abre el 21/12 con ligeras pérdidas (nivel: cierre del 18/12)."
+        "why": "Sube un 0,3 % a media sesión del 22/12 (nivel: cierre del 18/12)."
       },
       {
         "id": "stoxx50",
         "label": "Euro Stoxx 50",
         "region": "Eurozona",
-        "value": 6137.4,
-        "change_pct": 0.3,
+        "value": 6188.65,
+        "change_pct": 0.46,
         "history": [
           6295.0,
           6212.11,
@@ -328,16 +329,17 @@
           6008.3,
           6073.6,
           6119,
-          6137.4
+          6137.4,
+          6188.65
         ],
-        "why": "Sube un 0,3 % en la apertura de la semana de Navidad."
+        "why": "Sube un 0,5 % en la apertura y apunta a los 6.200 puntos con el automóvil, pese al miedo a la tecnología."
       },
       {
         "id": "nikkei",
         "label": "Nikkei 225",
         "region": "Japón",
-        "value": 61438.76,
-        "change_pct": 1.58,
+        "value": 61013.6,
+        "change_pct": -0.69,
         "history": [
           60459.58,
           61248.59,
@@ -365,19 +367,20 @@
           57419.19,
           59765.96,
           60482.35,
-          61438.76
+          61438.76,
+          61013.6
         ],
-        "why": "Sube un 1,6 % y recupera los 61.000 puntos, impulsado por la tecnología, SoftBank (+8 %) y las empresas de defensa tras la nueva estrategia de seguridad de Japón."
+        "why": "Cae un 0,7 % por Advantest y Tokyo Electron tras el endurecimiento de los controles de EE. UU. a la exportación de chips."
       }
     ],
     "fx_commodities": [
       {
         "id": "eurusd",
         "label": "EUR/USD",
-        "value": 1.0709,
+        "value": 1.069,
         "decimals": 4,
         "change_pct": 0.39,
-        "note": "21/12",
+        "note": "22/12",
         "history": [
           1.1023,
           1.0997,
@@ -401,9 +404,10 @@
           1.076,
           1.0719,
           1.0666,
-          1.0709
+          1.0709,
+          1.069
         ],
-        "why": "El euro rebota ligeramente (+0,4 %) tras ocho semanas de caídas."
+        "why": "El euro se mantiene justo por debajo de 1,07 $ con el bono americano por encima del 5 %."
       },
       {
         "id": "brent",
@@ -497,10 +501,10 @@
         "id": "us10y",
         "label": "Bono EE. UU. 10a",
         "unit": "%",
-        "value": 4.98,
+        "value": 5.01,
         "decimals": 2,
         "change_pct": null,
-        "note": "18/12",
+        "note": "Cierre del 21/12",
         "history": [
           5.14,
           5.12,
@@ -522,9 +526,10 @@
           4.9,
           4.86,
           4.85,
-          4.98
+          4.98,
+          5.01
         ],
-        "why": "Sube al 4,98 %, su nivel más alto en una semana y media, porque el mercado espera otra subida de la Fed en enero."
+        "why": "Vuelve a superar el 5 % ante la expectativa de nuevas subidas de la Fed en 2027."
       },
       {
         "id": "fed",
@@ -546,11 +551,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 45076.78,
-        "chg_24h": -1.86,
-        "chg_7d": -3.9,
+        "usd": 45368,
+        "chg_24h": null,
+        "chg_7d": -1.1,
         "history": [
-          60898,
           61027.57,
           60225.35,
           58883.45,
@@ -579,19 +583,19 @@
           44467,
           47264.6,
           46522,
-          45076.78
+          45076.78,
+          45368
         ],
-        "why": "Cae cerca de un 2 %, hacia los 45.000 $, con flujos mixtos en los ETF."
+        "why": "Ronda los 45.000 $ con el sentimiento en «miedo extremo» y la caída de la tecnología."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1505.6,
+        "usd": 1474.54,
         "chg_24h": null,
-        "chg_7d": 3.3,
+        "chg_7d": 5.5,
         "history": [
-          1619.88,
           1706.53,
           1708.36,
           1695,
@@ -620,19 +624,19 @@
           1420.33,
           1562.35,
           1556,
-          1505.6
+          1505.6,
+          1474.54
         ],
-        "why": "Defiende el nivel de los 1.500 $, con tendencia bajista."
+        "why": "Se mantiene cerca de los 1.470 $; los ETF de ether captan más dinero que los de bitcoin."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.7582,
+        "usd": 0.7425,
         "chg_24h": null,
-        "chg_7d": -2.3,
+        "chg_7d": -1.6,
         "history": [
-          0.98,
           0.9665,
           0.9591,
           0.88,
@@ -661,17 +665,18 @@
           0.7616,
           0.7967,
           0.786,
-          0.7582
+          0.7582,
+          0.7425
         ],
-        "why": "Consolida por debajo de 0,80 $, en torno a 0,76 $."
+        "why": "Cae a 0,74 $."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.1325,
-        "chg_24h": -1.1,
-        "chg_7d": 0.1,
+        "usd": 0.1236,
+        "chg_24h": -2.5,
+        "chg_7d": -0.1,
         "history": [
           0.1643,
           0.1634,
@@ -692,9 +697,10 @@
           0.1263,
           0.1252,
           0.1346,
-          0.1325
+          0.1325,
+          0.1236
         ],
-        "why": "Cae más de un 3 % el 21/12 tras seis días de recuperación (precio: dato anterior)."
+        "why": "Cae un 2,5 %, hasta 0,12 $."
       }
     ]
   },
@@ -702,15 +708,15 @@
     {
       "id": "euribor12m",
       "label": "Euríbor 12M",
-      "value": 3.368,
+      "value": 3.352,
       "unit": "%",
       "decimals": 3,
-      "change": 0.02,
+      "change": -0.016,
       "change_unit": "pp",
-      "date": "21/12/2026 (diario)",
-      "detail": "Media provisional de diciembre: 3,321 % (noviembre: 3,314 %)",
+      "date": "22/12/2026 (diario)",
+      "detail": "Media provisional de diciembre: 3,323 % (noviembre: 3,314 %)",
       "source": "Euribor.com.es",
-      "url": "https://www.euribor.com.es/dia/2026-12-21/",
+      "url": "https://www.euribor.com.es/dia/2026-12-22/",
       "history": [
         3.247,
         3.239,
@@ -738,11 +744,12 @@
         3.323,
         3.331,
         3.348,
-        3.368
+        3.368,
+        3.352
       ],
-      "next_release": "2026-12-22",
+      "next_release": "2026-12-23",
       "good_when": "down",
-      "why": "Quinta subida seguida tras la decisión del BCE; se acerca al 3,4 % y la media de diciembre ya supera la de noviembre."
+      "why": "Rompe una racha de cinco subidas; aun así, la media de diciembre supera la de noviembre y la hipoteca variable media se encarecerá unos 86 euros al mes en la revisión anual."
     },
     {
       "id": "bce",
@@ -831,15 +838,15 @@
     {
       "id": "bono10",
       "label": "Bono España 10a",
-      "value": 3.742,
+      "value": 3.776,
       "unit": "%",
       "decimals": 2,
-      "change": 0.013,
+      "change": 0.034,
       "change_unit": "pp",
-      "date": "21/12/2026 (intradía)",
-      "detail": "Prima de riesgo: ≈54 pb",
-      "source": "El Boletín",
-      "url": "https://elboletin.com/el-ibex-35-supera-los-19-100-puntos-pese-al-desplome-de-logista-y-enagas-y-wall-street-apunta-a-nuevas-subidas",
+      "date": "22/12/2026 (media sesión)",
+      "detail": "Prima de riesgo: ≈55 pb",
+      "source": "Demócrata",
+      "url": "https://www.democrata.es/economia/el-ibex-35-sube-un-0-71-a-mediodia-y-se-acerca-a-los-19-300-puntos-con-el-crudo-al-alza/",
       "history": [
         3.952,
         3.962,
@@ -864,24 +871,25 @@
         3.628,
         3.662,
         3.729,
-        3.742
+        3.742,
+        3.776
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Sube ligeramente, al 3,74 %, tras la subida del BCE."
+      "why": "Sube al 3,78 %, con los bonos de la eurozona al alza por las apuestas de nuevas subidas del BCE."
     },
     {
       "id": "prima",
       "label": "Prima de riesgo",
-      "value": 54,
+      "value": 55,
       "unit": " pb",
       "decimals": 0,
-      "change": 0,
+      "change": 1,
       "change_unit": "pb",
-      "date": "21/12/2026 (intradía)",
+      "date": "22/12/2026 (media sesión)",
       "detail": "Diferencial del bono español frente al alemán a 10 años (corrige el dato de 65 pb publicado ayer)",
-      "source": "El Boletín",
-      "url": "https://elboletin.com/el-ibex-35-supera-los-19-100-puntos-pese-al-desplome-de-logista-y-enagas-y-wall-street-apunta-a-nuevas-subidas",
+      "source": "Demócrata",
+      "url": "https://www.democrata.es/economia/el-ibex-35-sube-un-0-71-a-mediodia-y-se-acerca-a-los-19-300-puntos-con-el-crudo-al-alza/",
       "history": [
         45,
         65,
@@ -904,11 +912,12 @@
         55,
         55,
         54,
-        54
+        54,
+        55
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Estable en torno a 54 pb, cerca de mínimos desde 2009."
+      "why": "Estable en unos 55 pb (54,84)."
     }
   ],
   "real_estate": {
@@ -992,13 +1001,40 @@
   "news": {
     "politica": [
       {
+        "title": "El último Consejo de Ministros de Sánchez indulta parcialmente a García Ortiz y prorroga el escudo social hasta el 31 de enero",
+        "summary": "PP y Vox rechazan con contundencia el indulto; el escudo antiopas queda pendiente de la nueva Cámara.",
+        "impact": "Alto",
+        "source": "La Moncloa",
+        "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/211226-rueda-prensa-ministros.aspx",
+        "time": "21/12",
+        "new": true
+      },
+      {
+        "title": "El PSOE cede a ERC un puesto en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
+        "summary": "Mañana se constituyen las Cortes con mayoría de PP y Vox en ambas Mesas.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+        "time": "22/12",
+        "new": true
+      },
+      {
+        "title": "Última Diputación Permanente: el Congreso vota la subida de las pensiones y la prórroga del impuesto a la banca",
+        "summary": "La prórroga del impuesto bancario cuenta con el apoyo de Junts y PNV.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+        "time": "22/12",
+        "new": true
+      },
+      {
         "title": "PP y Vox cierran su primer pacto: el PP presidirá el Congreso y el Senado y Vox entra en las dos Mesas",
         "summary": "Cuca Gamarra y Pedro Rollán son los nombres que más suenan; el acuerdo programático y la entrada de Vox en el Gobierno siguen abiertos.",
         "impact": "Alto",
         "source": "El Español",
         "url": "https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Último Consejo de Ministros de Sánchez: prórroga del escudo social, la moratoria contable y el escudo antiopas",
@@ -1007,45 +1043,27 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/21/el-consejo-de-ministros-aprueba-este-lunes-el-escudo-social-y-la-moratoria-contable/",
         "time": "21/12",
-        "new": true
-      },
-      {
-        "title": "El Gobierno en funciones prevé aprobar el indulto al ex fiscal general García Ortiz",
-        "summary": "Sería en su previsiblemente último Consejo de Ministros.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-        "time": "21/12",
-        "new": true
-      },
-      {
-        "title": "PP y Vox ultiman el control de las Cortes mientras se retrasa el acuerdo de Gobierno",
-        "summary": "Suman 186 escaños: presidencia del Congreso para el PP (Cuca Gamarra, la más probable) y una vicepresidencia y una secretaría para Vox; el PP mantiene la Mesa del Senado.",
-        "impact": "Alto",
-        "source": "El Diario de Madrid",
-        "url": "https://www.eldiariodemadrid.es/politica/pp-vox-pacto-cortes-retraso-acuerdo-programatico-gobierno/20261220123815149991.html",
-        "time": "20/12",
-        "new": false
-      },
-      {
-        "title": "Sánchez prepara su posible último Consejo de Ministros, con el escudo social en la agenda",
-        "summary": "También se tratará la moratoria contable.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/20/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026-1330-horas/",
-        "time": "20/12",
         "new": false
       }
     ],
     "economia": [
       {
+        "title": "Última Diputación Permanente: el Congreso vota la subida de las pensiones y la prórroga del impuesto a la banca",
+        "summary": "La prórroga del impuesto bancario cuenta con el apoyo de Junts y PNV.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+        "time": "22/12",
+        "new": true
+      },
+      {
         "title": "Último Consejo de Ministros de Sánchez: prórroga del escudo social, la moratoria contable y el escudo antiopas",
         "summary": "Mantiene la rebaja del carburante; el PP no puso objeciones en el traspaso de poderes.",
         "impact": "Alto",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/21/el-consejo-de-ministros-aprueba-este-lunes-el-escudo-social-y-la-moratoria-contable/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor se acerca al 3,4 % tras cinco subidas seguidas",
@@ -1054,7 +1072,7 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/dia/2026-12-21/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Banco de España mantiene el crecimiento de 2026 en el 2,6 % y rebaja la inflación al 3,6 %",
@@ -1073,18 +1091,27 @@
         "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/",
         "time": "18/12",
         "new": false
-      },
-      {
-        "title": "El Gobierno aprueba subir las pensiones un 3,5 % en 2027 y hasta un 14,2 % las mínimas",
-        "summary": "Costará más de 10.500 millones; la pensión media de jubilación ganará unos 774 euros al año. El decreto debe convalidarse antes del 23 de diciembre.",
-        "impact": "Alto",
-        "source": "El Español",
-        "url": "https://www.elespanol.com/invertia/economia/empleo/20261215/gobierno-funciones-da-luz-verde-subida-pensiones-costara-millones/1003744495023_0.html",
-        "time": "15/12",
-        "new": false
       }
     ],
     "sociedad": [
+      {
+        "title": "Se celebra en el Teatro Real el Sorteo Extraordinario de Navidad",
+        "summary": "Cada décimo del Gordo paga 400.000 euros, de los que Hacienda se queda 72.000.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+        "time": "22/12",
+        "new": true
+      },
+      {
+        "title": "Se entrega y confiesa el autor de la agresión a Carlos Mazón en Alicante",
+        "summary": "Un joven de 22 años pasa hoy a disposición judicial.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+        "time": "22/12",
+        "new": true
+      },
       {
         "title": "Rachas de viento muy fuertes en el Cantábrico, Baleares y el Mediterráneo",
         "summary": "Avisos en buena parte de la Península y Melilla.",
@@ -1092,7 +1119,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Declara en la Audiencia Nacional el presunto testaferro de Aldama por el fraude de hidrocarburos",
@@ -1101,7 +1128,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La borrasca Diane trae rachas huracanadas en el Bajo Ebro y el Cantábrico",
@@ -1111,27 +1138,18 @@
         "url": "https://www.infobae.com/espana/agencias/2026/12/20/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026-1330-horas/",
         "time": "20/12",
         "new": false
-      },
-      {
-        "title": "La Fiscalía se querella contra el FC Barcelona por un presunto fraude fiscal de 2,7 millones",
-        "summary": "Es la última polémica judicial del club.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
-        "time": "19/12",
-        "new": false
-      },
-      {
-        "title": "2026, año de incendios récord: más de 300.000 hectáreas quemadas",
-        "summary": "Destacan el fuego de Niebla (Huelva), el mayor registrado en España, y la tragedia de Los Gallardos (Almería).",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
-        "time": "19/12",
-        "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "El Senado de EE. UU. aprueba endurecer la exportación de chips a China y Nvidia arrastra al Nasdaq",
+        "summary": "El Nasdaq cae un 1 %; China advierte de contramedidas.",
+        "impact": "Alto",
+        "source": "El Tiempo Latino",
+        "url": "https://eltiempolatino.com/2026/12/22/mercados/nasdaq-arrastra-la-apertura-cae-mas-de-1-por-la-ley-de-exportacion-de-chips-s-p-500-retrocede-cerca-de-0-5-y-dow-jones-queda-plano/",
+        "time": "22/12",
+        "new": true
+      },
       {
         "title": "Al menos 14 migrantes mueren al encallar una barcaza en Lampedusa",
         "summary": "Coincide con el Día Internacional del Migrante.",
@@ -1167,15 +1185,6 @@
         "url": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755",
         "time": "14/12",
         "new": false
-      },
-      {
-        "title": "Israel devolverá a su embajadora a Madrid tras dos años de tensión diplomática",
-        "summary": "Primer gesto de normalización ante el cambio de Gobierno.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/13/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026-1330h/",
-        "time": "13/12",
-        "new": false
       }
     ],
     "mundo_eco": [
@@ -1186,7 +1195,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/las-bolsas-de-asia-arrancan-la-semana-con-fuertes-subidas-y-el-nikkei-recupera-los-61-000-puntos/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El euro encadena ocho semanas de caídas frente al dólar y cierra en 1,067",
@@ -1227,13 +1236,40 @@
     ],
     "mercados": [
       {
+        "title": "El Senado de EE. UU. aprueba endurecer la exportación de chips a China y Nvidia arrastra al Nasdaq",
+        "summary": "El Nasdaq cae un 1 %; China advierte de contramedidas.",
+        "impact": "Alto",
+        "source": "El Tiempo Latino",
+        "url": "https://eltiempolatino.com/2026/12/22/mercados/nasdaq-arrastra-la-apertura-cae-mas-de-1-por-la-ley-de-exportacion-de-chips-s-p-500-retrocede-cerca-de-0-5-y-dow-jones-queda-plano/",
+        "time": "22/12",
+        "new": true
+      },
+      {
+        "title": "El Ibex sube por cuarta sesión y se acerca a los 19.300 puntos",
+        "summary": "La banca tira del índice y esquiva la caída de los chips.",
+        "impact": "Medio",
+        "source": "Noticias Bancarias",
+        "url": "https://noticiasbancarias.com/bolsa/22/12/2026/ibex-35-sube-un-071-y-se-acerca-a-los-19-300-puntos/289671.html",
+        "time": "22/12",
+        "new": true
+      },
+      {
+        "title": "Los rendimientos de la deuda de la eurozona suben por las apuestas de nuevas subidas del BCE",
+        "summary": "El bono español sube al 3,78 % y el americano supera el 5 %.",
+        "impact": "Medio",
+        "source": "Investing.com",
+        "url": "https://es.investing.com/news/economy-news/rendimientos-de-bonos-de-la-eurozona-suben-ante-apuestas-de-subida-de-tipos-del-bce-y-mayor-interes-por-el-riesgo-3971360",
+        "time": "22/12",
+        "new": true
+      },
+      {
         "title": "Enagás se desploma un 7 % en bolsa porque la CNMC propone recortar sus ingresos regulados",
         "summary": "El regulador le reconoce casi 30 millones menos para 2027; Logista también cae por la OPA sobre Imperial Brands.",
         "impact": "Alto",
         "source": "El Periódico de la Energía",
         "url": "https://elperiodicodelaenergia.com/enagas-cae-un-7-16-en-bolsa-tras-plantear-la-cnmc-un-recorte-de-su-retribucion-para-2027",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex sube a máximos de diez días y supera los 19.100 puntos",
@@ -1242,33 +1278,6 @@
         "source": "Demócrata",
         "url": "https://www.democrata.es/economia/el-ibex-35-supera-los-19-100-puntos-a-media-sesion-pese-a-las-caidas-de-logista-y-enagas/",
         "time": "21/12",
-        "new": true
-      },
-      {
-        "title": "Wall Street apunta a su cuarta sesión de subidas, con Alphabet a la cabeza",
-        "summary": "El Nasdaq supera los 25.000 puntos en una semana corta por Navidad.",
-        "impact": "Medio",
-        "source": "CP24",
-        "url": "https://www.cp24.com/news/money/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/",
-        "time": "21/12",
-        "new": true
-      },
-      {
-        "title": "Anthropic se dispara un 12,8 % antes de entrar en el Nasdaq-100 y supera los dos billones de capitalización",
-        "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 5,5 % y el S&P 500 un 3,3 %.",
-        "impact": "Alto",
-        "source": "EFE (vía El Informador)",
-        "url": "https://www.informador.mx/economia/wall-street-cierra-en-verde-anthropic-y-nvidia-impulsan-avance-semanal-del-nasdaq-20261218-0175.html",
-        "time": "18/12",
-        "new": false
-      },
-      {
-        "title": "El Ibex recupera los 19.000 puntos, pero cierra la semana con una caída del 0,2 %",
-        "summary": "Gana un 9,8 % en el año, aunque sigue lejos de los máximos de agosto.",
-        "impact": "Medio",
-        "source": "Europa Press (vía Diario Siglo XXI)",
-        "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261218180539/ibex-35-cierra-semana-plano-19000-puntos-02-crudo-90-dolares-barril",
-        "time": "18/12",
         "new": false
       }
     ],
@@ -1327,7 +1336,7 @@
         "source": "El Economista",
         "url": "https://eleconomista.es/vivienda-inmobiliario/noticias/14038562/12/26/sergio-gutierrez-analista-inmobiliario-a-partir-de-2027-el-itp-para-la-compra-de-vivienda-usada-baja-del-6-al-4-para-los-menores-de-40-anos-en-esta-comunidad-autonoma.html",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Culmia y Munich Re preparan la salida a bolsa de su plataforma de alquiler asequible",
@@ -1336,7 +1345,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La inversión inmobiliaria en España crece un 16,8 % en 2026, hasta 19.118 millones (ACI)",
@@ -1401,7 +1410,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
@@ -1475,7 +1484,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Madrid bajará el ITP de la vivienda usada del 6 % al 4 % para los menores de 40 años en 2027",
@@ -1484,7 +1493,7 @@
         "source": "El Economista",
         "url": "https://eleconomista.es/vivienda-inmobiliario/noticias/14038562/12/26/sergio-gutierrez-analista-inmobiliario-a-partir-de-2027-el-itp-para-la-compra-de-vivienda-usada-baja-del-6-al-4-para-los-menores-de-40-anos-en-esta-comunidad-autonoma.html",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Barcelona aprueba el primer hotel nuevo en Ciutat Vella desde el veto de 2017",
@@ -1543,6 +1552,15 @@
     ],
     "hipotecas": [
       {
+        "title": "La hipoteca variable media se encarecerá unos 86 euros al mes en la revisión con el Euríbor de diciembre",
+        "summary": "El Euríbor baja al 3,352 %, pero la media del mes supera claramente la de hace un año (2,267 %).",
+        "impact": "Alto",
+        "source": "Expansión (vía Headtopics)",
+        "url": "https://es.headtopics.com/news/eur-bor-hoy-22-de-diciembre-baja-al-3-352-pero-la-90956814",
+        "time": "22/12",
+        "new": true
+      },
+      {
         "title": "La firma de hipotecas cae casi un 20 % en octubre, su mayor descenso desde mayo de 2024",
         "summary": "Las inmobiliarias temen que la subida del BCE agrave la caída.",
         "impact": "Alto",
@@ -1577,15 +1595,6 @@
         "url": "https://theobjective.com/economia/banca/2026-12-07/bancos-caida-hipotecas-octubre/",
         "time": "07/12",
         "new": false
-      },
-      {
-        "title": "Las hipotecas caen un 19,8 % en octubre según los registradores",
-        "summary": "Las hipotecas caen un 19,8 %; todas las comunidades registran descensos.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/04/927808-los-registradores-confirman-el-cambio-de-tendencia-las-compraventas-y-las-hipotecas",
-        "time": "04/12",
-        "new": false
       }
     ],
     "inversion": [
@@ -1596,7 +1605,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Packaged Living compra dos proyectos de flex living en Madrid y Málaga por 30 millones",
@@ -1605,7 +1614,7 @@
         "source": "Que.es",
         "url": "https://www.que.es/2026/12/21/flex-living-espana-packaged-living/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Pontegadea compra el edificio One Goetheplaza de Fráncfort por 280 millones",
@@ -1614,7 +1623,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
@@ -1726,7 +1735,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Packaged Living compra dos proyectos de flex living en Madrid y Málaga por 30 millones",
@@ -1735,7 +1744,7 @@
         "source": "Que.es",
         "url": "https://www.que.es/2026/12/21/flex-living-espana-packaged-living/",
         "time": "21/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio",
@@ -1815,52 +1824,88 @@
     "hoy": {
       "politica": [
         {
-          "title": "PP y Vox cierran su primer pacto: el PP presidirá el Congreso y el Senado y Vox entra en las dos Mesas",
-          "summary": "Cuca Gamarra y Pedro Rollán son los nombres que más suenan; el acuerdo programático y la entrada de Vox en el Gobierno siguen abiertos.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "Último Consejo de Ministros de Sánchez: prórroga del escudo social, la moratoria contable y el escudo antiopas",
-          "summary": "Mantiene la rebaja del carburante; el PP no puso objeciones en el traspaso de poderes.",
+          "title": "El PSOE cede a ERC un puesto en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
+          "summary": "Mañana se constituyen las Cortes con mayoría de PP y Vox en ambas Mesas.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/el-consejo-de-ministros-aprueba-este-lunes-el-escudo-social-y-la-moratoria-contable/",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "El último Consejo de Ministros de Sánchez indulta parcialmente a García Ortiz y prorroga el escudo social hasta el 31 de enero",
+          "summary": "PP y Vox rechazan con contundencia el indulto; el escudo antiopas queda pendiente de la nueva Cámara.",
+          "impact": "Alto",
+          "source": "La Moncloa",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/211226-rueda-prensa-ministros.aspx",
           "time": "21/12",
           "new": true
         },
         {
-          "title": "El Gobierno en funciones prevé aprobar el indulto al ex fiscal general García Ortiz",
-          "summary": "Sería en su previsiblemente último Consejo de Ministros.",
+          "title": "Última Diputación Permanente: el Congreso vota la subida de las pensiones y la prórroga del impuesto a la banca",
+          "summary": "La prórroga del impuesto bancario cuenta con el apoyo de Junts y PNV.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
           "new": true
         },
         {
-          "title": "La gestora del PSOE y los barones eligen a los portavoces parlamentarios",
-          "summary": "Armengol preside la reunión antes de la constitución de las Cortes.",
+          "title": "Los equipos del traspaso de poderes celebran reuniones técnicas sobre economía y política exterior",
+          "summary": "Participan el Gobierno en funciones, el PP y Vox.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
           "new": true
         },
         {
-          "title": "Torres presenta el informe sobre la respuesta del Gobierno a la crisis migratoria de Ceuta",
-          "summary": "Lo elabora la Autoridad Funcional.",
+          "title": "Se entrega y confiesa el autor de la agresión a Carlos Mazón en Alicante",
+          "summary": "Un joven de 22 años pasa hoy a disposición judicial.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
           "new": true
         }
       ],
       "economia": [
+        {
+          "title": "El Senado de EE. UU. aprueba endurecer la exportación de chips a China y Nvidia arrastra al Nasdaq",
+          "summary": "El Nasdaq cae un 1 %; China advierte de contramedidas.",
+          "impact": "Alto",
+          "source": "El Tiempo Latino",
+          "url": "https://eltiempolatino.com/2026/12/22/mercados/nasdaq-arrastra-la-apertura-cae-mas-de-1-por-la-ley-de-exportacion-de-chips-s-p-500-retrocede-cerca-de-0-5-y-dow-jones-queda-plano/",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "El Ibex sube por cuarta sesión y se acerca a los 19.300 puntos",
+          "summary": "La banca tira del índice y esquiva la caída de los chips.",
+          "impact": "Medio",
+          "source": "Noticias Bancarias",
+          "url": "https://noticiasbancarias.com/bolsa/22/12/2026/ibex-35-sube-un-071-y-se-acerca-a-los-19-300-puntos/289671.html",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "Los rendimientos de la deuda de la eurozona suben por las apuestas de nuevas subidas del BCE",
+          "summary": "El bono español sube al 3,78 % y el americano supera el 5 %.",
+          "impact": "Medio",
+          "source": "Investing.com",
+          "url": "https://es.investing.com/news/economy-news/rendimientos-de-bonos-de-la-eurozona-suben-ante-apuestas-de-subida-de-tipos-del-bce-y-mayor-interes-por-el-riesgo-3971360",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "El Incibe atribuye la oleada de ciberataques al aumento de las compras online a final de año",
+          "summary": "Tras el robo de datos de tarjetas en Redsys.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
+        },
         {
           "title": "Enagás se desploma un 7 % en bolsa porque la CNMC propone recortar sus ingresos regulados",
           "summary": "El regulador le reconoce casi 30 millones menos para 2027; Logista también cae por la OPA sobre Imperial Brands.",
@@ -1868,93 +1913,66 @@
           "source": "El Periódico de la Energía",
           "url": "https://elperiodicodelaenergia.com/enagas-cae-un-7-16-en-bolsa-tras-plantear-la-cnmc-un-recorte-de-su-retribucion-para-2027",
           "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "El Ibex sube a máximos de diez días y supera los 19.100 puntos",
-          "summary": "Indra, ArcelorMittal y Técnicas Reunidas compensan las caídas de Enagás y Logista.",
-          "impact": "Medio",
-          "source": "Demócrata",
-          "url": "https://www.democrata.es/economia/el-ibex-35-supera-los-19-100-puntos-a-media-sesion-pese-a-las-caidas-de-logista-y-enagas/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "Wall Street apunta a su cuarta sesión de subidas, con Alphabet a la cabeza",
-          "summary": "El Nasdaq supera los 25.000 puntos en una semana corta por Navidad.",
-          "impact": "Medio",
-          "source": "CP24",
-          "url": "https://www.cp24.com/news/money/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "El Euríbor se acerca al 3,4 % tras cinco subidas seguidas",
-          "summary": "Cotiza en el 3,368 %; la media provisional de diciembre ya supera la de noviembre.",
-          "impact": "Medio",
-          "source": "Euribor.com.es",
-          "url": "https://www.euribor.com.es/dia/2026-12-21/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "El Nikkei recupera los 61.000 puntos con la defensa tras la nueva estrategia de seguridad de Japón",
-          "summary": "SoftBank sube más de un 8 %.",
-          "impact": "Medio",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/las-bolsas-de-asia-arrancan-la-semana-con-fuertes-subidas-y-el-nikkei-recupera-los-61-000-puntos/",
-          "time": "21/12",
-          "new": true
+          "new": false
         }
       ],
       "sociedad": [
         {
-          "title": "Rachas de viento muy fuertes en el Cantábrico, Baleares y el Mediterráneo",
-          "summary": "Avisos en buena parte de la Península y Melilla.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "Declara en la Audiencia Nacional el presunto testaferro de Aldama por el fraude de hidrocarburos",
-          "summary": "Jaime Salmerón comparece ante el juez.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "El Parlamento andaluz debate los Presupuestos de 2027",
-          "summary": "Arranca el debate final de las cuentas.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "Arranca el invierno astronómico esta noche a las 21:50",
-          "summary": "Durará 89 días.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/temas-del-dia-de-efe-espana-del-lunes-21-de-diciembre-de-2026-1340-horas/",
-          "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "La Fiscalía se querella contra el FC Barcelona por un presunto fraude fiscal de 2,7 millones",
-          "summary": "Es la última polémica judicial del club.",
+          "title": "Se celebra en el Teatro Real el Sorteo Extraordinario de Navidad",
+          "summary": "Cada décimo del Gordo paga 400.000 euros, de los que Hacienda se queda 72.000.",
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
-          "time": "19/12",
-          "new": false
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "Martes inestable con lluvias en la mayor parte de España",
+          "summary": "La Aemet prevé cielos nubosos y precipitaciones generalizadas.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "Illa hace balance tras la última reunión del Govern del año",
+          "summary": "Rueda de prensa del presidente de la Generalitat.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "El Museo de Bellas Artes de Bilbao hace balance del año",
+          "summary": "Presentación del balance anual del museo.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
+        },
+        {
+          "title": "Ciberseguridad: el Incibe alerta de la oleada de fraudes en las compras navideñas",
+          "summary": "Recomienda extremar la precaución con las tarjetas tras el robo de datos en Redsys.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
+          "time": "22/12",
+          "new": true
         }
       ],
       "inmobiliario": [
+        {
+          "title": "La hipoteca variable media se encarecerá unos 86 euros al mes en la revisión con el Euríbor de diciembre",
+          "summary": "El Euríbor baja al 3,352 %, pero la media del mes supera claramente la de hace un año (2,267 %).",
+          "impact": "Alto",
+          "source": "Expansión (vía Headtopics)",
+          "url": "https://es.headtopics.com/news/eur-bor-hoy-22-de-diciembre-baja-al-3-352-pero-la-90956814",
+          "time": "22/12",
+          "new": true
+        },
         {
           "title": "El tope al alquiler frena los precios en Cataluña, pero el 54 % de los contratos lo supera",
           "summary": "Los incumplimientos se concentran en los grandes tenedores.",
@@ -1962,7 +1980,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026",
           "time": "21/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Madrid bajará el ITP de la vivienda usada del 6 % al 4 % para los menores de 40 años en 2027",
@@ -1971,7 +1989,7 @@
           "source": "El Economista",
           "url": "https://eleconomista.es/vivienda-inmobiliario/noticias/14038562/12/26/sergio-gutierrez-analista-inmobiliario-a-partir-de-2027-el-itp-para-la-compra-de-vivienda-usada-baja-del-6-al-4-para-los-menores-de-40-anos-en-esta-comunidad-autonoma.html",
           "time": "21/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Culmia y Munich Re preparan la salida a bolsa de su plataforma de alquiler asequible",
@@ -1980,7 +1998,7 @@
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/",
           "time": "21/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Packaged Living compra dos proyectos de flex living en Madrid y Málaga por 30 millones",
@@ -1989,21 +2007,21 @@
           "source": "Que.es",
           "url": "https://www.que.es/2026/12/21/flex-living-espana-packaged-living/",
           "time": "21/12",
-          "new": true
-        },
-        {
-          "title": "Pontegadea compra el edificio One Goetheplaza de Fráncfort por 280 millones",
-          "summary": "Amancio Ortega sigue diversificando su cartera inmobiliaria fuera de España.",
-          "impact": "Medio",
-          "source": "Brains Real Estate News",
-          "url": "https://brainsre.news/",
-          "time": "21/12",
-          "new": true
+          "new": false
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "El último Consejo de Ministros de Sánchez indulta parcialmente a García Ortiz y prorroga el escudo social hasta el 31 de enero",
+          "summary": "PP y Vox rechazan con contundencia el indulto; el escudo antiopas queda pendiente de la nueva Cámara.",
+          "impact": "Alto",
+          "source": "La Moncloa",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/211226-rueda-prensa-ministros.aspx",
+          "time": "21/12",
+          "new": false
+        },
         {
           "title": "PP y Vox cierran su primer pacto: el PP presidirá el Congreso y el Senado y Vox entra en las dos Mesas",
           "summary": "Cuca Gamarra y Pedro Rollán son los nombres que más suenan; el acuerdo programático y la entrada de Vox en el Gobierno siguen abiertos.",
@@ -2039,18 +2057,18 @@
           "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-miercoles-16-de-diciembre-de-2026-1330-horas/",
           "time": "15/12",
           "new": false
-        },
-        {
-          "title": "Sánchez y Feijóo se reúnen más de dos horas en la Moncloa para el traspaso de poderes",
-          "summary": "Es su primer encuentro en 21 meses; Feijóo dice que ha propuesto a Vox participar en el traspaso.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html",
-          "time": "14/12",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "El Senado de EE. UU. aprueba endurecer la exportación de chips a China y Nvidia arrastra al Nasdaq",
+          "summary": "El Nasdaq cae un 1 %; China advierte de contramedidas.",
+          "impact": "Alto",
+          "source": "El Tiempo Latino",
+          "url": "https://eltiempolatino.com/2026/12/22/mercados/nasdaq-arrastra-la-apertura-cae-mas-de-1-por-la-ley-de-exportacion-de-chips-s-p-500-retrocede-cerca-de-0-5-y-dow-jones-queda-plano/",
+          "time": "22/12",
+          "new": false
+        },
         {
           "title": "Anthropic se dispara un 12,8 % antes de entrar en el Nasdaq-100 y supera los dos billones de capitalización",
           "summary": "Wall Street cierra su mejor semana en meses: el Nasdaq sube un 5,5 % y el S&P 500 un 3,3 %.",
@@ -2084,15 +2102,6 @@
           "impact": "Alto",
           "source": "El Español",
           "url": "https://www.elespanol.com/invertia/economia/empleo/20261215/gobierno-funciones-da-luz-verde-subida-pensiones-costara-millones/1003744495023_0.html",
-          "time": "15/12",
-          "new": false
-        },
-        {
-          "title": "Un ciberataque a Redsys roba los datos de al menos medio millón de tarjetas",
-          "summary": "Ocurrió el 30 de noviembre en compras online; algunos bancos ya emiten tarjetas nuevas y la banca cae en bolsa.",
-          "impact": "Alto",
-          "source": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
           "time": "15/12",
           "new": false
         }
@@ -2268,11 +2277,6 @@
   },
   "agenda": [
     {
-      "date": "Mar 22 dic",
-      "event": "Diputación Permanente: convalidación de la subida de las pensiones",
-      "why": "Debe aprobarse antes de que se constituyan las nuevas Cortes."
-    },
-    {
       "date": "Mié 23 dic",
       "event": "Constitución de las nuevas Cortes",
       "why": "Arranca la XVI legislatura; PP y Vox quieren cerrar antes su acuerdo."
@@ -2338,9 +2342,9 @@
     }
   ],
   "number_of_day": {
-    "value": "54 %",
-    "label": "Contratos de alquiler en Cataluña que superan el tope legal",
-    "context": "El tope frena los precios en general, pero más de la mitad de los contratos lo incumplen, sobre todo en los grandes tenedores. Si se intensifican las inspecciones, un piso alquilado por encima del límite puede acarrear sanciones o devoluciones, lo que afecta a su valor a la hora de venderlo."
+    "value": "86 €",
+    "label": "Subida mensual de la hipoteca variable media en la revisión anual",
+    "context": "El Euríbor medio de diciembre ronda el 3,32 %, frente al 2,27 % de hace un año. Para una hipoteca media, esa diferencia supone pagar unos 86 euros más al mes. Es un recordatorio de por qué los compradores miran cada vez más las hipotecas a tipo fijo o mixto."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2381,7 +2385,7 @@
       "label": "Financiación",
       "status": "bad",
       "value": "Tensionada",
-      "text": "El Euríbor encadena cinco subidas y se acerca al 3,4 % (3,368 %); la media de diciembre (3,321 %) ya supera la de noviembre, así que las revisiones de enero serán algo más caras."
+      "text": "El Euríbor baja al 3,352 % tras cinco subidas; la media de diciembre (3,323 %) supera la de noviembre y la hipoteca variable media subirá unos 86 euros al mes en la revisión anual."
     },
     {
       "label": "Actividad",
@@ -2411,7 +2415,7 @@
   "forecasts": [
     {
       "topic": "Euríbor a 12 meses",
-      "now": "3,368 % (21/12/2026); media provisional de diciembre 3,321 %",
+      "now": "3,352 % (22/12/2026); media provisional de diciembre 3,323 %",
       "items": [
         {
           "source": "Funcas (panel)",
@@ -3123,7 +3127,7 @@
         },
         {
           "label": "Prima de riesgo",
-          "value": "54 pb",
+          "value": "55 pb",
           "status": "good",
           "id": "prima"
         },
@@ -3325,7 +3329,7 @@
   "macro": {
     "updated": "2026-11-15",
     "curve": {
-      "date": "21/12/2026",
+      "date": "22/12/2026",
       "points": [
         {
           "plazo": "6 m",
@@ -3345,7 +3349,7 @@
         {
           "plazo": "10 a",
           "years": 10,
-          "value": 3.742
+          "value": 3.776
         },
         {
           "plazo": "15 a",
@@ -3433,17 +3437,16 @@
           {
             "id": "bono10",
             "label": "Bono a 10 años",
-            "value": 3.742,
+            "value": 3.776,
             "unit": "%",
             "decimals": 3,
-            "change": 0.013,
+            "change": 0.034,
             "change_unit": null,
-            "date": "21/12/2026",
+            "date": "22/12/2026",
             "detail": "",
             "source": "Mercado",
             "url": "https://www.idealista.com/news/taxonomy/term/17056",
             "history": [
-              3.811,
               3.831,
               3.76,
               3.734,
@@ -3454,7 +3457,8 @@
               3.628,
               3.662,
               3.729,
-              3.742
+              3.742,
+              3.776
             ],
             "good_when": null,
             "why": "Estable tras el resultado electoral.",
@@ -3501,12 +3505,12 @@
           {
             "id": "pendiente",
             "label": "Pendiente 10 a − 12 m",
-            "value": 0.646,
+            "value": 0.68,
             "unit": " pp",
             "decimals": 2,
             "change": null,
             "change_unit": null,
-            "date": "21/12/2026",
+            "date": "22/12/2026",
             "detail": "",
             "source": "Cálculo propio",
             "url": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-12-meses-x-al-x",
