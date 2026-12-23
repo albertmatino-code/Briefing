@@ -32,7 +32,7 @@
     }
   ],
   "markets": {
-    "asof": "Ibex: tarde del 23/12 · DAX, CAC, FTSE y Euro Stoxx 50: mañana del 23/12 · S&P 500, Nasdaq y Dow: intradía del 23/12 (nivel calculado con el % sobre el cierre del 22/12) · Nikkei: cierre del 23/12 · Oro, EUR/USD y bono de EE. UU.: 23/12 · Brent: dato anterior (las fuentes del 23/12 no coinciden) · DXY: 11/12 · Cripto: 23/12",
+    "asof": "Ibex: tarde del 23/12 · DAX, CAC, FTSE y Euro Stoxx 50: mañana del 23/12 · S&P 500, Nasdaq y Dow: intradía del 23/12 (nivel calculado con el % sobre el último dato disponible) · Nikkei: cierre del 23/12 · Oro, EUR/USD y bono de EE. UU.: 23/12 · Brent: dato anterior (las fuentes del 23/12 no coinciden) · DXY: 11/12 · Cripto: 23/12",
     "indices": [
       {
         "id": "ibex",
@@ -118,7 +118,7 @@
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24697.6,
+        "value": 24709.36,
         "change_pct": -0.2,
         "history": [
           24429.88,
@@ -150,7 +150,7 @@
           24888.18,
           25144.09,
           24758.88,
-          24697.6
+          24709.36
         ],
         "why": "Cede un 0,2 % tras caer un 1,1 % el martes por la ley de chips y la rebaja de rating de Nvidia (AA-)."
       },
