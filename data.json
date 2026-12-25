@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-24T17:10:00+01:00",
-  "edition": "Jueves 24 de diciembre de 2026",
-  "headline": "Nochebuena en calma: el Ibex encadena seis subidas y se consolida por encima de los 19.500 puntos gracias a la tregua comercial EE. UU.-China; el PP apunta al 12 de enero para la investidura de Feijóo.",
+  "updated": "2026-12-25T17:10:00+01:00",
+  "edition": "Viernes 25 de diciembre de 2026 (Navidad)",
+  "headline": "Navidad con los mercados cerrados: PP y PSOE respaldan el mensaje del Rey y la izquierda lo critica; Wall Street cerró Nochebuena en máximos y el bitcoin roza los 50.000 $.",
   "brief_60s": [
-    "El Ibex sube un 0,35 % en la media sesión de Nochebuena (19.532 puntos), encadena seis subidas, su mejor racha desde agosto, y gana un 12,85 % en el año.",
-    "EE. UU. y China prorrogan seis meses su tregua comercial, hasta julio de 2027; Wall Street y los chips abren al alza.",
-    "El PP prevé cerrar el pacto con Vox después de Reyes y votar la investidura de Feijóo el 12 de enero; Vox aún no ha decidido si entra en el Gobierno.",
-    "El Euríbor repunta al 3,369 %, máximo del mes (media de diciembre: 3,328 %), y el bono español sube al 3,82 %.",
-    "Inmobiliario: Banca March compra a Colonial la sede de Vocento en Madrid y Tishman Speyer adquiere Gran Vía 48."
+    "PP y PSOE respaldan el mensaje de Navidad de Felipe VI, centrado en la concordia; ERC, IU, BNG y Frente Amplio lo critican y EH Bildu no lo valora.",
+    "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas del Rey previa a la investidura.",
+    "Wall Street cerró Nochebuena al alza: el Dow sube un 0,86 % y el S&P 500 suma un 6,6 % en seis sesiones; las Bolsas reabren el lunes 28.",
+    "La Generalitat multa con 720.000 euros al fondo NAD por alquilar habitaciones en Barcelona por encima del tope.",
+    "Comprar sale un 22 % más barato que alquilar en España, pero en Barcelona la diferencia es solo del 3 % y hacen falta más de 100.000 euros de ahorro."
   ],
   "ukio_takeaways": [
-    "Compradores con hipoteca: con un Euríbor medio de diciembre en torno al 3,33 %, las revisiones de enero encarecerán las cuotas variables; conviene comparar ofertas fijas antes de que los bancos actualicen precios.",
-    "Vendedores: la Bolsa en máximos del año y el cierre de grandes operaciones de oficinas (Colonial, Banca March) muestran que el capital sigue activo; es un buen momento para preparar las ventas de enero.",
-    "Inversores y fondos: la investidura podría votarse el 12 de enero; hasta entonces no habrá novedades normativas sobre vivienda, lo que da margen para cerrar operaciones con las reglas actuales."
+    "Inversores en alquiler: la multa al fondo NAD confirma que la Generalitat sanciona también el alquiler por habitaciones por encima del índice; conviene revisar los contratos de los edificios en cartera antes de comprarlos.",
+    "Compradores: en Barcelona la cuota hipotecaria es casi igual que el alquiler y la entrada supera los 100.000 euros; los compradores que no tengan ahorros suficientes seguirán alquilando, lo que mantiene la presión sobre el alquiler.",
+    "Vendedores: semana sin mercado; enero arrancará con el Euríbor en torno al 3,37 % y con la investidura pendiente, dos factores que pesan sobre la decisión de los compradores."
   ],
   "today": [
     {
-      "time": "14:00",
-      "event": "Cierre de la Bolsa española (media sesión)",
-      "why": "El Ibex encadena seis subidas; reabre el lunes 28."
+      "time": "Todo el día",
+      "event": "Mercados cerrados por Navidad",
+      "why": "Las Bolsas europeas y Wall Street reabren el lunes 28; no se publica el Euríbor."
     },
     {
-      "time": "19:00",
-      "event": "Cierre anticipado de Wall Street",
-      "why": "Sesión corta de Nochebuena; el 25 está cerrado."
+      "time": "12:00",
+      "event": "Bendición Urbi et Orbi del papa León XIV",
+      "why": "Mensaje centrado en las guerras de Ucrania, Gaza y Sudán."
     },
     {
-      "time": "21:00",
-      "event": "Discurso de Nochebuena de Felipe VI",
-      "why": "El primero tras las elecciones y antes del cambio de Gobierno."
+      "time": "Todo el día",
+      "event": "Huelga de repartidores de plataformas (33 horas)",
+      "why": "Afecta a Glovo, Uber Eats y Just Eat."
     }
   ],
   "markets": {
-    "asof": "Ibex: cierre del 24/12 (sesión hasta las 14:00) · CAC y FTSE: mediodía del 24/12 · DAX y Euro Stoxx 50: 23/12 (Fráncfort cierra el 24/12) · Wall Street: apertura del 24/12 · Nikkei: cierre del 24/12 · EUR/USD y DXY: 24/12 · Oro y bono de EE. UU.: 23/12 · Brent: dato anterior (las fuentes del 24/12 no coinciden) · Cripto: 24/12 (el % 24 h de Bitcoin está calculado)",
+    "asof": "Mercados cerrados el 25/12 por Navidad · Ibex: cierre del 24/12 · CAC, FTSE y Wall Street: cierre del 24/12 · DAX y Euro Stoxx 50: 23/12 · Nikkei: cierre del 24/12 (no hay dato del 25/12) · Oro: 24/12 · EUR/USD y DXY: 24/12 · Bono de EE. UU.: 23/12 · Brent: dato anterior (las fuentes no coinciden) · Cripto: 25/12 (Cardano: 24/12; % 24 h calculados sobre el dato de ayer)",
     "indices": [
       {
         "id": "ibex",
@@ -78,10 +78,9 @@
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7396.06,
-        "change_pct": 0.24,
+        "value": 7430.93,
+        "change_pct": 0.71,
         "history": [
-          7175.83,
           6910.39,
           7181.0,
           7237.0,
@@ -110,18 +109,18 @@
           7363.28,
           7311.05,
           7310.75,
-          7396.06
+          7396.06,
+          7430.93
         ],
-        "why": "Abre al alza en la sesión corta de Nochebuena (cierra a las 13:00 de Nueva York) tras subir un 0,8 % el miércoles con la prórroga de la tregua comercial con China."
+        "why": "Cierra la sesión corta de Nochebuena con una subida del 0,71 %; gana un 6,6 % en seis sesiones, su mejor racha prenavideña registrada, impulsado por la prórroga de la tregua comercial con China."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 25112.21,
-        "change_pct": 0.33,
+        "value": 25187.15,
+        "change_pct": 0.63,
         "history": [
-          23879.2,
           22617.73,
           23924.0,
           24089.0,
@@ -150,18 +149,18 @@
           25144.09,
           24758.88,
           24709.36,
-          25112.21
+          25112.21,
+          25187.15
         ],
-        "why": "Los chips rebotan con la prórroga de la tregua comercial entre EE. UU. y China hasta julio de 2027; el miércoles recuperó los 25.000 puntos (+1,1 %)."
+        "why": "Sube un 0,63 % en Nochebuena con el rebote de los chips; gana un 1,2 % en la semana."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 50271.27,
-        "change_pct": 0.33,
+        "value": 50539.15,
+        "change_pct": 0.86,
         "history": [
-          50198.17,
           49097.06,
           48147.33,
           49595.0,
@@ -190,9 +189,10 @@
           49871.93,
           49805.48,
           49856.23,
-          50271.27
+          50271.27,
+          50539.15
         ],
-        "why": "Supera los 50.000 puntos en la sesión corta de Nochebuena, tras subir un 0,65 % el miércoles."
+        "why": "Sube un 0,86 % y cierra por encima de los 50.500 puntos; gana un 2 % en la semana. Wall Street reabre el lunes 28."
       },
       {
         "id": "dax",
@@ -237,10 +237,9 @@
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8388.0,
-        "change_pct": 0.39,
+        "value": 8382.2,
+        "change_pct": 0.32,
         "history": [
-          8313.71,
           8228.0,
           8195.86,
           8029.08,
@@ -269,15 +268,16 @@
           8154,
           8170.3,
           8338.62,
-          8388.0
+          8388.0,
+          8382.2
         ],
-        "why": "Sube cerca de un 0,4 % en la media sesión de Nochebuena, apoyado en la tregua comercial y en el abaratamiento del petróleo."
+        "why": "Cierra la media sesión de Nochebuena con una subida del 0,32 %, su sexta seguida (+4,6 %); en el año apenas gana un 2,9 %, rezagado frente a Londres (+10,2 %)."
       },
       {
         "id": "ftse",
         "label": "FTSE 100",
         "region": "Reino Unido",
-        "value": 10946.0,
+        "value": 10946.32,
         "change_pct": 0.36,
         "history": [
           10811.77,
@@ -299,9 +299,10 @@
           10596,
           10685,
           10867.82,
-          10946.0
+          10946.0,
+          10946.32
         ],
-        "why": "Sube un 0,36 % en la media sesión de Nochebuena y encadena seis subidas."
+        "why": "Cierra la media sesión de Nochebuena con una subida del 0,36 %; gana alrededor de un 10 % en el año. Londres reabre el lunes 28 (el 28 es festivo en el Reino Unido: Boxing Day trasladado)."
       },
       {
         "id": "stoxx50",
@@ -462,10 +463,10 @@
         "id": "gold",
         "label": "Oro",
         "unit": "$/oz",
-        "value": 3620,
+        "value": 3650,
         "decimals": 0,
-        "change_pct": null,
-        "note": "23/12",
+        "change_pct": 0.8,
+        "note": "24/12",
         "history": [
           3874,
           3888.1,
@@ -485,9 +486,10 @@
           3700,
           3659,
           3673.85,
-          3620
+          3620,
+          3650
         ],
-        "why": "Cae hacia los 3.620 $ con el bono americano por encima del 5 % y un dólar fuerte."
+        "why": "Sube hacia los 3.650 $ la onza, apoyado en la caída del petróleo y en compras de refugio, aunque el bono americano por encima del 5 % limita el avance."
       },
       {
         "id": "dxy",
@@ -564,11 +566,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 47809.0,
-        "chg_24h": 1.2,
-        "chg_7d": 5.8,
+        "usd": 49711.79,
+        "chg_24h": 3.98,
+        "chg_7d": 11.8,
         "history": [
-          58883.45,
           60746,
           61579,
           59853,
@@ -597,19 +598,19 @@
           45076.78,
           45368,
           47262.46,
-          47809.0
+          47809.0,
+          49711.79
         ],
-        "why": "Rebota hasta cerca de 48.000 $, con flujos mixtos en los ETF y poca negociación por las fiestas."
+        "why": "Sube cerca de un 4 % en Navidad y se acerca a los 50.000 $, con un mercado de poco volumen y más apetito por el riesgo tras la tregua comercial."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1542.76,
-        "chg_24h": -0.14,
-        "chg_7d": 8.0,
+        "usd": 1579.22,
+        "chg_24h": 2.36,
+        "chg_7d": 11.2,
         "history": [
-          1695,
           1696.93,
           1738.18,
           1659.28,
@@ -638,19 +639,19 @@
           1505.6,
           1474.54,
           1521.41,
-          1542.76
+          1542.76,
+          1579.22
         ],
-        "why": "Se mantiene estable, por encima de 1.500 $."
+        "why": "Sube por encima de los 1.570 $, en línea con el resto del mercado."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.786,
-        "chg_24h": 0.96,
-        "chg_7d": 3.4,
+        "usd": 0.8113,
+        "chg_24h": 3.22,
+        "chg_7d": 6.5,
         "history": [
-          0.88,
           0.9309,
           0.9171,
           0.9508,
@@ -679,9 +680,10 @@
           0.7582,
           0.7425,
           0.78,
-          0.786
+          0.786,
+          0.8113
         ],
-        "why": "Sube cerca de un 1 %, hasta 0,79 $."
+        "why": "Supera los 0,80 $ por primera vez en varias semanas."
       },
       {
         "id": "cardano",
@@ -1022,13 +1024,31 @@
   "news": {
     "politica": [
       {
+        "title": "PP y PSOE respaldan el mensaje de Navidad del Rey; ERC, IU, BNG y otros lo critican",
+        "summary": "Feijóo lo califica de «lúcido y reconfortante» por su llamamiento a la concordia; IU reprocha que no mencionara la corrupción y el BNG lo acusa de alinearse con la derecha. EH Bildu no lo valora.",
+        "impact": "Alto",
+        "source": "Vozpópuli",
+        "url": "https://www.vozpopuli.com/espana/las-reacciones-politicas-al-discurso-navideno-del-rey-felipe-vi-del-respaldo-del-pp-a-las-criticas-de-la-izquierda.html",
+        "time": "25/12",
+        "new": true
+      },
+      {
+        "title": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas del Rey",
+        "summary": "El Rey debe consultar a los partidos antes de proponer un candidato a la investidura.",
+        "impact": "Medio",
+        "source": "La Región",
+        "url": "https://www.laregion.es/espana/respaldo-pp-psoe-criticas-bng_1_20261225-4543306.html",
+        "time": "25/12",
+        "new": true
+      },
+      {
         "title": "El PP prevé cerrar el pacto con Vox después de Reyes y votar la investidura de Feijóo el 12 de enero",
         "summary": "Vox garantiza su voto a favor, pero aún no ha decidido si entra en el Gobierno; sin acuerdo programático, la investidura podría irse a febrero.",
         "impact": "Alto",
         "source": "El Diario de Madrid",
         "url": "https://www.eldiariodemadrid.es/politica/acuerdo-pp-vox-despues-reyes-investidura-feijoo-enero-2027/20261223172202150169.html",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Felipe VI pronuncia su discurso de Nochebuena en vísperas del cambio de Gobierno",
@@ -1037,7 +1057,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
         "time": "24/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El PSOE estudia acudir al Constitucional si se prohíben las lenguas cooficiales en el Congreso",
@@ -1046,24 +1066,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
         "time": "24/12",
-        "new": true
-      },
-      {
-        "title": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso con 186 votos",
-        "summary": "Promete regeneración e independencia en su primer discurso; arranca la XVI legislatura.",
-        "impact": "Alto",
-        "source": "Público",
-        "url": "https://www.publico.es/politica/congreso/constitucion-cortes-generales-directo.html",
-        "time": "23/12",
-        "new": false
-      },
-      {
-        "title": "Pedro Rollán, reelegido presidente del Senado con 156 votos",
-        "summary": "El PP controla las Mesas de ambas cámaras con Vox.",
-        "impact": "Alto",
-        "source": "Libertad Digital",
-        "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/constitucion-cortes-en-directo-7508649/",
-        "time": "23/12",
         "new": false
       }
     ],
@@ -1075,7 +1077,7 @@
         "source": "Moncloa.com",
         "url": "https://www.moncloa.com/2026/12/23/deficit-administraciones-publicas-pib-octubre-3492797",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El INE eleva al 0,7 % el crecimiento del PIB en el tercer trimestre",
@@ -1116,13 +1118,22 @@
     ],
     "sociedad": [
       {
+        "title": "Los repartidores de Glovo, Uber Eats y Just Eat, llamados a una huelga de 33 horas",
+        "summary": "Coincide con uno de los días de más pedidos del año.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre-1330-horas/",
+        "time": "25/12",
+        "new": true
+      },
+      {
         "title": "Sánchez mantiene la videoconferencia navideña con los militares desplegados en el exterior",
         "summary": "Es uno de sus últimos actos como presidente en funciones.",
         "impact": "Bajo",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
         "time": "24/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Madrid inaugura el túnel del Paseo Verde del Suroeste en el soterramiento de la A-5",
@@ -1150,18 +1161,27 @@
         "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
         "time": "22/12",
         "new": false
-      },
-      {
-        "title": "Se entrega y confiesa el autor de la agresión a Carlos Mazón en Alicante",
-        "summary": "Un joven de 22 años pasa hoy a disposición judicial.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-martes-22-de-diciembre-de-2026-1340-horas/",
-        "time": "22/12",
-        "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "Rusia y Ucrania mantienen una tregua de 48 horas por Navidad, con acusaciones mutuas de violaciones",
+        "summary": "Es el primer alto el fuego navideño desde el inicio de la guerra.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
+        "time": "25/12",
+        "new": true
+      },
+      {
+        "title": "El papa León XIV denuncia en el Urbi et Orbi el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+        "summary": "Primera bendición navideña de un año marcado por los conflictos.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
+        "time": "25/12",
+        "new": true
+      },
       {
         "title": "Primer día de la tregua navideña entre Rusia y Ucrania",
         "summary": "La población de Leópolis prepara la Navidad durante el alto el fuego.",
@@ -1169,7 +1189,7 @@
         "source": "EFE (vía swissinfo.ch)",
         "url": "https://www.swissinfo.ch/spa/temas-del-d%C3%ADa-de-efe-internacional-del-jueves-24-de-diciembre-(09:00-horas)/92592068",
         "time": "24/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El papa León XIV celebra la misa del Gallo en San Pedro",
@@ -1178,7 +1198,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/24/temas-del-dia-de-efe-internacional-del-jueves-24-de-diciembre-1200-gmt/",
         "time": "24/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Al menos 12 civiles muertos en un ataque aéreo paquistaní en Afganistán",
@@ -1187,24 +1207,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
         "time": "23/12",
-        "new": false
-      },
-      {
-        "title": "La Comisión Europea e Israel pactan una hoja de ruta para reconducir su relación",
-        "summary": "Tras dos años de tensiones.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
-        "time": "23/12",
-        "new": false
-      },
-      {
-        "title": "El Senado de EE. UU. aprueba endurecer la exportación de chips a China y Nvidia arrastra al Nasdaq",
-        "summary": "El Nasdaq cae un 1 %; China advierte de contramedidas.",
-        "impact": "Alto",
-        "source": "El Tiempo Latino",
-        "url": "https://eltiempolatino.com/2026/12/22/mercados/nasdaq-arrastra-la-apertura-cae-mas-de-1-por-la-ley-de-exportacion-de-chips-s-p-500-retrocede-cerca-de-0-5-y-dow-jones-queda-plano/",
-        "time": "22/12",
         "new": false
       }
     ],
@@ -1216,7 +1218,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/23/eeuu-y-china-acuerdan-extender-por-otros-seis-meses-su-tregua-comercial-hasta-julio-de-2027/",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El PIB de EE. UU. confirma un crecimiento del 4,3 % anualizado en el tercer trimestre",
@@ -1257,13 +1259,22 @@
     ],
     "mercados": [
       {
+        "title": "Wall Street cierra Nochebuena en máximos: el S&P 500 suma su mejor racha prenavideña",
+        "summary": "El Dow sube un 0,86 % y supera los 50.500 puntos; el S&P 500 gana un 6,6 % en seis sesiones.",
+        "impact": "Medio",
+        "source": "El Tiempo Latino",
+        "url": "https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china/",
+        "time": "24/12",
+        "new": true
+      },
+      {
         "title": "El Ibex se consolida por encima de los 19.500 puntos con seis subidas seguidas",
         "summary": "Sube un 0,35 % en la media sesión de Nochebuena, su mejor racha desde agosto, y gana un 12,85 % en el año; la Bolsa reabre el lunes 28.",
         "impact": "Medio",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/24/el-ibex-gana-el-035-y-encadena-seis-subidas-consecutivas-su-mejor-racha-desde-agosto/",
         "time": "24/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex supera los 19.500 puntos en su quinta sesión seguida al alza",
@@ -1291,18 +1302,18 @@
         "url": "https://eltiempolatino.com/2026/12/22/mercados/nasdaq-arrastra-la-apertura-cae-mas-de-1-por-la-ley-de-exportacion-de-chips-s-p-500-retrocede-cerca-de-0-5-y-dow-jones-queda-plano/",
         "time": "22/12",
         "new": false
-      },
-      {
-        "title": "El Ibex sube por cuarta sesión y se acerca a los 19.300 puntos",
-        "summary": "La banca tira del índice y esquiva la caída de los chips.",
-        "impact": "Medio",
-        "source": "Noticias Bancarias",
-        "url": "https://noticiasbancarias.com/bolsa/22/12/2026/ibex-35-sube-un-071-y-se-acerca-a-los-19-300-puntos/289671.html",
-        "time": "22/12",
-        "new": false
       }
     ],
     "cripto": [
+      {
+        "title": "El bitcoin se acerca a los 50.000 $ en Navidad",
+        "summary": "Sube cerca de un 4 % en 24 horas, en un mercado con poco volumen por las fiestas.",
+        "impact": "Bajo",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/tecno/2026/12/25/como-se-han-comportado-las-criptomonedas-hoy-analisis-de-su-volatilidad-y-tendencias/",
+        "time": "25/12",
+        "new": true
+      },
       {
         "title": "Los operadores de derivados de bitcoin afrontan un vencimiento navideño de 12.000 millones",
         "summary": "Bitcoin cede hasta los 46.500 $ tras el rebote del sábado.",
@@ -1338,15 +1349,6 @@
         "url": "https://www.eleconomista.es/cripto/noticias/14034378/12/26/el-bitcoin-rebota-cerca-de-un-15-tras-tocar-minimos-no-vistos-de-2024.html",
         "time": "07/12",
         "new": false
-      },
-      {
-        "title": "Bitcoin rebota a 44.000 dólares tras tocar mínimos desde 2024",
-        "summary": "El mercado sigue en 'miedo extremo' tras la capitulación del fin de semana.",
-        "impact": "Medio",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/tecno/2026/12/06/criptomonedas-valor-de-las-principales-divisas-digitales-hoy-domingo-6-de-diciembre/",
-        "time": "06/12",
-        "new": false
       }
     ],
     "inmo_espana": [
@@ -1357,7 +1359,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/banca-march-compra-sede-vocento-madrid/",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Tishman Speyer compra el complejo de apartamentos de Gran Vía 48, en Madrid",
@@ -1366,7 +1368,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Madrid bajará el ITP de la vivienda usada del 6 % al 4 % para los menores de 40 años en 2027",
@@ -1425,6 +1427,24 @@
     ],
     "inmo_bcn": [
       {
+        "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
+        "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
+        "impact": "Alto",
+        "source": "La Directa (vía Moncloa.com)",
+        "url": "https://www.moncloa.com/2026/12/24/sancion-alquiler-cataluna-fondo-nad-3493172",
+        "time": "24/12",
+        "new": true
+      },
+      {
+        "title": "Comprar sale un 22 % más barato que alquilar, pero en Barcelona la diferencia es solo del 3 %",
+        "summary": "La cuota hipotecaria media es de 876 euros, frente a 1.129 euros de alquiler; en Barcelona hacen falta más de 100.000 euros de ahorro para comprar.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/23/930244-la-cuota-hipotecaria-para-comprar-es-un-22-mas-baja-que-el-alquiler-pero-hacen",
+        "time": "23/12",
+        "new": true
+      },
+      {
         "title": "Propietarios de Barcelona denuncian las cartas de la Unidad Antidesahucios en edificios recién comprados",
         "summary": "El Ayuntamiento busca detectar casos de acoso inmobiliario; los propietarios lo ven como hostigamiento.",
         "impact": "Medio",
@@ -1477,27 +1497,18 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/19/929899-barcelona-da-luz-verde-al-primer-nuevo-hotel-en-ciutat-vella-desde-el-veto-de-colau",
         "time": "19/12",
         "new": false
-      },
-      {
-        "title": "El alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio",
-        "summary": "En Barcelona, un piso de 60 m² equivale al 106 % del salario neto de un trabajador medio del comercio, según UGT.",
-        "impact": "Alto",
-        "source": "El País (vía Que.es)",
-        "url": "https://www.que.es/2026/12/19/precio-alquiler-40-sueldo-convenio/",
-        "time": "19/12",
-        "new": false
-      },
-      {
-        "title": "La vivienda usada marca un nuevo máximo: 2.981 €/m² tras subir un 10,4 % en un año",
-        "summary": "Barcelona (1.150 €/mes) y Madrid (1.200 €/mes) lideran las rentas medias del alquiler.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda",
-        "time": "17/12",
-        "new": false
       }
     ],
     "regulacion": [
+      {
+        "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
+        "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
+        "impact": "Alto",
+        "source": "La Directa (vía Moncloa.com)",
+        "url": "https://www.moncloa.com/2026/12/24/sancion-alquiler-cataluna-fondo-nad-3493172",
+        "time": "24/12",
+        "new": true
+      },
       {
         "title": "Propietarios de Barcelona denuncian las cartas de la Unidad Antidesahucios en edificios recién comprados",
         "summary": "El Ayuntamiento busca detectar casos de acoso inmobiliario; los propietarios lo ven como hostigamiento.",
@@ -1560,18 +1571,18 @@
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/12/925714-me-han-multado-por-no-declarar-el-alquiler-consecuencias-y-sanciones",
         "time": "12/12",
         "new": false
-      },
-      {
-        "title": "Lleida, Reus y otros 20 municipios catalanes perderán los topes al alquiler en marzo",
-        "summary": "El BOE publica la prórroga: Barcelona, Girona y Tarragona mantienen la zona tensionada hasta marzo de 2028.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda",
-        "time": "10/12",
-        "new": false
       }
     ],
     "hipotecas": [
+      {
+        "title": "Comprar sale un 22 % más barato que alquilar, pero en Barcelona la diferencia es solo del 3 %",
+        "summary": "La cuota hipotecaria media es de 876 euros, frente a 1.129 euros de alquiler; en Barcelona hacen falta más de 100.000 euros de ahorro para comprar.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/23/930244-la-cuota-hipotecaria-para-comprar-es-un-22-mas-baja-que-el-alquiler-pero-hacen",
+        "time": "23/12",
+        "new": true
+      },
       {
         "title": "La hipoteca variable media se encarecerá unos 86 euros al mes en la revisión con el Euríbor de diciembre",
         "summary": "El Euríbor baja al 3,352 %, pero la media del mes supera claramente la de hace un año (2,267 %).",
@@ -1607,15 +1618,6 @@
         "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14036362/12/26/la-vivienda-desafia-la-subida-de-los-tipos-acumula-una-alza-de-precios-del-26-desde-2023-y-seguira-encareciendose.html",
         "time": "15/12",
         "new": false
-      },
-      {
-        "title": "Los bancos certifican la caída de las hipotecas: −4,7 % en octubre",
-        "summary": "El crédito para comprar vivienda baja a 6.736 millones, segundo mes de retroceso.",
-        "impact": "Alto",
-        "source": "The Objective",
-        "url": "https://theobjective.com/economia/banca/2026-12-07/bancos-caida-hipotecas-octubre/",
-        "time": "07/12",
-        "new": false
       }
     ],
     "inversion": [
@@ -1626,7 +1628,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/banca-march-compra-sede-vocento-madrid/",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Tishman Speyer compra el complejo de apartamentos de Gran Vía 48, en Madrid",
@@ -1635,7 +1637,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Culmia y Munich Re preparan la salida a bolsa de su plataforma de alquiler asequible",
@@ -1700,7 +1702,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/banca-march-compra-sede-vocento-madrid/",
         "time": "23/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Gobierno vasco compra 510 viviendas a Testa Residencial (Blackstone)",
@@ -1750,6 +1752,24 @@
     ],
     "alquiler": [
       {
+        "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
+        "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
+        "impact": "Alto",
+        "source": "La Directa (vía Moncloa.com)",
+        "url": "https://www.moncloa.com/2026/12/24/sancion-alquiler-cataluna-fondo-nad-3493172",
+        "time": "24/12",
+        "new": true
+      },
+      {
+        "title": "Comprar sale un 22 % más barato que alquilar, pero en Barcelona la diferencia es solo del 3 %",
+        "summary": "La cuota hipotecaria media es de 876 euros, frente a 1.129 euros de alquiler; en Barcelona hacen falta más de 100.000 euros de ahorro para comprar.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/23/930244-la-cuota-hipotecaria-para-comprar-es-un-22-mas-baja-que-el-alquiler-pero-hacen",
+        "time": "23/12",
+        "new": true
+      },
+      {
         "title": "El AMB cede a Hàbitat 3 la gestión de 214 viviendas de alquiler social durante 99 años",
         "summary": "El IMPSOL transfiere cinco bloques mediante derecho de superficie.",
         "impact": "Medio",
@@ -1774,24 +1794,6 @@
         "source": "Que.es",
         "url": "https://www.que.es/2026/12/21/flex-living-espana-packaged-living/",
         "time": "21/12",
-        "new": false
-      },
-      {
-        "title": "El alquiler se come más del 40 % del sueldo en nueve de cada diez salarios de convenio",
-        "summary": "En Barcelona, un piso de 60 m² equivale al 106 % del salario neto de un trabajador medio del comercio, según UGT.",
-        "impact": "Alto",
-        "source": "El País (vía Que.es)",
-        "url": "https://www.que.es/2026/12/19/precio-alquiler-40-sueldo-convenio/",
-        "time": "19/12",
-        "new": false
-      },
-      {
-        "title": "Stop Desahucios pide al futuro Gobierno de PP y Vox que no derogue el 'Decreto Maricarmen'",
-        "summary": "La plataforma reclama mantener la protección a inquilinos vulnerables.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026-1345-horas/",
-        "time": "19/12",
         "new": false
       }
     ],
@@ -1845,22 +1847,31 @@
     "hoy": {
       "politica": [
         {
+          "title": "PP y PSOE respaldan el mensaje de Navidad del Rey; ERC, IU, BNG y otros lo critican",
+          "summary": "Feijóo lo califica de «lúcido y reconfortante» por su llamamiento a la concordia; IU reprocha que no mencionara la corrupción y el BNG lo acusa de alinearse con la derecha. EH Bildu no lo valora.",
+          "impact": "Alto",
+          "source": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/espana/las-reacciones-politicas-al-discurso-navideno-del-rey-felipe-vi-del-respaldo-del-pp-a-las-criticas-de-la-izquierda.html",
+          "time": "25/12",
+          "new": true
+        },
+        {
+          "title": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas del Rey",
+          "summary": "El Rey debe consultar a los partidos antes de proponer un candidato a la investidura.",
+          "impact": "Medio",
+          "source": "La Región",
+          "url": "https://www.laregion.es/espana/respaldo-pp-psoe-criticas-bng_1_20261225-4543306.html",
+          "time": "25/12",
+          "new": true
+        },
+        {
           "title": "El PP prevé cerrar el pacto con Vox después de Reyes y votar la investidura de Feijóo el 12 de enero",
           "summary": "Vox garantiza su voto a favor, pero aún no ha decidido si entra en el Gobierno; sin acuerdo programático, la investidura podría irse a febrero.",
           "impact": "Alto",
           "source": "El Diario de Madrid",
           "url": "https://www.eldiariodemadrid.es/politica/acuerdo-pp-vox-despues-reyes-investidura-feijoo-enero-2027/20261223172202150169.html",
           "time": "23/12",
-          "new": true
-        },
-        {
-          "title": "Felipe VI pronuncia su discurso de Nochebuena en vísperas del cambio de Gobierno",
-          "summary": "Será a las 21:00, tras un año marcado por la visita del papa, las tragedias ferroviarias de Adamuz y Urda y la entrada masiva de migrantes en Ceuta.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
-          "time": "24/12",
-          "new": true
+          "new": false
         },
         {
           "title": "El PSOE estudia acudir al Constitucional si se prohíben las lenguas cooficiales en el Congreso",
@@ -1869,7 +1880,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
           "time": "24/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso con 186 votos",
@@ -1879,34 +1890,16 @@
           "url": "https://www.publico.es/politica/congreso/constitucion-cortes-generales-directo.html",
           "time": "23/12",
           "new": false
-        },
-        {
-          "title": "Pedro Rollán, reelegido presidente del Senado con 156 votos",
-          "summary": "El PP controla las Mesas de ambas cámaras con Vox.",
-          "impact": "Alto",
-          "source": "Libertad Digital",
-          "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/constitucion-cortes-en-directo-7508649/",
-          "time": "23/12",
-          "new": false
         }
       ],
       "economia": [
         {
-          "title": "EE. UU. y China prorrogan seis meses su tregua comercial, hasta julio de 2027",
-          "summary": "Trump anunció el acuerdo; las restricciones a los chips siguen siendo el principal foco de tensión.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/23/eeuu-y-china-acuerdan-extender-por-otros-seis-meses-su-tregua-comercial-hasta-julio-de-2027/",
-          "time": "23/12",
-          "new": true
-        },
-        {
-          "title": "El déficit de las Administraciones Públicas se sitúa en el 0,77 % del PIB hasta octubre",
-          "summary": "Sin contar las corporaciones locales; el del Estado suma 40.391 millones y las comunidades autónomas tienen superávit. La AIReF ve desvío en la regla de gasto.",
-          "impact": "Alto",
-          "source": "Moncloa.com",
-          "url": "https://www.moncloa.com/2026/12/23/deficit-administraciones-publicas-pib-octubre-3492797",
-          "time": "23/12",
+          "title": "Wall Street cierra Nochebuena en máximos: el S&P 500 suma su mejor racha prenavideña",
+          "summary": "El Dow sube un 0,86 % y supera los 50.500 puntos; el S&P 500 gana un 6,6 % en seis sesiones.",
+          "impact": "Medio",
+          "source": "El Tiempo Latino",
+          "url": "https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china/",
+          "time": "24/12",
           "new": true
         },
         {
@@ -1916,44 +1909,71 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/24/el-ibex-gana-el-035-y-encadena-seis-subidas-consecutivas-su-mejor-racha-desde-agosto/",
           "time": "24/12",
+          "new": false
+        },
+        {
+          "title": "EE. UU. y China prorrogan seis meses su tregua comercial, hasta julio de 2027",
+          "summary": "Trump anunció el acuerdo; las restricciones a los chips siguen siendo el principal foco de tensión.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/eeuu-y-china-acuerdan-extender-por-otros-seis-meses-su-tregua-comercial-hasta-julio-de-2027/",
+          "time": "23/12",
+          "new": false
+        },
+        {
+          "title": "El déficit de las Administraciones Públicas se sitúa en el 0,77 % del PIB hasta octubre",
+          "summary": "Sin contar las corporaciones locales; el del Estado suma 40.391 millones y las comunidades autónomas tienen superávit. La AIReF ve desvío en la regla de gasto.",
+          "impact": "Alto",
+          "source": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/23/deficit-administraciones-publicas-pib-octubre-3492797",
+          "time": "23/12",
+          "new": false
+        },
+        {
+          "title": "El bitcoin se acerca a los 50.000 $ en Navidad",
+          "summary": "Sube cerca de un 4 % en 24 horas, en un mercado con poco volumen por las fiestas.",
+          "impact": "Bajo",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/25/como-se-han-comportado-las-criptomonedas-hoy-analisis-de-su-volatilidad-y-tendencias/",
+          "time": "25/12",
           "new": true
-        },
-        {
-          "title": "El INE eleva al 0,7 % el crecimiento del PIB en el tercer trimestre",
-          "summary": "El consumo y la inversión se frenan menos de lo previsto; la tasa interanual es del 2,7 %.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
-          "time": "23/12",
-          "new": false
-        },
-        {
-          "title": "El PIB de EE. UU. confirma un crecimiento del 4,3 % anualizado en el tercer trimestre",
-          "summary": "Impulsado por la inversión; el mercado descuenta subidas de la Fed en enero y marzo.",
-          "impact": "Alto",
-          "source": "Press Digital",
-          "url": "https://www.pressdigital.es/articulo/economia/2026-12-23/6143823-pib-eeuu-crece-11-tercer-trimestre-linea-estimaciones-previas",
-          "time": "23/12",
-          "new": false
         }
       ],
       "sociedad": [
         {
-          "title": "Primer día de la tregua navideña entre Rusia y Ucrania",
-          "summary": "La población de Leópolis prepara la Navidad durante el alto el fuego.",
+          "title": "Rusia y Ucrania mantienen una tregua de 48 horas por Navidad, con acusaciones mutuas de violaciones",
+          "summary": "Es el primer alto el fuego navideño desde el inicio de la guerra.",
           "impact": "Alto",
-          "source": "EFE (vía swissinfo.ch)",
-          "url": "https://www.swissinfo.ch/spa/temas-del-d%C3%ADa-de-efe-internacional-del-jueves-24-de-diciembre-(09:00-horas)/92592068",
-          "time": "24/12",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
+          "time": "25/12",
           "new": true
         },
         {
-          "title": "El papa León XIV celebra la misa del Gallo en San Pedro",
-          "summary": "Lo hace tras un año en el que visitó España.",
+          "title": "El papa León XIV denuncia en el Urbi et Orbi el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+          "summary": "Primera bendición navideña de un año marcado por los conflictos.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/24/temas-del-dia-de-efe-internacional-del-jueves-24-de-diciembre-1200-gmt/",
-          "time": "24/12",
+          "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
+          "time": "25/12",
+          "new": true
+        },
+        {
+          "title": "Los repartidores de Glovo, Uber Eats y Just Eat, llamados a una huelga de 33 horas",
+          "summary": "Coincide con uno de los días de más pedidos del año.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre-1330-horas/",
+          "time": "25/12",
+          "new": true
+        },
+        {
+          "title": "Millones de estadounidenses pasan la Navidad bajo alertas por una tormenta invernal",
+          "summary": "Lluvias, nevadas y frío extremo en buena parte del país.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
+          "time": "25/12",
           "new": true
         },
         {
@@ -1963,28 +1983,28 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
           "time": "24/12",
-          "new": true
-        },
-        {
-          "title": "Al menos 12 civiles muertos en un ataque aéreo paquistaní en Afganistán",
-          "summary": "La mayoría, mujeres y niños.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
-          "time": "23/12",
-          "new": false
-        },
-        {
-          "title": "La OCU detecta una subida del 6,4 % en el precio del roscón de Reyes",
-          "summary": "El kilo se encarece en los supermercados.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/23/temas-del-dia-de-efe-espana-del-miercoles-23-de-diciembre-de-2026-1400-horas/",
-          "time": "23/12",
           "new": false
         }
       ],
       "inmobiliario": [
+        {
+          "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
+          "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
+          "impact": "Alto",
+          "source": "La Directa (vía Moncloa.com)",
+          "url": "https://www.moncloa.com/2026/12/24/sancion-alquiler-cataluna-fondo-nad-3493172",
+          "time": "24/12",
+          "new": true
+        },
+        {
+          "title": "Comprar sale un 22 % más barato que alquilar, pero en Barcelona la diferencia es solo del 3 %",
+          "summary": "La cuota hipotecaria media es de 876 euros, frente a 1.129 euros de alquiler; en Barcelona hacen falta más de 100.000 euros de ahorro para comprar.",
+          "impact": "Medio",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/23/930244-la-cuota-hipotecaria-para-comprar-es-un-22-mas-baja-que-el-alquiler-pero-hacen",
+          "time": "23/12",
+          "new": true
+        },
         {
           "title": "Banca March compra a Colonial la sede de Vocento en Madrid",
           "summary": "Un edificio de oficinas de más de 8.800 m²; Colonial acumula ya 529 millones en desinversiones.",
@@ -1992,7 +2012,7 @@
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/banca-march-compra-sede-vocento-madrid/",
           "time": "23/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Tishman Speyer compra el complejo de apartamentos de Gran Vía 48, en Madrid",
@@ -2001,7 +2021,7 @@
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/",
           "time": "23/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Propietarios de Barcelona denuncian las cartas de la Unidad Antidesahucios en edificios recién comprados",
@@ -2010,24 +2030,6 @@
           "source": "OKDiario",
           "url": "https://okdiario.com/economia/vivienda/caseros-barcelona-denuncian-acoso-unidad-antidesahucios-insisten-carta-inquilinos-investigarnos-21447438",
           "time": "23/12",
-          "new": false
-        },
-        {
-          "title": "La hipoteca variable media se encarecerá unos 86 euros al mes en la revisión con el Euríbor de diciembre",
-          "summary": "El Euríbor baja al 3,352 %, pero la media del mes supera claramente la de hace un año (2,267 %).",
-          "impact": "Alto",
-          "source": "Expansión (vía Headtopics)",
-          "url": "https://es.headtopics.com/news/eur-bor-hoy-22-de-diciembre-baja-al-3-352-pero-la-90956814",
-          "time": "22/12",
-          "new": false
-        },
-        {
-          "title": "El Área Metropolitana de Barcelona cede suelo para 78 viviendas asequibles",
-          "summary": "En Santa Coloma de Gramenet, Corbera de Llobregat y Sant Feliu de Llobregat.",
-          "impact": "Medio",
-          "source": "Metrópoli Abierta",
-          "url": "https://metropoliabierta.elespanol.com/gran-barcelona/20261222/nuevas-viviendas-asequibles-area-metropolitana-barcelona-municipios-construiran/1003742822769_0.html",
-          "time": "22/12",
           "new": false
         }
       ]
@@ -2129,6 +2131,15 @@
       ],
       "sociedad": [
         {
+          "title": "Rusia y Ucrania mantienen una tregua de 48 horas por Navidad, con acusaciones mutuas de violaciones",
+          "summary": "Es el primer alto el fuego navideño desde el inicio de la guerra.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
+          "time": "25/12",
+          "new": false
+        },
+        {
           "title": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat",
           "summary": "Fallece tras una larga lucha contra el alzhéimer; fue el alcalde de los Juegos Olímpicos de 1992.",
           "impact": "Alto",
@@ -2163,18 +2174,18 @@
           "url": "https://www.libertaddigital.com/sucesos/2026-11-26/salvamento-maritimo-no-halla-objetos-flotantes-ni-indicios-de-contaminacion-tras-el-naufragio-de-un-carguero-en-ibiza-7497670/",
           "time": "26/11",
           "new": false
-        },
-        {
-          "title": "25N: actos y manifestaciones contra la violencia machista en toda España",
-          "summary": "La ministra de Igualdad preside el acto institucional en Madrid.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/25/temas-del-dia-de-efe-espana-del-miercoles-25-de-noviembre-de-2026-1330-horas/",
-          "time": "25/11",
-          "new": false
         }
       ],
       "inmobiliario": [
+        {
+          "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
+          "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
+          "impact": "Alto",
+          "source": "La Directa (vía Moncloa.com)",
+          "url": "https://www.moncloa.com/2026/12/24/sancion-alquiler-cataluna-fondo-nad-3493172",
+          "time": "24/12",
+          "new": false
+        },
         {
           "title": "Banca March compra a Colonial la sede de Vocento en Madrid",
           "summary": "Un edificio de oficinas de más de 8.800 m²; Colonial acumula ya 529 millones en desinversiones.",
@@ -2209,15 +2220,6 @@
           "source": "idealista/news",
           "url": "https://idealista.com/news/inmobiliario/vivienda/2026/12/18/929644-la-inversion-inmobiliaria-en-espana-aumenta-un-16-8-en-2026-hasta-los-19-118",
           "time": "18/12",
-          "new": false
-        },
-        {
-          "title": "La subida del BCE encarece las hipotecas y presiona la demanda de vivienda",
-          "summary": "Los expertos prevén que el Euríbor se mantenga por encima del 3 % y que se firmen menos hipotecas.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/17/929589-el-bce-sube-los-tipos-al-2-75-y-anade-presion-a-la-vivienda-menos-demanda-e",
-          "time": "17/12",
           "new": false
         }
       ]
@@ -2373,9 +2375,9 @@
     }
   ],
   "number_of_day": {
-    "value": "12,85 %",
-    "label": "Lo que gana el Ibex 35 en 2026 a falta de cuatro sesiones",
-    "context": "El índice cierra la Nochebuena en 19.532 puntos, con seis subidas seguidas. Este año la Bolsa ha resistido las subidas de tipos del BCE y de la Fed, que en cambio encarecen las hipotecas: el Euríbor está más de un punto por encima de hace un año."
+    "value": "3 %",
+    "label": "Lo que la cuota de la hipoteca es más barata que el alquiler en Barcelona",
+    "context": "En el conjunto de España, pagar una hipoteca sale un 22 % más barato que alquilar un piso de dos dormitorios (876 euros frente a 1.129). En Barcelona la ventaja casi desaparece, porque los precios de compra son muy altos, y además hacen falta más de 100.000 euros de entrada. Por eso muchos jóvenes siguen alquilando aunque comprar les saldría más barato al mes."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
