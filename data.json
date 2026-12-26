@@ -24,11 +24,6 @@
       "time": "—",
       "event": "Preparación de la ronda de consultas del Rey",
       "why": "Los partidos fijan posición antes del lunes."
-    },
-    {
-      "time": "—",
-      "event": "Huelga de repartidores de plataformas",
-      "why": "Termina la huelga de 33 horas convocada en Navidad."
     }
   ],
   "markets": {
@@ -1077,8 +1072,8 @@
         "impact": "Medio",
         "source": "Ministerio de Inclusión",
         "url": "https://www.inclusion.gob.es/en/w/aprobada-la-revalorizacion-de-casi-13-millones-de-pensiones-y-prestaciones-en-2027%C2%A0",
-        "time": "26/12",
-        "new": true
+        "time": "17/12",
+        "new": false
       },
       {
         "title": "El déficit de las Administraciones Públicas se sitúa en el 0,77 % del PIB hasta octubre",
@@ -1900,8 +1895,8 @@
           "impact": "Medio",
           "source": "Ministerio de Inclusión",
           "url": "https://www.inclusion.gob.es/en/w/aprobada-la-revalorizacion-de-casi-13-millones-de-pensiones-y-prestaciones-en-2027%C2%A0",
-          "time": "26/12",
-          "new": true
+          "time": "17/12",
+          "new": false
         },
         {
           "title": "El Nikkei cae un 0,6 % en Navidad por los chips",
