@@ -1,33 +1,38 @@
 {
-  "updated": "2026-12-26T17:10:00+01:00",
-  "edition": "Sábado 26 de diciembre de 2026",
-  "headline": "Fin de semana navideño sin mercados: el Rey abre el lunes las consultas para la investidura de Feijóo y España cierra 2026 sin solución para su crisis de vivienda.",
+  "updated": "2026-12-27T17:10:00+01:00",
+  "edition": "Domingo 27 de diciembre de 2026",
+  "headline": "Cuenta atrás para la investidura: el Rey abre mañana las consultas y Abascal da por «hecha» la investidura de Feijóo, aunque el pacto de gobierno con Vox sigue abierto.",
   "brief_60s": [
-    "Felipe VI recibe a los partidos el lunes 28 y el martes 29 en la ronda de consultas; Vox llega con su voto a Feijóo comprometido, pero sin pacto de gobierno.",
-    "El PP quiere votar la investidura la semana del 11 al 15 de enero, antes del Consejo Europeo del 21.",
-    "Las pensiones suben un 3,5 % desde el 1 de enero y las mínimas cerca de un 8,8 %.",
-    "El Nikkei cae un 0,6 % en Navidad por la ley de chips de EE. UU.; el bitcoin se mantiene cerca de 49.300 $.",
-    "EFE hace balance: España despide 2026 sin solución a su crisis de vivienda; en Barcelona, la Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler."
+    "Felipe VI abre el lunes la ronda de consultas; el martes recibe a Abascal (10:00), Armengol por el PSOE (11:00) y Feijóo (12:00).",
+    "Abascal afirma que «la investidura está hecha» y Feijóo dice que las negociaciones van «bien», aunque el pacto no es inminente; el horizonte es mediados de enero.",
+    "Adelante Andalucía, EH Bildu, ERC, Junts y BNG no acudirán a Zarzuela.",
+    "El bitcoin gana un 7 % en la semana, cerca de los 49.750 $, pero pierde un 43 % en 2026.",
+    "La hipoteca sale más barata que el alquiler, pero la entrada (unos 114.500 euros en Barcelona) sigue siendo la gran barrera para comprar."
   ],
   "ukio_takeaways": [
-    "Inversores y fondos: la ronda de consultas del 28 y 29 abre el camino a la investidura en enero; los cambios en la política de vivienda que defienden PP y Vox no llegarán antes de febrero o marzo.",
-    "Compradores: el Euríbor de diciembre cerrará cerca del 3,33 %, más de un punto por encima de hace un año; conviene calcular la cuota con ese nivel antes de firmar en enero.",
-    "Vendedores en Barcelona: con la oferta de alquiler en mínimos y el tope vigente, los pisos vacíos y en buen estado siguen siendo el producto más buscado por compradores finales."
+    "Compradores: lo que frena la compra en Barcelona es la entrada, no la cuota; los compradores que aportan más de un 30 % de entrada consiguen mejores condiciones con el Euríbor en el 3,37 %.",
+    "Inversores y fondos: con la investidura encarrilada para mediados de enero, el mercado empieza a descontar cambios en la Ley de Vivienda; los que esperan a ver la letra pequeña retrasan sus operaciones.",
+    "Vendedores: la semana entre Navidad y Reyes es de poca actividad; es buen momento para preparar documentación y fijar precios realistas antes del arranque de enero."
   ],
   "today": [
     {
       "time": "Todo el día",
       "event": "Fin de semana sin mercados",
-      "why": "Las Bolsas reabren el lunes 28 (Londres, el martes 29)."
+      "why": "Las Bolsas reabren mañana, lunes 28 (Londres, el martes 29)."
     },
     {
       "time": "—",
-      "event": "Preparación de la ronda de consultas del Rey",
-      "why": "Los partidos fijan posición antes del lunes."
+      "event": "Víspera de la ronda de consultas del Rey",
+      "why": "Los partidos fijan posición antes de ir a Zarzuela."
+    },
+    {
+      "time": "24:00",
+      "event": "Termina la primera fase del operativo de tráfico de Navidad",
+      "why": "La DGT prevé millones de desplazamientos durante las fiestas."
     }
   ],
   "markets": {
-    "asof": "Fin de semana: solo cotizan las criptomonedas · Ibex: cierre del 24/12 · CAC, FTSE y Wall Street: cierre del 24/12 · DAX y Euro Stoxx 50: 23/12 · Nikkei: cierre del 25/12 · Oro: 24/12 · EUR/USD y DXY: 24/12 · Bono de EE. UU.: 23/12 · Brent: dato anterior · Cripto: mañana del 26/12 (% 24 h de Bitcoin, Ethereum y XRP calculados sobre el dato de ayer)",
+    "asof": "Fin de semana: solo cotizan las criptomonedas · Ibex: cierre del 24/12 · CAC, FTSE y Wall Street: cierre del 24/12 · DAX y Euro Stoxx 50: 23/12 · Nikkei: cierre del 25/12 · Oro, EUR/USD y DXY: 24/12 · Bono de EE. UU.: 23/12 · Brent: dato anterior · Cripto: mañana del 27/12 (% 24 h de Bitcoin y Ethereum calculados sobre el dato de ayer)",
     "indices": [
       {
         "id": "ibex",
@@ -561,11 +566,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 49300.0,
-        "chg_24h": -0.83,
-        "chg_7d": 4.3,
+        "usd": 49754.73,
+        "chg_24h": 0.92,
+        "chg_7d": 6.9,
         "history": [
-          61579,
           59853,
           58840,
           59385.35,
@@ -594,19 +598,19 @@
           47262.46,
           47809.0,
           49711.79,
-          49300.0
+          49300.0,
+          49754.73
         ],
-        "why": "Se mantiene cerca de los 49.300 $ en un fin de semana tranquilo; aun así, pierde cerca de un 17 % en diciembre."
+        "why": "Sube hasta cerca de 49.750 $ y gana un 7 % en la semana, aunque cierra un 2026 muy negativo: pierde un 43 % en el año."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1576.0,
-        "chg_24h": -0.2,
-        "chg_7d": 0.9,
+        "usd": 1590.79,
+        "chg_24h": 0.94,
+        "chg_7d": 2.2,
         "history": [
-          1738.18,
           1659.28,
           1630.52,
           1657.17,
@@ -635,19 +639,19 @@
           1521.41,
           1542.76,
           1579.22,
-          1576.0
+          1576.0,
+          1590.79
         ],
-        "why": "Cede un 0,7 %, aunque se mantiene por encima de 1.570 $."
+        "why": "Se mantiene cerca de 1.590 $; pierde cerca de un 47 % en 2026."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.8082,
-        "chg_24h": -0.38,
-        "chg_7d": 1.4,
+        "usd": 0.8056,
+        "chg_24h": -0.2,
+        "chg_7d": 2.5,
         "history": [
-          0.9171,
           0.9508,
           0.96,
           0.95,
@@ -676,17 +680,18 @@
           0.78,
           0.786,
           0.8113,
-          0.8082
+          0.8082,
+          0.8056
         ],
-        "why": "Se mantiene por encima de 0,80 $; el 1 de enero Ripple libera 1.000 millones de XRP de su depósito en garantía (escrow), algo que suele presionar el precio."
+        "why": "Estable en torno a 0,80 $, a la espera de que Ripple libere 1.000 millones de XRP de su depósito en garantía (escrow) el 1 de enero."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
         "usd": 0.127,
-        "chg_24h": -3.2,
-        "chg_7d": 0.6,
+        "chg_24h": -0.1,
+        "chg_7d": 1.4,
         "history": [
           0.1643,
           0.1634,
@@ -711,9 +716,10 @@
           0.1236,
           0.12226,
           0.12875,
+          0.127,
           0.127
         ],
-        "why": "Cae hasta 0,127 $ y sigue siendo de las criptomonedas más débiles del mes."
+        "why": "Sin apenas cambios, en 0,127 $; pierde un 4 % en la semana."
       }
     ]
   },
@@ -1020,13 +1026,40 @@
   "news": {
     "politica": [
       {
+        "title": "El Rey inicia mañana las consultas para una investidura de Feijóo encarrilada por el apoyo de Vox",
+        "summary": "Abascal afirma que «la investidura está hecha»; Feijóo dice que las negociaciones van «bien», pero el pacto de gobierno no es inminente. El horizonte es mediados de enero.",
+        "impact": "Alto",
+        "source": "Infobae (Europa Press)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/27/el-rey-abre-manana-la-ronda-de-consultas-con-los-partidos-politicos-para-la-investidura-de-feijoo/",
+        "time": "27/12",
+        "new": true
+      },
+      {
+        "title": "Cinco partidos no acudirán a Zarzuela: Adelante Andalucía, EH Bildu, ERC, Junts y BNG",
+        "summary": "Feijóo les pide que lo reconsideren; el PSOE le reprocha que pida educación tras «años de insulto y bulo».",
+        "impact": "Medio",
+        "source": "The Objective",
+        "url": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox",
+        "time": "27/12",
+        "new": true
+      },
+      {
+        "title": "El nuevo Congreso se reorganiza bajo la dirección de PP y Vox",
+        "summary": "Formación de grupos parlamentarios y planes para reformar el reglamento de la Cámara.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
+        "time": "27/12",
+        "new": true
+      },
+      {
         "title": "El Rey abre el lunes 28 la ronda de consultas para la investidura de Feijóo",
         "summary": "Recibe a los partidos el 28 y 29 de diciembre; Vox llega con su voto a favor comprometido pero sin pacto de gobierno con el PP.",
         "impact": "Alto",
         "source": "elDiario.es",
         "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
         "time": "24/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La izquierda cierra un año de tensiones en Podemos e IU",
@@ -1035,33 +1068,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
         "time": "26/12",
-        "new": true
-      },
-      {
-        "title": "PP y PSOE respaldan el mensaje de Navidad del Rey; ERC, IU, BNG y otros lo critican",
-        "summary": "Feijóo lo califica de «lúcido y reconfortante» por su llamamiento a la concordia; IU reprocha que no mencionara la corrupción y el BNG lo acusa de alinearse con la derecha. EH Bildu no lo valora.",
-        "impact": "Alto",
-        "source": "Vozpópuli",
-        "url": "https://www.vozpopuli.com/espana/las-reacciones-politicas-al-discurso-navideno-del-rey-felipe-vi-del-respaldo-del-pp-a-las-criticas-de-la-izquierda.html",
-        "time": "25/12",
-        "new": false
-      },
-      {
-        "title": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas del Rey",
-        "summary": "El Rey debe consultar a los partidos antes de proponer un candidato a la investidura.",
-        "impact": "Medio",
-        "source": "La Región",
-        "url": "https://www.laregion.es/espana/respaldo-pp-psoe-criticas-bng_1_20261225-4543306.html",
-        "time": "25/12",
-        "new": false
-      },
-      {
-        "title": "El PP prevé cerrar el pacto con Vox después de Reyes y votar la investidura de Feijóo el 12 de enero",
-        "summary": "Vox garantiza su voto a favor, pero aún no ha decidido si entra en el Gobierno; sin acuerdo programático, la investidura podría irse a febrero.",
-        "impact": "Alto",
-        "source": "El Diario de Madrid",
-        "url": "https://www.eldiariodemadrid.es/politica/acuerdo-pp-vox-despues-reyes-investidura-feijoo-enero-2027/20261223172202150169.html",
-        "time": "23/12",
         "new": false
       }
     ],
@@ -1114,13 +1120,31 @@
     ],
     "sociedad": [
       {
+        "title": "EFE repasa 2026: corrupción, los accidentes de Adamuz y Urda, la crisis de Ceuta y la vivienda",
+        "summary": "Un año marcado también por el adelanto electoral y el cambio de Gobierno.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+        "time": "27/12",
+        "new": true
+      },
+      {
+        "title": "Termina a medianoche la primera fase del operativo especial de tráfico de Navidad",
+        "summary": "Frentes fríos bajan las temperaturas en la mitad norte.",
+        "impact": "Bajo",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/26/domingo-27-de-diciembre-de-2026/",
+        "time": "27/12",
+        "new": true
+      },
+      {
         "title": "Barcelona registra temperaturas nocturnas récord para un mes de diciembre",
         "summary": "Las mínimas no bajaron como es habitual en invierno.",
         "impact": "Bajo",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
         "time": "26/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La defensa de Óscar Freire recurre el auto de prisión dictado en Cantabria",
@@ -1129,7 +1153,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
         "time": "26/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La Unesco reconoce la jota como Patrimonio Cultural Inmaterial",
@@ -1138,28 +1162,28 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
         "time": "26/12",
-        "new": true
-      },
-      {
-        "title": "Los repartidores de Glovo, Uber Eats y Just Eat, llamados a una huelga de 33 horas",
-        "summary": "Coincide con uno de los días de más pedidos del año.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre-1330-horas/",
-        "time": "25/12",
-        "new": false
-      },
-      {
-        "title": "Sánchez mantiene la videoconferencia navideña con los militares desplegados en el exterior",
-        "summary": "Es uno de sus últimos actos como presidente en funciones.",
-        "impact": "Bajo",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/24/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre-1330-horas/",
-        "time": "24/12",
         "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "Hezbolá suspende sus movilizaciones en Beirut para el funeral de un alto mando muerto por Israel",
+        "summary": "Se mantiene la tensión en el sur del Líbano.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/",
+        "time": "27/12",
+        "new": true
+      },
+      {
+        "title": "IU pide que España se pronuncie ante una posible intervención de EE. UU. en Cuba",
+        "summary": "Medios estadounidenses informan del despliegue de aviones cisterna en Florida.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
+        "time": "27/12",
+        "new": true
+      },
       {
         "title": "Rusia y Ucrania mantienen una tregua de 48 horas por Navidad, con acusaciones mutuas de violaciones",
         "summary": "Es el primer alto el fuego navideño desde el inicio de la guerra.",
@@ -1185,24 +1209,6 @@
         "source": "EFE (vía swissinfo.ch)",
         "url": "https://www.swissinfo.ch/spa/temas-del-d%C3%ADa-de-efe-internacional-del-jueves-24-de-diciembre-(09:00-horas)/92592068",
         "time": "24/12",
-        "new": false
-      },
-      {
-        "title": "El papa León XIV celebra la misa del Gallo en San Pedro",
-        "summary": "Lo hace tras un año en el que visitó España.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/24/temas-del-dia-de-efe-internacional-del-jueves-24-de-diciembre-1200-gmt/",
-        "time": "24/12",
-        "new": false
-      },
-      {
-        "title": "Al menos 12 civiles muertos en un ataque aéreo paquistaní en Afganistán",
-        "summary": "La mayoría, mujeres y niños.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
-        "time": "23/12",
         "new": false
       }
     ],
@@ -1261,7 +1267,7 @@
         "source": "AP (vía US News)",
         "url": "https://www.usnews.com/news/business/articles/2026-12-24/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week",
         "time": "25/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Wall Street cierra Nochebuena en máximos: el S&P 500 suma su mejor racha prenavideña",
@@ -1302,6 +1308,15 @@
     ],
     "cripto": [
       {
+        "title": "El bitcoin gana un 7 % en la semana, pero cierra un 2026 con una caída del 43 %",
+        "summary": "Ethereum pierde cerca de un 47 % y XRP más de un 56 % en el año, uno de los peores para las criptomonedas.",
+        "impact": "Medio",
+        "source": "KuCoin News",
+        "url": "https://www.kucoin.com/news/insight/BTC/6b310a68a0d31a00078c3f77",
+        "time": "27/12",
+        "new": true
+      },
+      {
         "title": "El bitcoin se acerca a los 50.000 $ en Navidad",
         "summary": "Sube cerca de un 4 % en 24 horas, en un mercado con poco volumen por las fiestas.",
         "impact": "Bajo",
@@ -1336,15 +1351,6 @@
         "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-13-2026",
         "time": "13/12",
         "new": false
-      },
-      {
-        "title": "El bitcoin rebota cerca de un 15 % tras tocar mínimos de 2024",
-        "summary": "Vuelve a los 48.000 $ al calmarse el miedo al cifrado, pero la volatilidad sigue alta.",
-        "impact": "Alto",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/cripto/noticias/14034378/12/26/el-bitcoin-rebota-cerca-de-un-15-tras-tocar-minimos-no-vistos-de-2024.html",
-        "time": "07/12",
-        "new": false
       }
     ],
     "inmo_espana": [
@@ -1355,7 +1361,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
         "time": "26/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Banca March compra a Colonial la sede de Vocento en Madrid",
@@ -1571,6 +1577,15 @@
     ],
     "hipotecas": [
       {
+        "title": "La hipoteca es más barata que el alquiler, pero exige hasta 166.000 euros de ahorro en las capitales más caras",
+        "summary": "Lo que frena la compra es la entrada, no la cuota: en Barcelona hacen falta unos 114.500 euros.",
+        "impact": "Medio",
+        "source": "El Debate",
+        "url": "https://eldebate.com/economia/20261226/hipoteca-barata-alquiler-acceder-ella-exige-tener-ahorrados-hasta-166000-euros_495107.html",
+        "time": "26/12",
+        "new": true
+      },
+      {
         "title": "Comprar sale un 22 % más barato que alquilar, pero en Barcelona la diferencia es solo del 3 %",
         "summary": "La cuota hipotecaria media es de 876 euros, frente a 1.129 euros de alquiler; en Barcelona hacen falta más de 100.000 euros de ahorro para comprar.",
         "impact": "Medio",
@@ -1604,15 +1619,6 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/17/929589-el-bce-sube-los-tipos-al-2-75-y-anade-presion-a-la-vivienda-menos-demanda-e",
         "time": "17/12",
-        "new": false
-      },
-      {
-        "title": "La vivienda sube un 26 % en términos reales desde 2023 pese a la subida de tipos",
-        "summary": "Las cuotas hipotecarias se han encarecido un 12 % real en el último año y los precios seguirán subiendo.",
-        "impact": "Alto",
-        "source": "El Economista",
-        "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14036362/12/26/la-vivienda-desafia-la-subida-de-los-tipos-acumula-una-alza-de-precios-del-26-desde-2023-y-seguira-encareciendose.html",
-        "time": "15/12",
         "new": false
       }
     ],
@@ -1843,12 +1849,39 @@
     "hoy": {
       "politica": [
         {
-          "title": "El Rey abre el lunes 28 la ronda de consultas para la investidura de Feijóo",
-          "summary": "Recibe a los partidos el 28 y 29 de diciembre; Vox llega con su voto a favor comprometido pero sin pacto de gobierno con el PP.",
+          "title": "El Rey inicia mañana las consultas para una investidura de Feijóo encarrilada por el apoyo de Vox",
+          "summary": "Abascal afirma que «la investidura está hecha»; Feijóo dice que las negociaciones van «bien», pero el pacto de gobierno no es inminente. El horizonte es mediados de enero.",
           "impact": "Alto",
-          "source": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
-          "time": "24/12",
+          "source": "Infobae (Europa Press)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/27/el-rey-abre-manana-la-ronda-de-consultas-con-los-partidos-politicos-para-la-investidura-de-feijoo/",
+          "time": "27/12",
+          "new": true
+        },
+        {
+          "title": "Cinco partidos no acudirán a Zarzuela: Adelante Andalucía, EH Bildu, ERC, Junts y BNG",
+          "summary": "Feijóo les pide que lo reconsideren; el PSOE le reprocha que pida educación tras «años de insulto y bulo».",
+          "impact": "Medio",
+          "source": "The Objective",
+          "url": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox",
+          "time": "27/12",
+          "new": true
+        },
+        {
+          "title": "El nuevo Congreso se reorganiza bajo la dirección de PP y Vox",
+          "summary": "Formación de grupos parlamentarios y planes para reformar el reglamento de la Cámara.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
+          "time": "27/12",
+          "new": true
+        },
+        {
+          "title": "IU pide que España se pronuncie ante una posible intervención de EE. UU. en Cuba",
+          "summary": "Medios estadounidenses informan del despliegue de aviones cisterna en Florida.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
+          "time": "27/12",
           "new": true
         },
         {
@@ -1859,36 +1892,18 @@
           "url": "https://www.vozpopuli.com/espana/las-reacciones-politicas-al-discurso-navideno-del-rey-felipe-vi-del-respaldo-del-pp-a-las-criticas-de-la-izquierda.html",
           "time": "25/12",
           "new": false
-        },
-        {
-          "title": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas del Rey",
-          "summary": "El Rey debe consultar a los partidos antes de proponer un candidato a la investidura.",
-          "impact": "Medio",
-          "source": "La Región",
-          "url": "https://www.laregion.es/espana/respaldo-pp-psoe-criticas-bng_1_20261225-4543306.html",
-          "time": "25/12",
-          "new": false
-        },
-        {
-          "title": "El PP prevé cerrar el pacto con Vox después de Reyes y votar la investidura de Feijóo el 12 de enero",
-          "summary": "Vox garantiza su voto a favor, pero aún no ha decidido si entra en el Gobierno; sin acuerdo programático, la investidura podría irse a febrero.",
-          "impact": "Alto",
-          "source": "El Diario de Madrid",
-          "url": "https://www.eldiariodemadrid.es/politica/acuerdo-pp-vox-despues-reyes-investidura-feijoo-enero-2027/20261223172202150169.html",
-          "time": "23/12",
-          "new": false
-        },
-        {
-          "title": "La izquierda cierra un año de tensiones en Podemos e IU",
-          "summary": "EFE repasa la situación del espacio a la izquierda del PSOE tras las elecciones.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-          "time": "26/12",
-          "new": true
         }
       ],
       "economia": [
+        {
+          "title": "El bitcoin gana un 7 % en la semana, pero cierra un 2026 con una caída del 43 %",
+          "summary": "Ethereum pierde cerca de un 47 % y XRP más de un 56 % en el año, uno de los peores para las criptomonedas.",
+          "impact": "Medio",
+          "source": "KuCoin News",
+          "url": "https://www.kucoin.com/news/insight/BTC/6b310a68a0d31a00078c3f77",
+          "time": "27/12",
+          "new": true
+        },
         {
           "title": "Las pensiones suben un 3,5 % desde el 1 de enero y las mínimas cerca de un 8,8 %",
           "summary": "La Diputación Permanente convalidó el decreto; la primera nómina con la subida se cobrará a finales de enero.",
@@ -1905,7 +1920,7 @@
           "source": "AP (vía US News)",
           "url": "https://www.usnews.com/news/business/articles/2026-12-24/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week",
           "time": "25/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Wall Street cierra Nochebuena en máximos: el S&P 500 suma su mejor racha prenavideña",
@@ -1914,15 +1929,6 @@
           "source": "El Tiempo Latino",
           "url": "https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china/",
           "time": "24/12",
-          "new": false
-        },
-        {
-          "title": "El bitcoin se acerca a los 50.000 $ en Navidad",
-          "summary": "Sube cerca de un 4 % en 24 horas, en un mercado con poco volumen por las fiestas.",
-          "impact": "Bajo",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/25/como-se-han-comportado-las-criptomonedas-hoy-analisis-de-su-volatilidad-y-tendencias/",
-          "time": "25/12",
           "new": false
         },
         {
@@ -1937,6 +1943,24 @@
       ],
       "sociedad": [
         {
+          "title": "EFE repasa 2026: corrupción, los accidentes de Adamuz y Urda, la crisis de Ceuta y la vivienda",
+          "summary": "Un año marcado también por el adelanto electoral y el cambio de Gobierno.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+          "time": "27/12",
+          "new": true
+        },
+        {
+          "title": "Hezbolá suspende sus movilizaciones en Beirut para el funeral de un alto mando muerto por Israel",
+          "summary": "Se mantiene la tensión en el sur del Líbano.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/",
+          "time": "27/12",
+          "new": true
+        },
+        {
           "title": "Rusia y Ucrania mantienen una tregua de 48 horas por Navidad, con acusaciones mutuas de violaciones",
           "summary": "Es el primer alto el fuego navideño desde el inicio de la guerra.",
           "impact": "Alto",
@@ -1946,43 +1970,34 @@
           "new": false
         },
         {
+          "title": "Termina a medianoche la primera fase del operativo especial de tráfico de Navidad",
+          "summary": "Frentes fríos bajan las temperaturas en la mitad norte.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/26/domingo-27-de-diciembre-de-2026/",
+          "time": "27/12",
+          "new": true
+        },
+        {
           "title": "La defensa de Óscar Freire recurre el auto de prisión dictado en Cantabria",
           "summary": "El exciclista sigue en prisión provisional.",
           "impact": "Medio",
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
           "time": "26/12",
-          "new": true
-        },
-        {
-          "title": "El papa León XIV denuncia en el Urbi et Orbi el sufrimiento de los niños en Ucrania, Gaza y Sudán",
-          "summary": "Primera bendición navideña de un año marcado por los conflictos.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
-          "time": "25/12",
           "new": false
-        },
-        {
-          "title": "Barcelona registra temperaturas nocturnas récord para un mes de diciembre",
-          "summary": "Las mínimas no bajaron como es habitual en invierno.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-          "time": "26/12",
-          "new": true
-        },
-        {
-          "title": "La Unesco reconoce la jota como Patrimonio Cultural Inmaterial",
-          "summary": "Reconocimiento al baile y canto tradicional de varias comunidades.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-          "time": "26/12",
-          "new": true
         }
       ],
       "inmobiliario": [
+        {
+          "title": "La hipoteca es más barata que el alquiler, pero exige hasta 166.000 euros de ahorro en las capitales más caras",
+          "summary": "Lo que frena la compra es la entrada, no la cuota: en Barcelona hacen falta unos 114.500 euros.",
+          "impact": "Medio",
+          "source": "El Debate",
+          "url": "https://eldebate.com/economia/20261226/hipoteca-barata-alquiler-acceder-ella-exige-tener-ahorrados-hasta-166000-euros_495107.html",
+          "time": "26/12",
+          "new": true
+        },
         {
           "title": "España despide 2026 sin solución para su crisis de vivienda",
           "summary": "EFE hace balance de un año de precios récord, poca oferta y medidas que no han cambiado la tendencia.",
@@ -1990,7 +2005,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
           "time": "26/12",
-          "new": true
+          "new": false
         },
         {
           "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
@@ -2016,15 +2031,6 @@
           "impact": "Medio",
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/banca-march-compra-sede-vocento-madrid/",
-          "time": "23/12",
-          "new": false
-        },
-        {
-          "title": "Tishman Speyer compra el complejo de apartamentos de Gran Vía 48, en Madrid",
-          "summary": "Otra operación de un gran inversor internacional en el residencial del centro de Madrid.",
-          "impact": "Medio",
-          "source": "Brains Real Estate News",
-          "url": "https://brainsre.news/",
           "time": "23/12",
           "new": false
         }
@@ -2376,9 +2382,9 @@
     }
   ],
   "number_of_day": {
-    "value": "3,5 %",
-    "label": "Lo que suben las pensiones contributivas el 1 de enero de 2027",
-    "context": "Es la revalorización con el IPC medio. Las mínimas suben cerca de un 8,8 %. Para el mercado inmobiliario importa porque muchos pensionistas son propietarios que venden o alquilan: más renta fija de los mayores sostiene la demanda de vivienda en ciudades como Barcelona."
+    "value": "−43 %",
+    "label": "Lo que pierde el bitcoin en 2026",
+    "context": "El bitcoin cierra el año cerca de 49.750 $, un 43 % por debajo de su cierre de 2025; Ethereum pierde cerca de un 47 % y XRP más de un 56 %. Es uno de los peores años para las criptomonedas, en contraste con el Ibex, que gana cerca de un 13 %. Las subidas de tipos de los bancos centrales castigan más a los activos de riesgo que no generan rentas."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
