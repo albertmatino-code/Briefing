@@ -1,47 +1,46 @@
 {
-  "updated": "2026-12-28T17:15:00+01:00",
-  "edition": "Lunes 28 de diciembre de 2026",
-  "headline": "El ataque de EE. UU. a Cuba sacude Wall Street mientras el Rey abre las consultas para la investidura de Feijóo; el Euríbor sube al 3,380 %, máximo de doce meses.",
+  "updated": "2026-12-29T17:10:00+01:00",
+  "edition": "Martes 29 de diciembre de 2026",
+  "headline": "El Rey propone a Feijóo como candidato a la investidura, con los votos de Vox garantizados; el Euríbor cierra diciembre en el 3,33 %, máximo desde julio de 2024.",
   "brief_60s": [
-    "EE. UU. ataca Cuba: la mayoría de los socios europeos lo consideran contrario al derecho internacional y los partidos españoles se dividen; Air Europa mantiene por ahora su vuelo a La Habana.",
-    "Wall Street cae (Nasdaq −0,7 %) y el dólar sube como refugio; Europa resiste y el DAX marca máximos, mientras el Ibex se mantiene en 19.500 puntos.",
-    "El Rey abre la ronda de consultas con los partidos pequeños; mañana recibe a Abascal, Armengol (PSOE) y Feijóo.",
-    "El Euríbor sube al 3,380 %, máximo de doce meses, y el bono español al 3,84 %: las hipotecas variables empezarán 2027 más caras.",
-    "Inmobiliario: la firma de hipotecas sobre viviendas cae un 19,6 % en octubre, el mayor descenso en tres años, mientras los precios siguen en máximos."
+    "Felipe VI propone a Feijóo como candidato a la investidura tras la ronda de consultas: suma 186 votos con Vox y UPN; el PSOE vota en contra y el debate podría celebrarse la semana del 11 de enero.",
+    "Cuba rompe relaciones con EE. UU. y el Consejo de Seguridad de la ONU se reúne de urgencia; hoy hay concentraciones de protesta en Madrid.",
+    "Las Bolsas dejan atrás el susto: el Ibex ronda los 19.550 puntos y el Nikkei sube un 1,35 %, aunque el bono americano vuelve a superar el 5 %.",
+    "El Euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024 y 1,06 puntos más que hace un año.",
+    "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries; las compraventas en Cataluña caen un 3,1 % en el tercer trimestre."
   ],
   "ukio_takeaways": [
-    "Financiación: con el Euríbor en el 3,38 % y el bono en el 3,84 %, los compradores con hipoteca deben esperar cuotas más altas en enero; conviene cerrar las ofertas de tipo fijo cuanto antes.",
-    "Compradores extranjeros: la tensión geopolítica y el dólar fuerte hacen a España más atractiva como refugio para el comprador estadounidense y latinoamericano; es buen momento para orientar a ellos los pisos prime de Barcelona.",
-    "Inversores y fondos: la caída de las hipotecas reduce la competencia de los compradores particulares, lo que abre oportunidades para el capital institucional que compra residencial para alquiler."
+    "Financiación: con el Euríbor medio de diciembre en el 3,33 %, una hipoteca variable de 200.000 € pagará más de 100 € al mes más en su revisión de enero; es un argumento para que los compradores elijan tipo fijo.",
+    "Inversores y fondos: la investidura de Feijóo, con mayoría asegurada, despeja la incertidumbre política; lo que queda por saber es el contenido del pacto con Vox sobre la Ley de Vivienda y los topes del alquiler.",
+    "Vendedores en Barcelona: la caída de las compraventas en Cataluña (−3,1 %) confirma un mercado con menos operaciones pero precios firmes; hay que fijar el precio con datos de cierres reales, no de anuncios."
   ],
   "today": [
     {
-      "time": "09:00",
-      "event": "Ronda de consultas del Rey (primer día)",
-      "why": "UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio."
+      "time": "10:00",
+      "event": "Ronda de consultas: Abascal, Armengol (PSOE) y Feijóo",
+      "why": "El Rey propone después a Feijóo como candidato."
     },
     {
       "time": "11:00",
-      "event": "Euríbor diario",
-      "why": "Sube al 3,380 %, máximo de doce meses."
+      "event": "Media provisional del Euríbor de diciembre",
+      "why": "3,33 %, máximo desde julio de 2024."
     },
     {
-      "time": "15:30",
-      "event": "Apertura de Wall Street tras el ataque a Cuba",
-      "why": "El dólar sube como refugio y caen las aerolíneas y los chips."
+      "time": "18:00",
+      "event": "Concentraciones en Madrid contra el ataque de EE. UU. a Cuba",
+      "why": "El Consejo de Seguridad de la ONU se reúne de urgencia."
     }
   ],
   "markets": {
-    "asof": "Ibex: 13:40 del 28/12 · DAX, CAC y Euro Stoxx 50: tarde del 28/12 · FTSE: cierre del 24/12 (Londres cerrado el 28/12) · Wall Street: intradía del 28/12 (16:30) · Nikkei: cierre del 25/12 (las fuentes del 28/12 no coinciden) · EUR/USD, Brent, oro, DXY y bono de EE. UU.: 28/12 · Cripto: 28/12 (Cardano: 27/12; % 24 h calculados)",
+    "asof": "Ibex, DAX y CAC: intradía del 29/12 · FTSE y Euro Stoxx 50: datos anteriores (no hay cifra fiable del 29/12) · Wall Street: apertura del 29/12 · Nikkei: cierre del 29/12 · EUR/USD, Brent, oro y bono de EE. UU.: 29/12 · DXY: 28/12 · Cripto: 29/12 (% 24 h calculados; Cardano, sobre el dato del 27/12)",
     "indices": [
       {
         "id": "ibex",
         "label": "IBEX 35",
         "region": "España",
-        "value": 19518.4,
-        "change_pct": -0.07,
+        "value": 19553.77,
+        "change_pct": 0.08,
         "history": [
-          18873.1,
           19117.78,
           19056.8,
           18765.0,
@@ -70,18 +69,18 @@
           19282.4,
           19518.77,
           19532.3,
-          19518.4
+          19518.4,
+          19553.77
         ],
-        "why": "Apenas se mueve y se mantiene por encima de los 19.500 puntos tras seis subidas seguidas; el ataque de EE. UU. a Cuba castiga a las aerolíneas, los hoteles con presencia en la isla y el turismo, mientras Repsol sube con el petróleo."
+        "why": "Apenas se mueve y se mantiene cerca de los 19.550 puntos, en una sesión de poco volumen de fin de año; el mercado deja atrás el susto de Cuba y Solaria está entre los valores que más suben."
       },
       {
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7403.68,
-        "change_pct": -0.37,
+        "value": 7415.0,
+        "change_pct": -0.05,
         "history": [
-          7181.0,
           7237.0,
           7201.68,
           7182.78,
@@ -110,18 +109,18 @@
           7310.75,
           7396.06,
           7430.93,
-          7403.68
+          7403.68,
+          7415.0
         ],
-        "why": "Cae un 0,4 % tras el ataque de EE. UU. a Cuba, la subida del bono y las nuevas restricciones a la exportación de chips."
+        "why": "Abre casi plano; pesan los chips y el bono a 10 años por encima del 5 %, a la espera de las actas de la Fed de mañana."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 25017.68,
-        "change_pct": -0.67,
+        "value": 25098.0,
+        "change_pct": 0.03,
         "history": [
-          23924.0,
           24089.0,
           23733.0,
           23585.8,
@@ -150,18 +149,18 @@
           24709.36,
           25112.21,
           25187.15,
-          25017.68
+          25017.68,
+          25098.0
         ],
-        "why": "Es el que más cae (−0,7 %) por los semiconductores, castigados por la ley que endurece la exportación de chips."
+        "why": "Prácticamente sin cambios tras la caída del lunes; el sector de los chips sigue presionado por la ley de exportación."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 50468.9,
-        "change_pct": -0.14,
+        "value": 50482.18,
+        "change_pct": -0.11,
         "history": [
-          48147.33,
           49595.0,
           50021.0,
           50182.95,
@@ -190,18 +189,18 @@
           49856.23,
           50271.27,
           50539.15,
-          50468.9
+          50468.9,
+          50482.18
         ],
-        "why": "Cede ligeramente; las aerolíneas y las navieras de cruceros caen por el ataque a Cuba."
+        "why": "Cede ligeramente; las aerolíneas, los cruceros y las agencias de viaje siguen castigados por el ataque a Cuba."
       },
       {
         "id": "dax",
         "label": "DAX",
         "region": "Alemania",
-        "value": 26494.6,
-        "change_pct": 0.6,
+        "value": 26466.88,
+        "change_pct": 0.05,
         "history": [
-          26403.64,
           26074.04,
           25866.0,
           25207.2,
@@ -230,18 +229,18 @@
           25479,
           25580.9,
           26260.66,
-          26494.6
+          26494.6,
+          26466.88
         ],
-        "why": "Sube un 0,6 % en su primera sesión tras Navidad y marca nuevos máximos cerca de los 26.500 puntos."
+        "why": "Sin cambios relevantes, cerca de máximos, en una de las últimas sesiones del año."
       },
       {
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8397.2,
-        "change_pct": 0.18,
+        "value": 8400.12,
+        "change_pct": -0.01,
         "history": [
-          8195.86,
           8029.08,
           7928.0,
           7961.27,
@@ -270,9 +269,10 @@
           8338.62,
           8388.0,
           8382.2,
-          8397.2
+          8397.2,
+          8400.12
         ],
-        "why": "Sube ligeramente y encadena siete sesiones al alza, aunque sigue muy rezagado en el año."
+        "why": "Plano en torno a los 8.400 puntos tras siete sesiones al alza."
       },
       {
         "id": "ftse",
@@ -347,10 +347,9 @@
         "id": "nikkei",
         "label": "Nikkei 225",
         "region": "Japón",
-        "value": 60245.04,
-        "change_pct": -0.61,
+        "value": 60755.81,
+        "change_pct": 1.35,
         "history": [
-          61248.59,
           60819.36,
           61142.35,
           58860.43,
@@ -379,9 +378,10 @@
           61013.6,
           60196.63,
           60615.39,
-          60245.04
+          60245.04,
+          60755.81
         ],
-        "why": "Cae un 0,6 % el día de Navidad, con el menor volumen del año, después de que Trump anunciara que firmará pronto la ley que endurece la exportación de chips (Advantest y Tokyo Electron). Tokio cierra el año el miércoles 30."
+        "why": "Sube un 1,35 % y recupera los 60.000 puntos con el rebote de los chips (Tokyo Electron y Advantest); el mercado resta importancia a la tensión con Cuba."
       }
     ],
     "fx_commodities": [
@@ -391,7 +391,7 @@
         "value": 1.0674,
         "decimals": 4,
         "change_pct": 0.39,
-        "note": "28/12",
+        "note": "29/12",
         "history": [
           1.1023,
           1.0997,
@@ -419,18 +419,19 @@
           1.069,
           1.0673,
           1.068,
+          1.0674,
           1.0674
         ],
-        "why": "El euro cede un 0,2 % porque los inversores buscan refugio en el dólar tras el ataque de EE. UU. a Cuba."
+        "why": "El euro sigue por debajo de 1,07 $, frenado por la fortaleza del dólar."
       },
       {
         "id": "brent",
         "label": "Brent",
         "unit": "$",
-        "value": 90.6,
+        "value": 90.45,
         "decimals": 2,
         "change_pct": -0.17,
-        "note": "28/12",
+        "note": "29/12",
         "history": [
           95.4,
           91.82,
@@ -459,18 +460,19 @@
           88.86,
           89.35,
           89.87,
-          90.6
+          90.6,
+          90.45
         ],
-        "why": "Se mantiene por encima de los 90 $ por la tensión geopolítica en el Caribe y en Oriente Próximo."
+        "why": "Se mantiene en torno a 90 $, con la tensión en el Caribe y en Oriente Próximo como soporte."
       },
       {
         "id": "gold",
         "label": "Oro",
         "unit": "$/oz",
-        "value": 3607,
+        "value": 3602.22,
         "decimals": 0,
         "change_pct": -1.2,
-        "note": "28/12",
+        "note": "29/12",
         "history": [
           3874,
           3888.1,
@@ -492,9 +494,10 @@
           3673.85,
           3620,
           3650,
-          3607
+          3607,
+          3602.22
         ],
-        "why": "Cae más de un 1 % pese a la tensión geopolítica: el dólar fuerte y el bono americano por encima del 5 % le restan atractivo."
+        "why": "Se queda a la defensiva cerca de los 3.600 $, presionado por el dólar fuerte y el repunte del bono americano."
       },
       {
         "id": "dxy",
@@ -521,10 +524,10 @@
         "id": "us10y",
         "label": "Bono EE. UU. 10a",
         "unit": "%",
-        "value": 5.015,
+        "value": 5.04,
         "decimals": 2,
         "change_pct": null,
-        "note": "28/12",
+        "note": "29/12",
         "history": [
           5.14,
           5.12,
@@ -549,9 +552,10 @@
           4.98,
           5.01,
           5.02,
-          5.015
+          5.015,
+          5.04
         ],
-        "why": "Se mantiene por encima del 5 %; el mercado espera más subidas de la Fed en 2027."
+        "why": "Sube hasta el 5,04 % (llegó a tocar el 5,10 %) por las dudas sobre las cuentas públicas de EE. UU. y la inflación tras el ataque a Cuba."
       },
       {
         "id": "fed",
@@ -573,11 +577,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 48424.0,
-        "chg_24h": -2.67,
-        "chg_7d": 7.4,
+        "usd": 49115.0,
+        "chg_24h": 1.43,
+        "chg_7d": 8.3,
         "history": [
-          58840,
           59385.35,
           60563.77,
           59784,
@@ -606,19 +609,19 @@
           49711.79,
           49300.0,
           49754.73,
-          48424.0
+          48424.0,
+          49115.0
         ],
-        "why": "Cae cerca de un 3 %, hasta 48.400 $, con la huida del riesgo tras el ataque de EE. UU. a Cuba."
+        "why": "Rebota hasta cerca de 49.100 $ tras la caída del lunes."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1559.56,
-        "chg_24h": -1.96,
-        "chg_7d": 3.6,
+        "usd": 1584.08,
+        "chg_24h": 1.57,
+        "chg_7d": 7.4,
         "history": [
-          1630.52,
           1657.17,
           1695.84,
           1667.66,
@@ -647,19 +650,19 @@
           1579.22,
           1576.0,
           1590.79,
-          1559.56
+          1559.56,
+          1584.08
         ],
-        "why": "Cede un 2 %, por debajo de los 1.560 $."
+        "why": "Recupera los 1.580 $."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.78,
-        "chg_24h": -3.18,
-        "chg_7d": 2.9,
+        "usd": 0.7508,
+        "chg_24h": -3.74,
+        "chg_7d": 1.1,
         "history": [
-          0.96,
           0.95,
           0.92,
           0.9498,
@@ -688,17 +691,18 @@
           0.8113,
           0.8082,
           0.8056,
-          0.78
+          0.78,
+          0.7508
         ],
-        "why": "Retrocede hasta 0,78 $."
+        "why": "Cae hasta 0,75 $, su precio más bajo desde el 22 de diciembre."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.127,
-        "chg_24h": -0.1,
-        "chg_7d": -4.1,
+        "usd": 0.122,
+        "chg_24h": -3.94,
+        "chg_7d": -9.4,
         "history": [
           0.1643,
           0.1634,
@@ -724,9 +728,10 @@
           0.12226,
           0.12875,
           0.127,
-          0.127
+          0.127,
+          0.122
         ],
-        "why": "Sin apenas cambios, en 0,127 $; pierde un 4 % en la semana."
+        "why": "Cae hasta 0,122 $, uno de los niveles más bajos del año."
       }
     ]
   },
@@ -740,9 +745,9 @@
       "change": 0.011,
       "change_unit": "pp",
       "date": "28/12/2026 (diario)",
-      "detail": "Media provisional de diciembre: 3,331 % (noviembre: 3,314 %)",
-      "source": "Euribor.com.es",
-      "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/",
+      "detail": "Media provisional de diciembre: 3,331 %, máximo desde julio de 2024 (noviembre: 3,314 %)",
+      "source": "EFE (vía Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-euribor-cierra-diciembre-en-el-333-provisional-maximo-desde-julio-de-2024/",
       "history": [
         3.239,
         3.268,
@@ -777,7 +782,7 @@
       ],
       "next_release": "2026-12-29",
       "good_when": "down",
-      "why": "Sube al 3,380 %, tercera subida seguida y máximo de doce meses. Con la media de diciembre en el 3,331 %, las hipotecas variables que se revisen en enero subirán."
+      "why": "El último dato diario es el 3,380 % (28/12), máximo de doce meses. La media de diciembre, en el 3,33 %, supera en 1,06 puntos la de hace un año: las hipotecas que se revisen en enero subirán."
     },
     {
       "id": "bce",
@@ -866,15 +871,15 @@
     {
       "id": "bono10",
       "label": "Bono España 10a",
-      "value": 3.839,
+      "value": 3.814,
       "unit": "%",
       "decimals": 2,
-      "change": 0.015,
+      "change": -0.025,
       "change_unit": "pp",
-      "date": "28/12/2026 (intradía)",
-      "detail": "Prima de riesgo: ≈57 pb",
-      "source": "El Boletín",
-      "url": "https://www.elboletin.com/el-ibex-35-retrocede-y-las-bolsas-europeas-avanzan-con-wall-street-pendiente-del-ataque-de-eeuu-a-cuba/",
+      "date": "28/12/2026 (cierre)",
+      "detail": "Prima de riesgo: 56,8 pb",
+      "source": "Europa Press (vía El Boletín)",
+      "url": "https://www.elboletin.com/el-ibex-35-acaricia-los-19-600-puntos-y-las-bolsas-mundiales-dejan-atras-el-susto-de-cuba-pero-miran-de-reojo-a-china/",
       "history": [
         3.952,
         3.962,
@@ -903,11 +908,12 @@
         3.776,
         3.808,
         3.824,
-        3.839
+        3.839,
+        3.814
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Sube al 3,84 %, máximo del mes, en línea con la deuda europea y con el bono americano por encima del 5 %."
+      "why": "Cierra el lunes en el 3,81 % tras tocar el 3,84 % a mediodía; la deuda española termina el año por debajo del 4 %."
     },
     {
       "id": "prima",
@@ -915,12 +921,12 @@
       "value": 57,
       "unit": " pb",
       "decimals": 0,
-      "change": 1,
+      "change": 0,
       "change_unit": "pb",
-      "date": "28/12/2026 (intradía)",
+      "date": "28/12/2026 (cierre: 56,8 pb)",
       "detail": "Diferencial del bono español frente al alemán a 10 años (corrige el dato de 65 pb publicado ayer)",
-      "source": "El Boletín",
-      "url": "https://www.elboletin.com/el-ibex-35-retrocede-y-las-bolsas-europeas-avanzan-con-wall-street-pendiente-del-ataque-de-eeuu-a-cuba/",
+      "source": "Europa Press (vía El Boletín)",
+      "url": "https://www.elboletin.com/el-ibex-35-acaricia-los-19-600-puntos-y-las-bolsas-mundiales-dejan-atras-el-susto-de-cuba-pero-miran-de-reojo-a-china/",
       "history": [
         45,
         65,
@@ -947,11 +953,12 @@
         55,
         56,
         56,
+        57,
         57
       ],
       "next_release": "2026-11-16",
       "good_when": "down",
-      "why": "Sube ligeramente, a unos 57 pb, aunque sigue muy por debajo de la de Francia (unos 144 pb)."
+      "why": "Estable en unos 57 pb, cerca de mínimos desde 2009 y muy por debajo de la de Francia."
     }
   ],
   "real_estate": {
@@ -1035,13 +1042,22 @@
   "news": {
     "politica": [
       {
+        "title": "El Rey propone a Feijóo como candidato a la investidura",
+        "summary": "Lo anuncia Cayetana Álvarez de Toledo tras la ronda de consultas. Vox garantiza sus 52 votos (186 en total con UPN) y el PSOE vota en contra; Feijóo pide que el debate se celebre la semana del 11 de enero.",
+        "impact": "Alto",
+        "source": "La Región",
+        "url": "https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html",
+        "time": "29/12",
+        "new": true
+      },
+      {
         "title": "El Rey inicia la ronda de consultas: UPN, Coalición Canaria, PNV, Compromís y Frente Amplio, los primeros",
         "summary": "Mañana acuden Abascal, Armengol (PSOE) y Feijóo, último en ser recibido; ERC, EH Bildu, BNG, Junts, Adelante Andalucía y CHA no acuden.",
         "impact": "Alto",
         "source": "elDiario.es",
         "url": "https://www.eldiario.es/politica/ultima-hora-ronda-consultas-rey-actualidad-politica-directo_6_13761064.html",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Los partidos españoles se dividen ante el ataque de EE. UU. a Cuba",
@@ -1050,7 +1066,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/america/agencias/2026/12/28/temas-del-dia-de-efe-news-latino-del-lunes-28-de-diciembre/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Rey inicia mañana las consultas para una investidura de Feijóo encarrilada por el apoyo de Vox",
@@ -1069,15 +1085,6 @@
         "url": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox",
         "time": "27/12",
         "new": false
-      },
-      {
-        "title": "El nuevo Congreso se reorganiza bajo la dirección de PP y Vox",
-        "summary": "Formación de grupos parlamentarios y planes para reformar el reglamento de la Cámara.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
-        "time": "27/12",
-        "new": false
       }
     ],
     "economia": [
@@ -1088,7 +1095,7 @@
         "source": "Infobae",
         "url": "https://www.infobae.com/espana/2026/12/28/espana-desafia-la-desaceleracion-europea-crece-un-26-en-2026-casi-el-doble-que-la-ue-y-alemania-y-seis-veces-mas-que-francia/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La deuda española cierra 2026 por debajo del 4 % y afronta un 2027 marcado por la inflación",
@@ -1097,7 +1104,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/la-deuda-espanola-cierra-2026-por-debajo-del-4-y-afronta-un-2027-marcado-por-la-inflacion-y-la-incertidumbre-fiscal/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las pensiones suben un 3,5 % desde el 1 de enero y las mínimas cerca de un 8,8 %",
@@ -1129,6 +1136,33 @@
     ],
     "sociedad": [
       {
+        "title": "Caminando Fronteras: 5.735 personas murieron en 2026 intentando llegar a España",
+        "summary": "El colectivo presenta su informe anual sobre las rutas migratorias.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026-1330-horas/",
+        "time": "29/12",
+        "new": true
+      },
+      {
+        "title": "Marc Márquez se retira de la competición tras ganar su décimo título mundial",
+        "summary": "Cierra una de las carreras más exitosas del motociclismo.",
+        "impact": "Medio",
+        "source": "EFE (vía Yahoo Noticias)",
+        "url": "https://es-us.noticias.yahoo.com/noticias-29-diciembre-2026-mediod%C3%ADa-110025747.html",
+        "time": "29/12",
+        "new": true
+      },
+      {
+        "title": "Mañana se cumplen 20 años del atentado de ETA en la T-4 de Barajas",
+        "summary": "El atentado de 2006 mató a dos personas y rompió el alto el fuego.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026-1330-horas/",
+        "time": "29/12",
+        "new": true
+      },
+      {
         "title": "EFE repasa 2026: corrupción, los accidentes de Adamuz y Urda, la crisis de Ceuta y la vivienda",
         "summary": "Un año marcado también por el adelanto electoral y el cambio de Gobierno.",
         "impact": "Medio",
@@ -1145,36 +1179,18 @@
         "url": "https://www.infobae.com/espana/agencias/2026/12/26/domingo-27-de-diciembre-de-2026/",
         "time": "27/12",
         "new": false
-      },
-      {
-        "title": "Barcelona registra temperaturas nocturnas récord para un mes de diciembre",
-        "summary": "Las mínimas no bajaron como es habitual en invierno.",
-        "impact": "Bajo",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-        "time": "26/12",
-        "new": false
-      },
-      {
-        "title": "La defensa de Óscar Freire recurre el auto de prisión dictado en Cantabria",
-        "summary": "El exciclista sigue en prisión provisional.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-        "time": "26/12",
-        "new": false
-      },
-      {
-        "title": "La Unesco reconoce la jota como Patrimonio Cultural Inmaterial",
-        "summary": "Reconocimiento al baile y canto tradicional de varias comunidades.",
-        "impact": "Bajo",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-        "time": "26/12",
-        "new": false
       }
     ],
     "mundo_geo": [
+      {
+        "title": "Cuba rompe relaciones con EE. UU. y la ONU se reúne de urgencia tras el ataque",
+        "summary": "El ataque del lunes se centró en el astillero naval de La Habana; Trump advierte de una respuesta mayor si Cuba contraataca. Hoy hay concentraciones de protesta en Madrid.",
+        "impact": "Alto",
+        "source": "elDiario.es",
+        "url": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
+        "time": "28/12",
+        "new": true
+      },
       {
         "title": "Air Europa mantiene «por el momento» su vuelo Madrid-La Habana",
         "summary": "Irlanda y la mayoría de los socios europeos consideran que el ataque unilateral viola el derecho internacional.",
@@ -1182,7 +1198,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026-1330-horas/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las víctimas mortales en Gaza llegan a 75.000, según el Ministerio de Sanidad palestino",
@@ -1191,7 +1207,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026-1330-horas/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Hezbolá suspende sus movilizaciones en Beirut para el funeral de un alto mando muerto por Israel",
@@ -1210,15 +1226,6 @@
         "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
         "time": "27/12",
         "new": false
-      },
-      {
-        "title": "Rusia y Ucrania mantienen una tregua de 48 horas por Navidad, con acusaciones mutuas de violaciones",
-        "summary": "Es el primer alto el fuego navideño desde el inicio de la guerra.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/25/temas-del-dia-de-efe-internacional-del-viernes-25-de-diciembre-de-2026-1200-gmt/",
-        "time": "25/12",
-        "new": false
       }
     ],
     "mundo_eco": [
@@ -1229,7 +1236,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/wall-street-abre-en-rojo-tras-el-ataque-de-eeuu-a-cuba-y-castiga-a-las-aerolineas-y-los-cruceros/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "EE. UU. y China prorrogan seis meses su tregua comercial, hasta julio de 2027",
@@ -1270,13 +1277,22 @@
     ],
     "mercados": [
       {
+        "title": "Las Bolsas dejan atrás el susto de Cuba: el Ibex ronda los 19.600 puntos y el Nikkei sube un 1,35 %",
+        "summary": "Sesión de poco volumen de fin de año; Wall Street abre casi plana y el bono americano supera el 5 %.",
+        "impact": "Medio",
+        "source": "El Boletín",
+        "url": "https://www.elboletin.com/el-ibex-35-acaricia-los-19-600-puntos-y-las-bolsas-mundiales-dejan-atras-el-susto-de-cuba-pero-miran-de-reojo-a-china/",
+        "time": "29/12",
+        "new": true
+      },
+      {
         "title": "Wall Street cae tras el ataque de EE. UU. a Cuba; aerolíneas y cruceros, los más castigados",
         "summary": "El inversor busca refugio en el dólar; el Nasdaq cede un 0,7 % también por las restricciones a los chips.",
         "impact": "Alto",
         "source": "El Boletín",
         "url": "https://www.elboletin.com/wall-street-abre-en-rojo-tras-el-ataque-de-eeuu-a-cuba-y-castiga-a-las-aerolineas-y-los-cruceros/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Ibex se mantiene por encima de los 19.500 puntos y el DAX marca máximos",
@@ -1285,7 +1301,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/el-ibex-35-retrocede-y-las-bolsas-europeas-avanzan-con-wall-street-pendiente-del-ataque-de-eeuu-a-cuba/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Nikkei cae un 0,6 % en Navidad por los chips",
@@ -1302,15 +1318,6 @@
         "impact": "Medio",
         "source": "El Tiempo Latino",
         "url": "https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china/",
-        "time": "24/12",
-        "new": false
-      },
-      {
-        "title": "El Ibex se consolida por encima de los 19.500 puntos con seis subidas seguidas",
-        "summary": "Sube un 0,35 % en la media sesión de Nochebuena, su mejor racha desde agosto, y gana un 12,85 % en el año; la Bolsa reabre el lunes 28.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/24/el-ibex-gana-el-035-y-encadena-seis-subidas-consecutivas-su-mejor-racha-desde-agosto/",
         "time": "24/12",
         "new": false
       }
@@ -1364,13 +1371,22 @@
     ],
     "inmo_espana": [
       {
+        "title": "Las compraventas de vivienda en Cataluña caen un 3,1 % en el tercer trimestre",
+        "summary": "Se registraron 26.875 operaciones; la provincia de Barcelona concentra el 65,3 %.",
+        "impact": "Medio",
+        "source": "Inmonews (Coapi Cataluña)",
+        "url": "https://www.inmonews.es/api-cataluna-compraventas-vivienda-catalunya-cayeron-31-anual-3t-2026/",
+        "time": "29/12",
+        "new": true
+      },
+      {
         "title": "La firma de hipotecas sobre viviendas cae un 19,6 % en octubre, el mayor descenso en tres años",
         "summary": "Los precios siguen en máximos: se firman menos hipotecas, pero de mayor importe.",
         "impact": "Alto",
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/feed/",
         "time": "27/12",
-        "new": true
+        "new": false
       },
       {
         "title": "España despide 2026 sin solución para su crisis de vivienda",
@@ -1429,6 +1445,24 @@
     ],
     "inmo_bcn": [
       {
+        "title": "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries",
+        "summary": "El presupuesto de demolición es de 443.300 euros; La Llave de Oro y Mernube impulsan además 238 viviendas protegidas en el 22@.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/29/930718-barcelona-aprueba-el-derribo-de-un-edificio-cuya-ocupacion-freno-un-proyecto-de-54",
+        "time": "29/12",
+        "new": true
+      },
+      {
+        "title": "Las compraventas de vivienda en Cataluña caen un 3,1 % en el tercer trimestre",
+        "summary": "Se registraron 26.875 operaciones; la provincia de Barcelona concentra el 65,3 %.",
+        "impact": "Medio",
+        "source": "Inmonews (Coapi Cataluña)",
+        "url": "https://www.inmonews.es/api-cataluna-compraventas-vivienda-catalunya-cayeron-31-anual-3t-2026/",
+        "time": "29/12",
+        "new": true
+      },
+      {
         "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
         "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
         "impact": "Alto",
@@ -1481,27 +1515,18 @@
         "url": "https://infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026",
         "time": "21/12",
         "new": false
-      },
-      {
-        "title": "CriteriaCaixa compra las Torres Sarrià por 120 millones y supera los 500 millones invertidos en oficinas en Barcelona",
-        "summary": "Se las compra a la gestora alemana Deka; es una de las mayores operaciones de oficinas del año en la ciudad.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/oficinas/2026/12/19/929898-criteriacaixa-compra-las-torres-sarria-por-120-millones-y-supera-los-500-millones",
-        "time": "19/12",
-        "new": false
-      },
-      {
-        "title": "Barcelona aprueba el primer hotel nuevo en Ciutat Vella desde el veto de 2017",
-        "summary": "El pleno municipal debe dar el visto bueno definitivo el 23 de diciembre.",
-        "impact": "Alto",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/19/929899-barcelona-da-luz-verde-al-primer-nuevo-hotel-en-ciutat-vella-desde-el-veto-de-colau",
-        "time": "19/12",
-        "new": false
       }
     ],
     "regulacion": [
+      {
+        "title": "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries",
+        "summary": "El presupuesto de demolición es de 443.300 euros; La Llave de Oro y Mernube impulsan además 238 viviendas protegidas en el 22@.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/29/930718-barcelona-aprueba-el-derribo-de-un-edificio-cuya-ocupacion-freno-un-proyecto-de-54",
+        "time": "29/12",
+        "new": true
+      },
       {
         "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
         "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
@@ -1564,18 +1589,18 @@
         "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035696/12/26/el-precio-del-alquiler-cae-un-104-en-santiago-tras-sus-primeros-meses-como-zona-tensionada.html",
         "time": "11/12",
         "new": false
-      },
-      {
-        "title": "Desde el 1 de diciembre, el alquiler turístico y de corta estancia paga un 10 % de IVA",
-        "summary": "Hay excepciones; Hacienda refuerza el control de los ingresos por alquiler no declarados.",
-        "impact": "Medio",
-        "source": "idealista/news",
-        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/12/925714-me-han-multado-por-no-declarar-el-alquiler-consecuencias-y-sanciones",
-        "time": "12/12",
-        "new": false
       }
     ],
     "hipotecas": [
+      {
+        "title": "Las hipotecas variables subirán en enero: el Euríbor cierra diciembre en el 3,33 %, máximo desde julio de 2024",
+        "summary": "Supera en 1,06 puntos la media de hace un año: las hipotecas variables que se revisen en enero subirán.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-euribor-cierra-diciembre-en-el-333-provisional-maximo-desde-julio-de-2024/",
+        "time": "29/12",
+        "new": true
+      },
       {
         "title": "Las hipotecas variables empezarán 2027 más caras: el Euríbor sube al 3,380 %",
         "summary": "La media de diciembre ronda el 3,33 %, más de un punto por encima de la de hace un año.",
@@ -1583,7 +1608,7 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/",
         "time": "28/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La firma de hipotecas sobre viviendas cae un 19,6 % en octubre, el mayor descenso en tres años",
@@ -1592,7 +1617,7 @@
         "source": "Brains Real Estate News",
         "url": "https://brainsre.news/feed/",
         "time": "27/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La hipoteca es más barata que el alquiler, pero exige hasta 166.000 euros de ahorro en las capitales más caras",
@@ -1610,15 +1635,6 @@
         "source": "idealista/news",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/23/930244-la-cuota-hipotecaria-para-comprar-es-un-22-mas-baja-que-el-alquiler-pero-hacen",
         "time": "23/12",
-        "new": false
-      },
-      {
-        "title": "La hipoteca variable media se encarecerá unos 86 euros al mes en la revisión con el Euríbor de diciembre",
-        "summary": "El Euríbor baja al 3,352 %, pero la media del mes supera claramente la de hace un año (2,267 %).",
-        "impact": "Alto",
-        "source": "Expansión (vía Headtopics)",
-        "url": "https://es.headtopics.com/news/eur-bor-hoy-22-de-diciembre-baja-al-3-352-pero-la-90956814",
-        "time": "22/12",
         "new": false
       }
     ],
@@ -1792,6 +1808,15 @@
     ],
     "obra_nueva": [
       {
+        "title": "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries",
+        "summary": "El presupuesto de demolición es de 443.300 euros; La Llave de Oro y Mernube impulsan además 238 viviendas protegidas en el 22@.",
+        "impact": "Medio",
+        "source": "idealista/news",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/29/930718-barcelona-aprueba-el-derribo-de-un-edificio-cuya-ocupacion-freno-un-proyecto-de-54",
+        "time": "29/12",
+        "new": true
+      },
+      {
         "title": "El Área Metropolitana de Barcelona cede suelo para 78 viviendas asequibles",
         "summary": "En Santa Coloma de Gramenet, Corbera de Llobregat y Sant Feliu de Llobregat.",
         "impact": "Medio",
@@ -1831,11 +1856,20 @@
     "hoy": {
       "politica": [
         {
-          "title": "El Rey inicia la ronda de consultas: UPN, Coalición Canaria, PNV, Compromís y Frente Amplio, los primeros",
-          "summary": "Mañana acuden Abascal, Armengol (PSOE) y Feijóo, último en ser recibido; ERC, EH Bildu, BNG, Junts, Adelante Andalucía y CHA no acuden.",
+          "title": "El Rey propone a Feijóo como candidato a la investidura",
+          "summary": "Lo anuncia Cayetana Álvarez de Toledo tras la ronda de consultas. Vox garantiza sus 52 votos (186 en total con UPN) y el PSOE vota en contra; Feijóo pide que el debate se celebre la semana del 11 de enero.",
+          "impact": "Alto",
+          "source": "La Región",
+          "url": "https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html",
+          "time": "29/12",
+          "new": true
+        },
+        {
+          "title": "Cuba rompe relaciones con EE. UU. y la ONU se reúne de urgencia tras el ataque",
+          "summary": "El ataque del lunes se centró en el astillero naval de La Habana; Trump advierte de una respuesta mayor si Cuba contraataca. Hoy hay concentraciones de protesta en Madrid.",
           "impact": "Alto",
           "source": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/ultima-hora-ronda-consultas-rey-actualidad-politica-directo_6_13761064.html",
+          "url": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
           "time": "28/12",
           "new": true
         },
@@ -1846,15 +1880,15 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/america/agencias/2026/12/28/temas-del-dia-de-efe-news-latino-del-lunes-28-de-diciembre/",
           "time": "28/12",
-          "new": true
+          "new": false
         },
         {
-          "title": "El Rey inicia mañana las consultas para una investidura de Feijóo encarrilada por el apoyo de Vox",
-          "summary": "Abascal afirma que «la investidura está hecha»; Feijóo dice que las negociaciones van «bien», pero el pacto de gobierno no es inminente. El horizonte es mediados de enero.",
+          "title": "El Rey inicia la ronda de consultas: UPN, Coalición Canaria, PNV, Compromís y Frente Amplio, los primeros",
+          "summary": "Mañana acuden Abascal, Armengol (PSOE) y Feijóo, último en ser recibido; ERC, EH Bildu, BNG, Junts, Adelante Andalucía y CHA no acuden.",
           "impact": "Alto",
-          "source": "Infobae (Europa Press)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/27/el-rey-abre-manana-la-ronda-de-consultas-con-los-partidos-politicos-para-la-investidura-de-feijoo/",
-          "time": "27/12",
+          "source": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/ultima-hora-ronda-consultas-rey-actualidad-politica-directo_6_13761064.html",
+          "time": "28/12",
           "new": false
         },
         {
@@ -1865,18 +1899,27 @@
           "url": "https://theobjective.com/espana/politica/2026-12-27/psoe-feijoo-educacion-gobierno-vox",
           "time": "27/12",
           "new": false
-        },
-        {
-          "title": "El nuevo Congreso se reorganiza bajo la dirección de PP y Vox",
-          "summary": "Formación de grupos parlamentarios y planes para reformar el reglamento de la Cámara.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/27/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026-1330-horas/",
-          "time": "27/12",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "El Euríbor cierra diciembre en el 3,33 % provisional, máximo desde julio de 2024",
+          "summary": "Supera en 1,06 puntos la media de hace un año: las hipotecas variables que se revisen en enero subirán.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-euribor-cierra-diciembre-en-el-333-provisional-maximo-desde-julio-de-2024/",
+          "time": "29/12",
+          "new": true
+        },
+        {
+          "title": "Las Bolsas dejan atrás el susto de Cuba: el Ibex ronda los 19.600 puntos y el Nikkei sube un 1,35 %",
+          "summary": "Sesión de poco volumen de fin de año; Wall Street abre casi plana y el bono americano supera el 5 %.",
+          "impact": "Medio",
+          "source": "El Boletín",
+          "url": "https://www.elboletin.com/el-ibex-35-acaricia-los-19-600-puntos-y-las-bolsas-mundiales-dejan-atras-el-susto-de-cuba-pero-miran-de-reojo-a-china/",
+          "time": "29/12",
+          "new": true
+        },
         {
           "title": "Wall Street cae tras el ataque de EE. UU. a Cuba; aerolíneas y cruceros, los más castigados",
           "summary": "El inversor busca refugio en el dólar; el Nasdaq cede un 0,7 % también por las restricciones a los chips.",
@@ -1884,25 +1927,7 @@
           "source": "El Boletín",
           "url": "https://www.elboletin.com/wall-street-abre-en-rojo-tras-el-ataque-de-eeuu-a-cuba-y-castiga-a-las-aerolineas-y-los-cruceros/",
           "time": "28/12",
-          "new": true
-        },
-        {
-          "title": "El Euríbor sube al 3,380 %, máximo de doce meses",
-          "summary": "Las hipotecas variables empezarán 2027 más caras.",
-          "impact": "Alto",
-          "source": "Euribor.com.es",
-          "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/",
-          "time": "28/12",
           "new": false
-        },
-        {
-          "title": "El Ibex se mantiene por encima de los 19.500 puntos y el DAX marca máximos",
-          "summary": "Europa sube en su vuelta tras Navidad; en España, el turismo y las aerolíneas pesan por la exposición a Cuba.",
-          "impact": "Medio",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/el-ibex-35-retrocede-y-las-bolsas-europeas-avanzan-con-wall-street-pendiente-del-ataque-de-eeuu-a-cuba/",
-          "time": "28/12",
-          "new": true
         },
         {
           "title": "España cerrará 2026 con un crecimiento del 2,6 %, casi el doble que la UE",
@@ -1911,7 +1936,7 @@
           "source": "Infobae",
           "url": "https://www.infobae.com/espana/2026/12/28/espana-desafia-la-desaceleracion-europea-crece-un-26-en-2026-casi-el-doble-que-la-ue-y-alemania-y-seis-veces-mas-que-francia/",
           "time": "28/12",
-          "new": true
+          "new": false
         },
         {
           "title": "La deuda española cierra 2026 por debajo del 4 % y afronta un 2027 marcado por la inflación",
@@ -1920,10 +1945,37 @@
           "source": "El Boletín",
           "url": "https://www.elboletin.com/la-deuda-espanola-cierra-2026-por-debajo-del-4-y-afronta-un-2027-marcado-por-la-inflacion-y-la-incertidumbre-fiscal/",
           "time": "28/12",
-          "new": true
+          "new": false
         }
       ],
       "sociedad": [
+        {
+          "title": "Caminando Fronteras: 5.735 personas murieron en 2026 intentando llegar a España",
+          "summary": "El colectivo presenta su informe anual sobre las rutas migratorias.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026-1330-horas/",
+          "time": "29/12",
+          "new": true
+        },
+        {
+          "title": "Mañana se cumplen 20 años del atentado de ETA en la T-4 de Barajas",
+          "summary": "El atentado de 2006 mató a dos personas y rompió el alto el fuego.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026-1330-horas/",
+          "time": "29/12",
+          "new": true
+        },
+        {
+          "title": "Marc Márquez se retira de la competición tras ganar su décimo título mundial",
+          "summary": "Cierra una de las carreras más exitosas del motociclismo.",
+          "impact": "Medio",
+          "source": "EFE (vía Yahoo Noticias)",
+          "url": "https://es-us.noticias.yahoo.com/noticias-29-diciembre-2026-mediod%C3%ADa-110025747.html",
+          "time": "29/12",
+          "new": true
+        },
         {
           "title": "Air Europa mantiene «por el momento» su vuelo Madrid-La Habana",
           "summary": "Irlanda y la mayoría de los socios europeos consideran que el ataque unilateral viola el derecho internacional.",
@@ -1931,7 +1983,7 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026-1330-horas/",
           "time": "28/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Las víctimas mortales en Gaza llegan a 75.000, según el Ministerio de Sanidad palestino",
@@ -1940,44 +1992,35 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026-1330-horas/",
           "time": "28/12",
-          "new": true
-        },
-        {
-          "title": "Última semana del año con lluvias y nieve en el norte y posible llegada de aire polar en Nochevieja",
-          "summary": "Tiempo estable en el resto de la península.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-lunes-28-de-diciembre-de-2026-1330-horas/",
-          "time": "28/12",
-          "new": true
-        },
-        {
-          "title": "EFE repasa 2026: corrupción, los accidentes de Adamuz y Urda, la crisis de Ceuta y la vivienda",
-          "summary": "Un año marcado también por el adelanto electoral y el cambio de Gobierno.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
-          "time": "27/12",
-          "new": false
-        },
-        {
-          "title": "Hezbolá suspende sus movilizaciones en Beirut para el funeral de un alto mando muerto por Israel",
-          "summary": "Se mantiene la tensión en el sur del Líbano.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/",
-          "time": "27/12",
           "new": false
         }
       ],
       "inmobiliario": [
         {
-          "title": "Las hipotecas variables empezarán 2027 más caras: el Euríbor sube al 3,380 %",
-          "summary": "La media de diciembre ronda el 3,33 %, más de un punto por encima de la de hace un año.",
+          "title": "Las hipotecas variables subirán en enero: el Euríbor cierra diciembre en el 3,33 %, máximo desde julio de 2024",
+          "summary": "Supera en 1,06 puntos la media de hace un año: las hipotecas variables que se revisen en enero subirán.",
           "impact": "Alto",
-          "source": "Euribor.com.es",
-          "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/",
-          "time": "28/12",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-euribor-cierra-diciembre-en-el-333-provisional-maximo-desde-julio-de-2024/",
+          "time": "29/12",
+          "new": true
+        },
+        {
+          "title": "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries",
+          "summary": "El presupuesto de demolición es de 443.300 euros; La Llave de Oro y Mernube impulsan además 238 viviendas protegidas en el 22@.",
+          "impact": "Medio",
+          "source": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/29/930718-barcelona-aprueba-el-derribo-de-un-edificio-cuya-ocupacion-freno-un-proyecto-de-54",
+          "time": "29/12",
+          "new": true
+        },
+        {
+          "title": "Las compraventas de vivienda en Cataluña caen un 3,1 % en el tercer trimestre",
+          "summary": "Se registraron 26.875 operaciones; la provincia de Barcelona concentra el 65,3 %.",
+          "impact": "Medio",
+          "source": "Inmonews (Coapi Cataluña)",
+          "url": "https://www.inmonews.es/api-cataluna-compraventas-vivienda-catalunya-cayeron-31-anual-3t-2026/",
+          "time": "29/12",
           "new": true
         },
         {
@@ -1987,7 +2030,7 @@
           "source": "Brains Real Estate News",
           "url": "https://brainsre.news/feed/",
           "time": "27/12",
-          "new": true
+          "new": false
         },
         {
           "title": "La hipoteca es más barata que el alquiler, pero exige hasta 166.000 euros de ahorro en las capitales más caras",
@@ -1997,29 +2040,20 @@
           "url": "https://eldebate.com/economia/20261226/hipoteca-barata-alquiler-acceder-ella-exige-tener-ahorrados-hasta-166000-euros_495107.html",
           "time": "26/12",
           "new": false
-        },
-        {
-          "title": "España despide 2026 sin solución para su crisis de vivienda",
-          "summary": "EFE hace balance de un año de precios récord, poca oferta y medidas que no han cambiado la tendencia.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-sabado-26-de-diciembre-de-2026-1330-horas/",
-          "time": "26/12",
-          "new": false
-        },
-        {
-          "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
-          "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
-          "impact": "Alto",
-          "source": "La Directa (vía Moncloa.com)",
-          "url": "https://www.moncloa.com/2026/12/24/sancion-alquiler-cataluna-fondo-nad-3493172",
-          "time": "24/12",
-          "new": false
         }
       ]
     },
     "semana": {
       "politica": [
+        {
+          "title": "El Rey propone a Feijóo como candidato a la investidura",
+          "summary": "Lo anuncia Cayetana Álvarez de Toledo tras la ronda de consultas. Vox garantiza sus 52 votos (186 en total con UPN) y el PSOE vota en contra; Feijóo pide que el debate se celebre la semana del 11 de enero.",
+          "impact": "Alto",
+          "source": "La Región",
+          "url": "https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html",
+          "time": "29/12",
+          "new": false
+        },
         {
           "title": "Los partidos españoles se dividen ante el ataque de EE. UU. a Cuba",
           "summary": "La mayoría de los Gobiernos europeos lo condenan; en España, las reacciones van del respaldo de Vox a las críticas de la izquierda, mientras Bruselas aún no ha fijado posición oficial.",
@@ -2053,15 +2087,6 @@
           "impact": "Alto",
           "source": "La Moncloa",
           "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/211226-rueda-prensa-ministros.aspx",
-          "time": "21/12",
-          "new": false
-        },
-        {
-          "title": "PP y Vox cierran su primer pacto: el PP presidirá el Congreso y el Senado y Vox entra en las dos Mesas",
-          "summary": "Cuca Gamarra y Pedro Rollán son los nombres que más suenan; el acuerdo programático y la entrada de Vox en el Gobierno siguen abiertos.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html",
           "time": "21/12",
           "new": false
         }
@@ -2162,6 +2187,15 @@
       ],
       "inmobiliario": [
         {
+          "title": "Las hipotecas variables subirán en enero: el Euríbor cierra diciembre en el 3,33 %, máximo desde julio de 2024",
+          "summary": "Supera en 1,06 puntos la media de hace un año: las hipotecas variables que se revisen en enero subirán.",
+          "impact": "Alto",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-euribor-cierra-diciembre-en-el-333-provisional-maximo-desde-julio-de-2024/",
+          "time": "29/12",
+          "new": false
+        },
+        {
           "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
           "summary": "Ocho sanciones por alquilar habitaciones muy por encima del índice de referencia: una habitación a 950 euros cuando el índice de todo el piso era de 1.072 euros.",
           "impact": "Alto",
@@ -2195,15 +2229,6 @@
           "source": "idealista/news",
           "url": "https://www.idealista.com/news/inmobiliario/oficinas/2026/12/19/929898-criteriacaixa-compra-las-torres-sarria-por-120-millones-y-supera-los-500-millones",
           "time": "19/12",
-          "new": false
-        },
-        {
-          "title": "La inversión inmobiliaria en España crece un 16,8 % en 2026, hasta 19.118 millones (ACI)",
-          "summary": "Las consultoras estiman un déficit de 800.000 viviendas y piden seguridad jurídica tras los decretos y las elecciones.",
-          "impact": "Alto",
-          "source": "idealista/news",
-          "url": "https://idealista.com/news/inmobiliario/vivienda/2026/12/18/929644-la-inversion-inmobiliaria-en-espana-aumenta-un-16-8-en-2026-hasta-los-19-118",
-          "time": "18/12",
           "new": false
         }
       ]
@@ -2284,9 +2309,9 @@
   },
   "agenda": [
     {
-      "date": "Mar 29 dic",
-      "event": "Fin de la ronda de consultas: Feijóo, último en ser recibido",
-      "why": "El Rey propondrá después un candidato a la investidura."
+      "date": "Mié 30 dic",
+      "event": "Actas de la Fed y último día de Bolsa en Tokio",
+      "why": "Pistas sobre las subidas de tipos de 2027; además, 20 años del atentado de la T-4."
     },
     {
       "date": "Fin de dic",
@@ -2294,9 +2319,9 @@
       "why": "Último dato de inflación del año, antes de la revisión de las pensiones y alquileres."
     },
     {
-      "date": "Mar 12 ene",
-      "event": "Votación prevista de la investidura de Feijóo",
-      "why": "El PP quiere cerrar el pacto con Vox después de Reyes; sin acuerdo, se iría a febrero."
+      "date": "Sem. 11 ene",
+      "event": "Debate de investidura de Feijóo (fecha por confirmar)",
+      "why": "Feijóo pide que sea la semana del 11 de enero; Álvarez de Toledo debe fijar la fecha."
     },
     {
       "date": "Jue 4 feb",
@@ -2359,9 +2384,9 @@
     }
   ],
   "number_of_day": {
-    "value": "3,380 %",
-    "label": "Euríbor a 12 meses, máximo de doce meses",
-    "context": "Es la tercera subida seguida. Con una media de diciembre cercana al 3,33 %, una hipoteca variable de 200.000 € a 25 años que se revise en enero pagará más de 100 € más al mes que hace un año, cuando el Euríbor medio era del 2,27 %."
+    "value": "186",
+    "label": "Votos con los que contaría Feijóo en la investidura",
+    "context": "Son los 134 diputados del PP, los 52 de Vox y el de UPN: diez más de los 176 de la mayoría absoluta, así que podría ser investido en la primera votación. Para el sector inmobiliario es la señal de que en 2027 habrá Gobierno estable y cambios en la Ley de Vivienda."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2432,7 +2457,7 @@
   "forecasts": [
     {
       "topic": "Euríbor a 12 meses",
-      "now": "3,380 % (28/12/2026); media provisional de diciembre 3,331 %",
+      "now": "3,380 % (28/12/2026); media provisional de diciembre 3,331 %, máximo desde julio de 2024",
       "items": [
         {
           "source": "Funcas (panel)",
@@ -2601,7 +2626,7 @@
     },
     {
       "topic": "Petróleo Brent",
-      "now": "≈ 90,6 $ (28/12/2026)",
+      "now": "≈ 90,5 $ (29/12/2026)",
       "items": [
         {
           "source": "Bankinter",
@@ -3366,7 +3391,7 @@
         {
           "plazo": "10 a",
           "years": 10,
-          "value": 3.839
+          "value": 3.814
         },
         {
           "plazo": "15 a",
@@ -3454,17 +3479,16 @@
           {
             "id": "bono10",
             "label": "Bono a 10 años",
-            "value": 3.839,
+            "value": 3.814,
             "unit": "%",
             "decimals": 3,
-            "change": 0.015,
+            "change": -0.025,
             "change_unit": null,
             "date": "28/12/2026",
             "detail": "",
             "source": "Mercado",
             "url": "https://www.idealista.com/news/taxonomy/term/17056",
             "history": [
-              3.712,
               3.699,
               3.68,
               3.641,
@@ -3475,7 +3499,8 @@
               3.776,
               3.808,
               3.824,
-              3.839
+              3.839,
+              3.814
             ],
             "good_when": null,
             "why": "Estable tras el resultado electoral.",
@@ -3522,7 +3547,7 @@
           {
             "id": "pendiente",
             "label": "Pendiente 10 a − 12 m",
-            "value": 0.743,
+            "value": 0.718,
             "unit": " pp",
             "decimals": 2,
             "change": null,
