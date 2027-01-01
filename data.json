@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-31T17:10:00+01:00",
-  "edition": "Jueves 31 de diciembre de 2026 (Nochevieja)",
-  "headline": "El Ibex cierra 2026 con una subida del 12,8 %, la segunda mayor de Europa, mientras el petróleo se dispara por las amenazas a Irán y el Euríbor termina diciembre en el 3,335 %.",
+  "updated": "2027-01-01T17:10:00+01:00",
+  "edition": "Viernes 1 de enero de 2027 (Año Nuevo)",
+  "headline": "Arranca 2027: suben las pensiones un 3,5 % y el salario mínimo a 1.286 euros, cambia la tributación de las segundas residencias y los Presupuestos se prorrogan por cuarta vez.",
   "brief_60s": [
-    "El Ibex cierra 2026 en 19.522 puntos y gana un 12,8 % (más del 16 % con dividendos), su cuarto año seguido de subidas; Repsol, con cerca de un 85 %, es el mejor valor.",
-    "Wall Street cae tras las actas de la Fed, que anticipan más subidas de tipos en 2027, y el bono americano supera el 5,1 %.",
-    "El petróleo se dispara más de un 4 % ante la posibilidad de que Trump retome los ataques contra Irán.",
-    "El Euríbor termina diciembre con una media del 3,335 %, la más alta desde julio de 2024: las hipotecas variables subirán en enero.",
-    "Desde el 1 de enero cambia la tributación de las segundas residencias y los pisos vacíos, y los alquileres en vigor solo podrán subir un 2 %."
+    "Desde hoy las pensiones suben un 3,5 %, el salario mínimo pasa a 1.286 euros al mes y la edad legal de jubilación llega a los 67 años para quien no tenga 38 años y medio cotizados.",
+    "Los Presupuestos de 2023 se prorrogan por cuarta vez; Feijóo, que se somete a la investidura el 12 y 13 de enero, promete nuevas cuentas en primavera.",
+    "Cambia la tributación de las segundas residencias y los pisos vacíos (renta imputada del 1,1 % al 3 %) y sube la tarifa regulada del gas cerca de un 8,5 %.",
+    "Wall Street cerró 2026 con su menor subida desde 2022 (S&P 500 +6,1 %) y el Brent terminó el año en 89,4 $, un 48 % más.",
+    "Mercados cerrados por Año Nuevo; el bitcoin arranca 2027 cerca de los 49.350 $."
   ],
   "ukio_takeaways": [
-    "Propietarios e inversores: desde enero, los pisos vacíos y las segundas residencias tributan más por renta imputada (hasta el 3 % del valor catastral); conviene revisar si compensa vender o alquilar un activo que está vacío.",
-    "Compradores: 2027 empieza con el Euríbor en el 3,34 % y la Fed y el BCE con sesgo de subida; hay que calcular la cuota con un Euríbor del 3,5 % para tener margen.",
-    "Vendedores en Barcelona: con los alquileres en vigor limitados al 2 % y los nuevos subiendo cerca de un 8 %, un piso que se vende vacío vale más que uno con un inquilino antiguo; conviene tenerlo en cuenta al valorar."
+    "Propietarios: con la nueva renta imputada, mantener vacío un segundo piso tributa más; es buen momento para ofrecer a esos propietarios vender o alquilar.",
+    "Compradores: el año empieza con el Euríbor en el 3,34 % y la revisión de enero encarecerá las hipotecas variables; el tipo fijo sigue siendo la opción más segura.",
+    "Inversores y fondos: sin Presupuestos nuevos ni Gobierno hasta mediados de enero, el marco fiscal y de vivienda de 2027 seguirá provisional unas semanas."
   ],
   "today": [
     {
-      "time": "11:00",
-      "event": "Último Euríbor del año",
-      "why": "Media de diciembre: 3,335 %, máximo desde julio de 2024."
+      "time": "Todo el día",
+      "event": "Mercados cerrados por Año Nuevo",
+      "why": "Las Bolsas reabren el lunes 4 de enero."
     },
     {
-      "time": "14:00",
-      "event": "Cierre del año en la Bolsa española",
-      "why": "El Ibex gana un 12,8 % en 2026."
+      "time": "00:00",
+      "event": "Entran en vigor las pensiones, el SMI y los cambios fiscales de 2027",
+      "why": "Pensiones +3,5 %, SMI 1.286 € y nueva renta imputada."
     },
     {
-      "time": "23:59",
-      "event": "Campanadas desde la Puerta del Sol",
-      "why": "Despedida de 2026 con frío intenso y nevadas en el norte."
+      "time": "Todo el día",
+      "event": "Segunda jornada de huelga de repartidores",
+      "why": "Unos 45.000 trabajadores de plataformas convocados."
     }
   ],
   "markets": {
-    "asof": "Ibex: cierre anual del 31/12 · DAX: cierre del 30/12 (Fráncfort no cotiza el 31/12) · CAC, Euro Stoxx 50 y FTSE: datos anteriores (sin cifra fiable de la media sesión del 31/12) · Wall Street: apertura del 31/12 (Nasdaq: nivel calculado con el % sobre el cierre del 30/12) · Nikkei: cierre anual del 30/12 · Bono de EE. UU.: 31/12 · Brent: dato del 30/12 (las fuentes del 31/12 no coinciden) · Oro: 30/12 · EUR/USD: 29/12 · DXY: 28/12 · Bitcoin y XRP: 31/12 · Ethereum y Cardano: datos anteriores",
+    "asof": "Mercados cerrados el 1/1 por Año Nuevo · Ibex: cierre anual del 31/12 · CAC, FTSE y Euro Stoxx 50: cierre anual del 31/12 · Wall Street: cierre anual del 31/12 · DAX y Nikkei: cierre anual del 30/12 · Brent: cierre del 31/12 · Bono de EE. UU.: 31/12 · Oro: 30/12 · EUR/USD: 29/12 · DXY: 28/12 · Cripto: 1/1 (% 24 h calculados sobre el último dato guardado)",
     "indices": [
       {
         "id": "ibex",
@@ -78,8 +78,8 @@
         "id": "sp500",
         "label": "S&P 500",
         "region": "EE. UU.",
-        "value": 7305.6,
-        "change_pct": -0.35,
+        "value": 7265.61,
+        "change_pct": -0.9,
         "history": [
           7182.78,
           7230.44,
@@ -110,16 +110,16 @@
           7403.68,
           7415.0,
           7393.4,
-          7305.6
+          7265.61
         ],
-        "why": "Cae en el último día del año, tras perder un 0,8 % el miércoles por las actas de la Fed, que anticipan más subidas de tipos en 2027; el petróleo se dispara por las amenazas a Irán. Gana cerca de un 7 % en 2026."
+        "why": "Cerró 2026 con una caída del 0,9 % en la última sesión, la tercera seguida, por el petróleo y las actas de la Fed; gana un 6,1 % en el año, su menor subida desde 2022."
       },
       {
         "id": "nasdaq",
         "label": "Nasdaq Comp.",
         "region": "EE. UU.",
-        "value": 24630.9,
-        "change_pct": -0.4,
+        "value": 24493.17,
+        "change_pct": -0.96,
         "history": [
           23585.8,
           23778.63,
@@ -150,16 +150,16 @@
           25017.68,
           25098.0,
           24936.33,
-          24630.9
+          24493.17
         ],
-        "why": "Cae un 0,4 % en la última sesión, presionado por el bono americano por encima del 5,1 %; gana cerca de un 6 % en 2026."
+        "why": "Cerró 2026 con una subida de alrededor del 5,4 %, lastrado a final de año por las dudas sobre la rentabilidad de la inteligencia artificial y la subida del bono."
       },
       {
         "id": "dow",
         "label": "Dow Jones",
         "region": "EE. UU.",
-        "value": 49707.2,
-        "change_pct": -0.51,
+        "value": 49520.78,
+        "change_pct": -0.88,
         "history": [
           50182.95,
           50526.89,
@@ -190,9 +190,9 @@
           50468.9,
           50482.18,
           50455.94,
-          49707.2
+          49520.78
         ],
-        "why": "Pierde los 50.000 puntos tras caer un 1 % el miércoles; gana alrededor de un 3 % en el año."
+        "why": "Cerró el año por debajo de los 50.000 puntos; gana alrededor de un 3 % en 2026, su cuarto año seguido de subidas."
       },
       {
         "id": "dax",
@@ -238,10 +238,9 @@
         "id": "cac",
         "label": "CAC 40",
         "region": "Francia",
-        "value": 8412.62,
-        "change_pct": 0.2,
+        "value": 8377.92,
+        "change_pct": null,
         "history": [
-          7928.0,
           7961.27,
           8068.22,
           8081.14,
@@ -270,16 +269,17 @@
           8382.2,
           8397.2,
           8400.12,
-          8412.62
+          8412.62,
+          8377.92
         ],
-        "why": "Termina un 2026 flojo, con una subida de solo un 2,8 %, lastrado por la inestabilidad política en Francia y su prima de riesgo."
+        "why": "Cierra 2026 en 8.377,9 puntos y gana solo un 2,8 % (un 6,15 % con dividendos), la peor Bolsa de las grandes de Europa."
       },
       {
         "id": "ftse",
         "label": "FTSE 100",
         "region": "Reino Unido",
-        "value": 10946.32,
-        "change_pct": 0.36,
+        "value": 10960.29,
+        "change_pct": null,
         "history": [
           10811.77,
           10551.0,
@@ -301,16 +301,17 @@
           10685,
           10867.82,
           10946.0,
-          10946.32
+          10946.32,
+          10960.29
         ],
-        "why": "Gana alrededor de un 10,3 % en 2026, impulsado por las petroleras, la banca y las mineras."
+        "why": "Cierra 2026 en 10.960 puntos con una subida del 10,4 %, impulsado por las petroleras, la banca y las mineras."
       },
       {
         "id": "stoxx50",
         "label": "Euro Stoxx 50",
         "region": "Eurozona",
-        "value": 6322.73,
-        "change_pct": 0.41,
+        "value": 6300.81,
+        "change_pct": null,
         "history": [
           6295.0,
           6212.11,
@@ -340,9 +341,10 @@
           6188.65,
           6226.7,
           6290.3,
-          6322.73
+          6322.73,
+          6300.81
         ],
-        "why": "Sube un 0,4 % y supera los 6.300 puntos en una de las últimas sesiones de 2026."
+        "why": "Cierra 2026 en torno a los 6.300 puntos, con una subida cercana al 8,8 %."
       },
       {
         "id": "nikkei",
@@ -429,12 +431,11 @@
         "id": "brent",
         "label": "Brent",
         "unit": "$",
-        "value": 87.44,
+        "value": 89.42,
         "decimals": 2,
         "change_pct": -2.16,
-        "note": "30/12",
+        "note": "31/12",
         "history": [
-          95.4,
           91.82,
           92.34,
           92.28,
@@ -463,9 +464,10 @@
           89.87,
           90.6,
           90.45,
-          87.44
+          87.44,
+          89.42
         ],
-        "why": "Cae más de un 2 %, por debajo de 90 $, en un mercado con poca actividad de fin de año."
+        "why": "Sube más de un 6 % en la última sesión por las amenazas a Irán y cierra 2026 en 89,4 $, casi un 48 % más que al empezar el año: su mayor subida anual desde 2021."
       },
       {
         "id": "gold",
@@ -582,11 +584,10 @@
         "id": "bitcoin",
         "label": "Bitcoin",
         "symbol": "BTC",
-        "usd": 50886.0,
-        "chg_24h": 5.55,
-        "chg_7d": 6.4,
+        "usd": 49349.58,
+        "chg_24h": -3.02,
+        "chg_7d": -0.7,
         "history": [
-          59784,
           52876.85,
           50040.41,
           42954,
@@ -615,19 +616,19 @@
           48424.0,
           49115.0,
           48211.0,
-          50886.0
+          50886.0,
+          49349.58
         ],
-        "why": "Rebota por encima de los 50.000 $ en el último día del año, desde el mínimo de 40.832 $ del 4 de diciembre, aunque cierra 2026 con una fuerte caída."
+        "why": "Arranca 2027 cerca de los 49.350 $, tras un 2026 en el que perdió cerca de un 42 %."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
         "symbol": "ETH",
-        "usd": 1546.52,
-        "chg_24h": -2.37,
-        "chg_7d": 1.7,
+        "usd": 1601.28,
+        "chg_24h": 3.54,
+        "chg_7d": 3.8,
         "history": [
-          1695.84,
           1667.66,
           1526.07,
           1534.3,
@@ -656,19 +657,19 @@
           1590.79,
           1559.56,
           1584.08,
-          1546.52
+          1546.52,
+          1601.28
         ],
-        "why": "Cae por debajo de los 1.550 $."
+        "why": "Empieza el año por encima de los 1.600 $."
       },
       {
         "id": "xrp",
         "label": "XRP",
         "symbol": "XRP",
-        "usd": 0.7589,
-        "chg_24h": 1.19,
-        "chg_7d": -3.4,
+        "usd": 0.7425,
+        "chg_24h": -2.16,
+        "chg_7d": -8.5,
         "history": [
-          0.9498,
           0.9387,
           0.87,
           0.85,
@@ -697,17 +698,18 @@
           0.78,
           0.7508,
           0.75,
-          0.7589
+          0.7589,
+          0.7425
         ],
-        "why": "Ronda los 0,76 $, tras caer cerca de un 8 % en cuatro días; mañana Ripple libera 1.000 millones de XRP de su depósito en garantía (escrow)."
+        "why": "Cae hasta 0,74 $ el día en que Ripple libera 1.000 millones de XRP de su depósito en garantía (escrow)."
       },
       {
         "id": "cardano",
         "label": "Cardano",
         "symbol": "ADA",
-        "usd": 0.122,
-        "chg_24h": -3.94,
-        "chg_7d": -9.4,
+        "usd": 0.1254,
+        "chg_24h": 2.79,
+        "chg_7d": -5.4,
         "history": [
           0.1643,
           0.1634,
@@ -734,9 +736,10 @@
           0.12875,
           0.127,
           0.127,
-          0.122
+          0.122,
+          0.1254
         ],
-        "why": "Cae hasta 0,122 $, uno de los niveles más bajos del año."
+        "why": "Ronda los 0,125 $, más de un 50 % por debajo de su máximo de octubre."
       }
     ]
   },
@@ -1050,13 +1053,31 @@
   "news": {
     "politica": [
       {
+        "title": "Los Presupuestos de 2023 encadenan su cuarta prórroga; Feijóo promete nuevas cuentas en primavera",
+        "summary": "El nuevo Gobierno también tendrá que nombrar un nuevo fiscal general.",
+        "impact": "Alto",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+        "time": "01/01",
+        "new": true
+      },
+      {
+        "title": "El futuro judicial de Sánchez, el juicio a Begoña Gómez y el caso Kitchen marcarán el año en los tribunales",
+        "summary": "EFE anticipa un 2027 judicial muy cargado de asuntos políticos.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+        "time": "01/01",
+        "new": true
+      },
+      {
         "title": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocer el acuerdo con Vox",
         "summary": "El debate será el 12 y 13 de enero; Vox garantiza sus votos, pero el pacto de gobierno sigue sin cerrarse.",
         "impact": "Medio",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El debate de investidura de Feijóo será el 12 y 13 de enero, sin el pacto con Vox cerrado",
@@ -1075,27 +1096,27 @@
         "url": "https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html",
         "time": "29/12",
         "new": false
-      },
-      {
-        "title": "El Rey inicia la ronda de consultas: UPN, Coalición Canaria, PNV, Compromís y Frente Amplio, los primeros",
-        "summary": "Mañana acuden Abascal, Armengol (PSOE) y Feijóo, último en ser recibido; ERC, EH Bildu, BNG, Junts, Adelante Andalucía y CHA no acuden.",
-        "impact": "Alto",
-        "source": "elDiario.es",
-        "url": "https://www.eldiario.es/politica/ultima-hora-ronda-consultas-rey-actualidad-politica-directo_6_13761064.html",
-        "time": "28/12",
-        "new": false
-      },
-      {
-        "title": "Los partidos españoles se dividen ante el ataque de EE. UU. a Cuba",
-        "summary": "La mayoría de los Gobiernos europeos lo condenan; en España, las reacciones van del respaldo de Vox a las críticas de la izquierda, mientras Bruselas aún no ha fijado posición oficial.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/28/temas-del-dia-de-efe-news-latino-del-lunes-28-de-diciembre/",
-        "time": "28/12",
-        "new": false
       }
     ],
     "economia": [
+      {
+        "title": "2027 arranca con las pensiones un 3,5 % más altas y el salario mínimo en 1.286 euros",
+        "summary": "La edad legal de jubilación llega a los 67 años para quien no tenga 38 años y medio cotizados; sube la cotización del MEI.",
+        "impact": "Alto",
+        "source": "La Región",
+        "url": "https://www.laregion.es/economia/cambia-2027-subida-pensiones-salario-minimo-novedades-enero_1_20270101-4546141.html",
+        "time": "01/01",
+        "new": true
+      },
+      {
+        "title": "La tarifa regulada del gas (TUR) sube cerca de un 8,5 % desde hoy",
+        "summary": "Por los altos precios internacionales de los hidrocarburos.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+        "time": "01/01",
+        "new": true
+      },
       {
         "title": "La inflación baja al 3,5 % en diciembre por los carburantes",
         "summary": "Es la tasa más baja desde junio; la subyacente se mantiene en el 2,6 %, pero los alimentos suben cerca de un 5 %.",
@@ -1122,27 +1143,27 @@
         "url": "https://www.elboletin.com/la-deuda-espanola-cierra-2026-por-debajo-del-4-y-afronta-un-2027-marcado-por-la-inflacion-y-la-incertidumbre-fiscal/",
         "time": "28/12",
         "new": false
-      },
-      {
-        "title": "Las pensiones suben un 3,5 % desde el 1 de enero y las mínimas cerca de un 8,8 %",
-        "summary": "La Diputación Permanente convalidó el decreto; la primera nómina con la subida se cobrará a finales de enero.",
-        "impact": "Medio",
-        "source": "Ministerio de Inclusión",
-        "url": "https://www.inclusion.gob.es/en/w/aprobada-la-revalorizacion-de-casi-13-millones-de-pensiones-y-prestaciones-en-2027%C2%A0",
-        "time": "17/12",
-        "new": false
-      },
-      {
-        "title": "El déficit de las Administraciones Públicas se sitúa en el 0,77 % del PIB hasta octubre",
-        "summary": "Sin contar las corporaciones locales; el del Estado suma 40.391 millones y las comunidades autónomas tienen superávit. La AIReF ve desvío en la regla de gasto.",
-        "impact": "Alto",
-        "source": "Moncloa.com",
-        "url": "https://www.moncloa.com/2026/12/23/deficit-administraciones-publicas-pib-octubre-3492797",
-        "time": "23/12",
-        "new": false
       }
     ],
     "sociedad": [
+      {
+        "title": "Unos 45.000 repartidores, llamados a una segunda jornada de huelga",
+        "summary": "Afecta a las plataformas de reparto a domicilio.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+        "time": "01/01",
+        "new": true
+      },
+      {
+        "title": "Comienza el Año Santo Xacobeo 2027",
+        "summary": "Santiago de Compostela espera una afluencia récord de peregrinos.",
+        "impact": "Medio",
+        "source": "EFE (vía Infobae)",
+        "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+        "time": "01/01",
+        "new": true
+      },
       {
         "title": "Nochevieja y Año Nuevo llegan con frío intenso, nevadas y olas de hasta 8 metros en el norte",
         "summary": "Las campanadas de la Puerta del Sol despedirán 2026 a medianoche.",
@@ -1150,7 +1171,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Los embalses están al 58 % de su capacidad al cierre del año",
@@ -1159,7 +1180,7 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Detenido en Barcelona el presunto autor del ciberataque a la DGT",
@@ -1168,24 +1189,6 @@
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026-1330-horas/",
         "time": "30/12",
-        "new": false
-      },
-      {
-        "title": "Se cumplen 20 años del atentado de ETA en la T-4 de Barajas",
-        "summary": "El atentado de 2006 mató a dos personas y rompió el alto el fuego.",
-        "impact": "Medio",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026-1330-horas/",
-        "time": "30/12",
-        "new": false
-      },
-      {
-        "title": "Caminando Fronteras: 5.735 personas murieron en 2026 intentando llegar a España",
-        "summary": "El colectivo presenta su informe anual sobre las rutas migratorias.",
-        "impact": "Alto",
-        "source": "EFE (vía Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/29/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026-1330-horas/",
-        "time": "29/12",
         "new": false
       }
     ],
@@ -1197,7 +1200,7 @@
         "source": "OKDiario",
         "url": "https://okdiario.com/economia/mercados/petroleo-gas-disparan-temor-que-trump-retome-ataques-iran-repsol-sube-bolsa-21498026",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Rusia y Ucrania canjean 350 prisioneros por bando en el último día del año",
@@ -1206,7 +1209,7 @@
         "source": "EFE (vía Unitel)",
         "url": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-jueves-31-de-diciembre-1200-gmt-AL25844316",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Expertos de la ONU condenan el ataque de EE. UU. a Cuba y el papa pide diálogo",
@@ -1244,7 +1247,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/wall-street-encadena-tres-sesiones-de-caidas-y-el-dow-jones-pierde-los-50-000-puntos-tras-las-actas-de-la-fed/",
         "time": "30/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El petróleo se dispara más de un 4 % ante la posibilidad de que Trump retome los ataques contra Irán",
@@ -1253,7 +1256,7 @@
         "source": "OKDiario",
         "url": "https://okdiario.com/economia/mercados/petroleo-gas-disparan-temor-que-trump-retome-ataques-iran-repsol-sube-bolsa-21498026",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Wall Street cae tras el ataque de EE. UU. a Cuba; aerolíneas y cruceros, los más castigados",
@@ -1285,13 +1288,31 @@
     ],
     "mercados": [
       {
+        "title": "Wall Street cierra 2026 con su menor subida desde 2022: el S&P 500 gana un 6,1 %",
+        "summary": "La última sesión cayó un 0,9 % por el petróleo y las actas de la Fed; el Nasdaq gana un 5,4 % y el Dow un 3 %.",
+        "impact": "Alto",
+        "source": "Express Gazette (AP)",
+        "url": "https://www.express-gazette.com/business-markets/wall-street-closes-2026-with-its-weakest-annual-s-p-500-gain-since-2022-348885",
+        "time": "31/12",
+        "new": true
+      },
+      {
+        "title": "El Brent cierra 2026 en 89,4 $, con su mayor subida anual desde 2021",
+        "summary": "Gana casi un 48 % en el año, con un máximo de 126 $ en abril; el bitcoin pierde cerca de un 42 %.",
+        "impact": "Medio",
+        "source": "Vozpópuli",
+        "url": "https://www.vozpopuli.com/economia/balance-de-2026-el-petroleo-gana-un-50-y-el-bitcoin-se-hunde-un-42.html",
+        "time": "31/12",
+        "new": true
+      },
+      {
         "title": "El Ibex cierra 2026 con una subida del 12,8 %, la segunda mayor de Europa",
         "summary": "Termina el año en 19.522 puntos, su cuarto año seguido de subidas; con dividendos gana más de un 16 %. El DAX gana un 8,6 %, el FTSE un 10,3 % y el CAC un 2,8 %.",
         "impact": "Alto",
         "source": "EFE (vía Infobae)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/31/el-ibex-35-cierra-2026-con-una-subida-del-128-la-segunda-mayor-de-europa/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Wall Street cae tras las actas de la Fed, que anticipan más subidas de tipos en 2027",
@@ -1300,7 +1321,7 @@
         "source": "El Boletín",
         "url": "https://www.elboletin.com/wall-street-encadena-tres-sesiones-de-caidas-y-el-dow-jones-pierde-los-50-000-puntos-tras-las-actas-de-la-fed/",
         "time": "30/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Nikkei cierra 2026 con una subida del 21,3 % y marca su mejor cierre anual",
@@ -1309,24 +1330,6 @@
         "source": "EFE (vía Yahoo Noticias)",
         "url": "https://es-us.noticias.yahoo.com/nikkei-japon%C3%A9s-cierra-2026-alza-083122232.html",
         "time": "30/12",
-        "new": false
-      },
-      {
-        "title": "El oro cierra su peor año desde 2013, un 37 % por debajo de su máximo de enero",
-        "summary": "Las subidas de tipos y el dólar fuerte han desinflado el metal precioso.",
-        "impact": "Medio",
-        "source": "Diario Crítico",
-        "url": "https://www.diariocritico.com/economia/precio-oro-termina-2026-lejos-maximos-historicos-caida",
-        "time": "30/12",
-        "new": false
-      },
-      {
-        "title": "Wall Street cierra en rojo por las tecnológicas y la subida del bono",
-        "summary": "El S&P 500 cae un 0,3 % y el Nasdaq un 0,6 %; en el año ganan cerca de un 8 % y un 7 %.",
-        "impact": "Medio",
-        "source": "Vanguardia (México)",
-        "url": "https://vanguardia.com.mx/dinero/wall-street-cierra-en-rojo-tras-bajar-las-tecnologicas-y-subir-el-rendimiento-de-los-bonos-GP25807661",
-        "time": "29/12",
         "new": false
       }
     ],
@@ -1385,7 +1388,7 @@
         "source": "ON Economia (El Nacional)",
         "url": "https://www.elnacional.cat/oneconomia/es/economia/tienes-segunda-residencia-cambiara-pagas-hacienda-partir-2027_1738191_102.html",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Los alquileres en vigor solo podrán subir un 2 % en 2027, mientras los nuevos contratos se encarecerían cerca de un 8 %",
@@ -1394,7 +1397,7 @@
         "source": "Fotocasa",
         "url": "https://www.fotocasa.es/fotocasa-life/compraventa/que-cambia-para-comprar-casa-en-espana/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Las compraventas de vivienda en Cataluña caen un 3,1 % en el tercer trimestre",
@@ -1533,7 +1536,7 @@
         "source": "ON Economia (El Nacional)",
         "url": "https://www.elnacional.cat/oneconomia/es/economia/tienes-segunda-residencia-cambiara-pagas-hacienda-partir-2027_1738191_102.html",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Los alquileres en vigor solo podrán subir un 2 % en 2027, mientras los nuevos contratos se encarecerían cerca de un 8 %",
@@ -1542,7 +1545,7 @@
         "source": "Fotocasa",
         "url": "https://www.fotocasa.es/fotocasa-life/compraventa/que-cambia-para-comprar-casa-en-espana/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries",
@@ -1607,7 +1610,7 @@
         "source": "Euribor.com.es",
         "url": "https://www.euribor.com.es/euribor-diciembre-2026/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "El Euríbor cierra 2026 en el 3,33 %, su valor más alto desde julio de 2024",
@@ -1775,7 +1778,7 @@
         "source": "Fotocasa",
         "url": "https://www.fotocasa.es/fotocasa-life/compraventa/que-cambia-para-comprar-casa-en-espana/",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "Desde el 1 de enero cambia lo que se paga a Hacienda por las segundas residencias y los pisos vacíos",
@@ -1784,7 +1787,7 @@
         "source": "ON Economia (El Nacional)",
         "url": "https://www.elnacional.cat/oneconomia/es/economia/tienes-segunda-residencia-cambiara-pagas-hacienda-partir-2027_1738191_102.html",
         "time": "31/12",
-        "new": true
+        "new": false
       },
       {
         "title": "La Generalitat multa con 720.000 euros al fondo NAD por superar el tope del alquiler en Barcelona",
@@ -1864,12 +1867,12 @@
     "hoy": {
       "politica": [
         {
-          "title": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocer el acuerdo con Vox",
-          "summary": "El debate será el 12 y 13 de enero; Vox garantiza sus votos, pero el pacto de gobierno sigue sin cerrarse.",
-          "impact": "Medio",
+          "title": "Los Presupuestos de 2023 encadenan su cuarta prórroga; Feijóo promete nuevas cuentas en primavera",
+          "summary": "El nuevo Gobierno también tendrá que nombrar un nuevo fiscal general.",
+          "impact": "Alto",
           "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
-          "time": "31/12",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+          "time": "01/01",
           "new": true
         },
         {
@@ -1882,6 +1885,24 @@
           "new": false
         },
         {
+          "title": "El PSOE ve «increíble» que Feijóo vaya a la investidura sin conocer el acuerdo con Vox",
+          "summary": "El debate será el 12 y 13 de enero; Vox garantiza sus votos, pero el pacto de gobierno sigue sin cerrarse.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
+          "time": "31/12",
+          "new": false
+        },
+        {
+          "title": "El futuro judicial de Sánchez, el juicio a Begoña Gómez y el caso Kitchen marcarán el año en los tribunales",
+          "summary": "EFE anticipa un 2027 judicial muy cargado de asuntos políticos.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+          "time": "01/01",
+          "new": true
+        },
+        {
           "title": "El Rey propone a Feijóo como candidato a la investidura",
           "summary": "Lo anuncia Cayetana Álvarez de Toledo tras la ronda de consultas. Vox garantiza sus 52 votos (186 en total con UPN) y el PSOE vota en contra; Feijóo pide que el debate se celebre la semana del 11 de enero.",
           "impact": "Alto",
@@ -1889,27 +1910,45 @@
           "url": "https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html",
           "time": "29/12",
           "new": false
-        },
-        {
-          "title": "Expertos de la ONU condenan el ataque de EE. UU. a Cuba y el papa pide diálogo",
-          "summary": "China también rechaza el ataque; León XIV llama al diálogo entre Washington y La Habana.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/america/agencias/2026/12/30/temas-del-dia-de-efe-internacional-del-miercoles-30-de-diciembre-1200-gmt/",
-          "time": "30/12",
-          "new": false
-        },
-        {
-          "title": "Cuba rompe relaciones con EE. UU. y la ONU se reúne de urgencia tras el ataque",
-          "summary": "El ataque del lunes se centró en el astillero naval de La Habana; Trump advierte de una respuesta mayor si Cuba contraataca. Hoy hay concentraciones de protesta en Madrid.",
-          "impact": "Alto",
-          "source": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
-          "time": "28/12",
-          "new": false
         }
       ],
       "economia": [
+        {
+          "title": "2027 arranca con las pensiones un 3,5 % más altas y el salario mínimo en 1.286 euros",
+          "summary": "La edad legal de jubilación llega a los 67 años para quien no tenga 38 años y medio cotizados; sube la cotización del MEI.",
+          "impact": "Alto",
+          "source": "La Región",
+          "url": "https://www.laregion.es/economia/cambia-2027-subida-pensiones-salario-minimo-novedades-enero_1_20270101-4546141.html",
+          "time": "01/01",
+          "new": true
+        },
+        {
+          "title": "Wall Street cierra 2026 con su menor subida desde 2022: el S&P 500 gana un 6,1 %",
+          "summary": "La última sesión cayó un 0,9 % por el petróleo y las actas de la Fed; el Nasdaq gana un 5,4 % y el Dow un 3 %.",
+          "impact": "Alto",
+          "source": "Express Gazette (AP)",
+          "url": "https://www.express-gazette.com/business-markets/wall-street-closes-2026-with-its-weakest-annual-s-p-500-gain-since-2022-348885",
+          "time": "31/12",
+          "new": true
+        },
+        {
+          "title": "El Brent cierra 2026 en 89,4 $, con su mayor subida anual desde 2021",
+          "summary": "Gana casi un 48 % en el año, con un máximo de 126 $ en abril; el bitcoin pierde cerca de un 42 %.",
+          "impact": "Medio",
+          "source": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/economia/balance-de-2026-el-petroleo-gana-un-50-y-el-bitcoin-se-hunde-un-42.html",
+          "time": "31/12",
+          "new": true
+        },
+        {
+          "title": "La tarifa regulada del gas (TUR) sube cerca de un 8,5 % desde hoy",
+          "summary": "Por los altos precios internacionales de los hidrocarburos.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+          "time": "01/01",
+          "new": true
+        },
         {
           "title": "El Ibex cierra 2026 con una subida del 12,8 %, la segunda mayor de Europa",
           "summary": "Termina el año en 19.522 puntos, su cuarto año seguido de subidas; con dividendos gana más de un 16 %. El DAX gana un 8,6 %, el FTSE un 10,3 % y el CAC un 2,8 %.",
@@ -1917,46 +1956,37 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/31/el-ibex-35-cierra-2026-con-una-subida-del-128-la-segunda-mayor-de-europa/",
           "time": "31/12",
-          "new": true
-        },
-        {
-          "title": "El petróleo se dispara más de un 4 % ante la posibilidad de que Trump retome los ataques contra Irán",
-          "summary": "Según The New York Times, Trump estudia ataques a gran escala, aunque no ha decidido; Repsol sube en Bolsa.",
-          "impact": "Alto",
-          "source": "OKDiario",
-          "url": "https://okdiario.com/economia/mercados/petroleo-gas-disparan-temor-que-trump-retome-ataques-iran-repsol-sube-bolsa-21498026",
-          "time": "31/12",
-          "new": true
-        },
-        {
-          "title": "Wall Street cae tras las actas de la Fed, que anticipan más subidas de tipos en 2027",
-          "summary": "El Dow pierde los 50.000 puntos (−1 %) y el S&P 500 cae un 0,8 %; casi todos los miembros de la Fed ven necesarias nuevas subidas.",
-          "impact": "Alto",
-          "source": "El Boletín",
-          "url": "https://www.elboletin.com/wall-street-encadena-tres-sesiones-de-caidas-y-el-dow-jones-pierde-los-50-000-puntos-tras-las-actas-de-la-fed/",
-          "time": "30/12",
-          "new": true
-        },
-        {
-          "title": "La inflación baja al 3,5 % en diciembre por los carburantes",
-          "summary": "Es la tasa más baja desde junio; la subyacente se mantiene en el 2,6 %, pero los alimentos suben cerca de un 5 %.",
-          "impact": "Alto",
-          "source": "INE",
-          "url": "https://www.ine.es/dyngs/Prensa/adIPC1226.htm",
-          "time": "30/12",
-          "new": false
-        },
-        {
-          "title": "El Nikkei cierra 2026 con una subida del 21,3 % y marca su mejor cierre anual",
-          "summary": "Encadena cuatro años de subidas; el DAX también termina el año cerca de máximos.",
-          "impact": "Medio",
-          "source": "EFE (vía Yahoo Noticias)",
-          "url": "https://es-us.noticias.yahoo.com/nikkei-japon%C3%A9s-cierra-2026-alza-083122232.html",
-          "time": "30/12",
           "new": false
         }
       ],
       "sociedad": [
+        {
+          "title": "Unos 45.000 repartidores, llamados a una segunda jornada de huelga",
+          "summary": "Afecta a las plataformas de reparto a domicilio.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+          "time": "01/01",
+          "new": true
+        },
+        {
+          "title": "Comienza el Año Santo Xacobeo 2027",
+          "summary": "Santiago de Compostela espera una afluencia récord de peregrinos.",
+          "impact": "Medio",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+          "time": "01/01",
+          "new": true
+        },
+        {
+          "title": "La borrasca Eric trae lluvia, nieve desde los 1.000 metros y fuerte viento al norte",
+          "summary": "El resto de España amanece despejado y frío.",
+          "impact": "Bajo",
+          "source": "EFE (vía Infobae)",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027-1450/",
+          "time": "01/01",
+          "new": true
+        },
         {
           "title": "Rusia y Ucrania canjean 350 prisioneros por bando en el último día del año",
           "summary": "Kiribati es el primer lugar del mundo en recibir 2027; Guterres se despide de la ONU.",
@@ -1964,7 +1994,7 @@
           "source": "EFE (vía Unitel)",
           "url": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-jueves-31-de-diciembre-1200-gmt-AL25844316",
           "time": "31/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Nochevieja y Año Nuevo llegan con frío intenso, nevadas y olas de hasta 8 metros en el norte",
@@ -1973,37 +2003,19 @@
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
           "time": "31/12",
-          "new": true
-        },
-        {
-          "title": "Detenido en Barcelona el presunto autor del ciberataque a la DGT",
-          "summary": "Las consecuencias podrían retrasar matriculaciones hasta 2027.",
-          "impact": "Alto",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026-1330-horas/",
-          "time": "30/12",
-          "new": false
-        },
-        {
-          "title": "Los embalses están al 58 % de su capacidad al cierre del año",
-          "summary": "EFE repasa también los ciberataques de diciembre contra empresas y organismos públicos.",
-          "impact": "Bajo",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
-          "time": "31/12",
-          "new": true
-        },
-        {
-          "title": "Se cumplen 20 años del atentado de ETA en la T-4 de Barajas",
-          "summary": "El atentado de 2006 mató a dos personas y rompió el alto el fuego.",
-          "impact": "Medio",
-          "source": "EFE (vía Infobae)",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/30/temas-del-dia-de-efe-espana-del-miercoles-30-de-diciembre-de-2026-1330-horas/",
-          "time": "30/12",
           "new": false
         }
       ],
       "inmobiliario": [
+        {
+          "title": "Desde hoy cambia lo que se paga a Hacienda por las segundas residencias y los pisos vacíos",
+          "summary": "La renta imputada pasa a una escala del 1,1 % al 3 % del valor catastral; además, se crea una deducción del 10 % del alquiler para rentas bajas.",
+          "impact": "Alto",
+          "source": "ON Economia (El Nacional)",
+          "url": "https://www.elnacional.cat/oneconomia/es/economia/tienes-segunda-residencia-cambiara-pagas-hacienda-partir-2027_1738191_102.html",
+          "time": "01/01",
+          "new": true
+        },
         {
           "title": "El Euríbor cierra diciembre con una media del 3,335 %, la más alta desde julio de 2024",
           "summary": "Una hipoteca variable media que se revise en enero pagará unos 86 euros más al mes.",
@@ -2011,16 +2023,7 @@
           "source": "Euribor.com.es",
           "url": "https://www.euribor.com.es/euribor-diciembre-2026/",
           "time": "31/12",
-          "new": true
-        },
-        {
-          "title": "Desde el 1 de enero cambia lo que se paga a Hacienda por las segundas residencias y los pisos vacíos",
-          "summary": "La renta imputada pasa a una escala del 1,1 % al 3 % del valor catastral; además, se crea una deducción del 10 % del alquiler para rentas bajas.",
-          "impact": "Alto",
-          "source": "ON Economia (El Nacional)",
-          "url": "https://www.elnacional.cat/oneconomia/es/economia/tienes-segunda-residencia-cambiara-pagas-hacienda-partir-2027_1738191_102.html",
-          "time": "31/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Los alquileres en vigor solo podrán subir un 2 % en 2027, mientras los nuevos contratos se encarecerían cerca de un 8 %",
@@ -2029,7 +2032,7 @@
           "source": "Fotocasa",
           "url": "https://www.fotocasa.es/fotocasa-life/compraventa/que-cambia-para-comprar-casa-en-espana/",
           "time": "31/12",
-          "new": true
+          "new": false
         },
         {
           "title": "Barcelona aprueba derribar el edificio ocupado que frenaba 54 VPO en Glòries",
@@ -2101,6 +2104,15 @@
       ],
       "economia": [
         {
+          "title": "2027 arranca con las pensiones un 3,5 % más altas y el salario mínimo en 1.286 euros",
+          "summary": "La edad legal de jubilación llega a los 67 años para quien no tenga 38 años y medio cotizados; sube la cotización del MEI.",
+          "impact": "Alto",
+          "source": "La Región",
+          "url": "https://www.laregion.es/economia/cambia-2027-subida-pensiones-salario-minimo-novedades-enero_1_20270101-4546141.html",
+          "time": "01/01",
+          "new": false
+        },
+        {
           "title": "El Ibex cierra 2026 con una subida del 12,8 %, la segunda mayor de Europa",
           "summary": "Termina el año en 19.522 puntos, su cuarto año seguido de subidas; con dividendos gana más de un 16 %. El DAX gana un 8,6 %, el FTSE un 10,3 % y el CAC un 2,8 %.",
           "impact": "Alto",
@@ -2133,15 +2145,6 @@
           "impact": "Alto",
           "source": "EFE (vía Infobae)",
           "url": "https://www.infobae.com/america/agencias/2026/12/23/eeuu-y-china-acuerdan-extender-por-otros-seis-meses-su-tregua-comercial-hasta-julio-de-2027/",
-          "time": "23/12",
-          "new": false
-        },
-        {
-          "title": "El INE eleva al 0,7 % el crecimiento del PIB en el tercer trimestre",
-          "summary": "El consumo y la inversión se frenan menos de lo previsto; la tasa interanual es del 2,7 %.",
-          "impact": "Alto",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
           "time": "23/12",
           "new": false
         }
@@ -2317,9 +2320,9 @@
   },
   "agenda": [
     {
-      "date": "Vie 1 ene",
-      "event": "Entran en vigor los cambios fiscales y laborales de 2027",
-      "why": "Renta imputada, pensiones (+3,5 %) y nuevas cotizaciones; Ripple libera 1.000 millones de XRP de su depósito en garantía."
+      "date": "Lun 4 ene",
+      "event": "Reapertura de las Bolsas",
+      "why": "Primera sesión de 2027."
     },
     {
       "date": "Inicio ene",
@@ -2397,9 +2400,9 @@
     }
   ],
   "number_of_day": {
-    "value": "12,8 %",
-    "label": "Lo que gana el Ibex 35 en 2026",
-    "context": "Es la segunda mayor subida de Europa y su cuarto año seguido de ganancias; con dividendos, la rentabilidad supera el 16 %. En comparación, el Euríbor ha subido más de un punto en el año: la Bolsa ha premiado a los inversores, mientras que los hipotecados a tipo variable pagan más."
+    "value": "1.286 €",
+    "label": "Nuevo salario mínimo mensual (14 pagas) desde el 1 de enero",
+    "context": "Sube un 5,3 %, hasta 18.004 euros al año. Con un alquiler medio en Barcelona de unos 1.150 euros al mes por un piso de 70 m², una persona que cobre el salario mínimo no podría pagarlo sola: el alquiler se come prácticamente todo su sueldo mensual."
   },
   "programs": {
     "title": "Vivienda: qué hará el nuevo Gobierno",
@@ -2639,7 +2642,7 @@
     },
     {
       "topic": "Petróleo Brent",
-      "now": "≈ 87,4 $ (30/12/2026)",
+      "now": "89,4 $ (cierre de 2026, +48 % en el año)",
       "items": [
         {
           "source": "Bankinter",
@@ -3622,7 +3625,7 @@
             "decimals": 0,
             "change": 5.3,
             "change_unit": "%",
-            "date": "2027 · aprobado el 17/11/2026",
+            "date": "En vigor desde el 1/1/2027",
             "detail": "18.004 € al año en 14 pagas; el Gobierno lo deja exento de IRPF",
             "source": "EFE / El Boletín",
             "url": "https://www.elboletin.com/el-consejo-de-ministros-aprueba-el-smi-de-1-286-euros-la-subida-del-45-a-funcionarios-y-un-amplio-paquete-economico-y-social/",
@@ -3632,7 +3635,7 @@
             ],
             "good_when": "up",
             "why": "El Gobierno aprueba una subida del 5,3 % para 2027, por encima de la inflación, y una deducción para que no tribute en el IRPF.",
-            "situation": "1.286 € en 14 pagas a partir de enero de 2027. Sube los costes de las empresas intensivas en mano de obra; la patronal canaria la rechaza."
+            "situation": "1.286 € en 14 pagas desde el 1 de enero de 2027 (+5,3 %). Sube los costes de las empresas intensivas en mano de obra."
           },
           {
             "id": "coste_salarial",
